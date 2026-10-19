@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -581,7 +581,28 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The wearer gains +1 Arm and <b>Strider (Water Terrain)</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "The wearer gains +1 Arm and <b>Strider (Water Terrain)</b>.", "typeId": "5e36-ea13-a37c-73d0"}],
+        "modifiers": [
+          {
+            "affects": "self.profiles.Defensive",
+            "comment": "Kraken's Hide: +1 Arm",
+            "field": "00fe-697b-eb17-c206",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "increment",
+            "value": 1
+          },
+          {
+            "affects": "entries.recursive.profiles.Defensive",
+            "comment": "Kraken's Hide: +1 Arm",
+            "field": "00fe-697b-eb17-c206",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
       },
       {
         "name": "Obsidian Admiral",
@@ -1005,7 +1026,10 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}, {"name": "Coastal Raiders", "typeId": "e463-92b9-2463-a174", "value": 5}],
-        "infoLinks": [{"name": "Hurricane's Fury", "id": "71d2-3060-8adc-2da4", "hidden": false, "targetId": "1fbf-3ce1-d489-6934", "type": "profile"}]
+        "infoLinks": [
+          {"name": "Hurricane's Fury", "id": "71d2-3060-8adc-2da4", "hidden": false, "targetId": "1fbf-3ce1-d489-6934", "type": "profile"},
+          {"name": "Lightning Attacks", "id": "5ae5-e957-ea20-791a", "hidden": false, "targetId": "bf0b-8050-0e1a-f90f", "type": "profile"}
+        ]
       },
       {
         "name": "A Drop of Harag's Blood",
@@ -1013,6 +1037,7 @@
         "collective": true,
         "hidden": false,
         "type": "upgrade",
+        "categoryLinks": [{"name": "⟨loses:lighttroops⟩", "id": "9eec-f528-77cd-7e9e", "hidden": true, "primary": false, "targetId": "8e83-bdcc-b7ef-6994"}],
         "constraints": [
           {
             "id": "d386-df62-98ae-6a3b",
@@ -1040,7 +1065,118 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
-        "infoLinks": [{"name": "A Drop of Harag's Blood", "id": "a35a-0064-5eca-3924", "hidden": false, "targetId": "f25c-3aca-5958-7032", "type": "profile"}]
+        "infoLinks": [
+          {"name": "A Drop of Harag's Blood", "id": "a35a-0064-5eca-3924", "hidden": false, "targetId": "f25c-3aca-5958-7032", "type": "profile"},
+          {
+            "name": "Devastating Charge",
+            "id": "ba12-cd8c-ee34-c4fc",
+            "hidden": false,
+            "targetId": "e052-9518-2b65-26d1",
+            "type": "profile",
+            "modifiers": [
+              {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP)"},
+              {
+                "affects": "self.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "12ea-f281-a7e1-3e1f",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1
+              },
+              {
+                "affects": "entries.recursive.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "12ea-f281-a7e1-3e1f",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1,
+                "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+              },
+              {
+                "affects": "self.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "5b66-2cef-4a23-a567",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1
+              },
+              {
+                "affects": "entries.recursive.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "5b66-2cef-4a23-a567",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1,
+                "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
+          },
+          {"name": "Fearless", "id": "3298-1516-0dc2-bb49", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
+          {"name": "Unruly", "id": "90b3-8a37-8078-b925", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "affects": "self.profiles.Global",
+            "arg": ", Light Troops",
+            "field": "e392-8a7b-7124-ec0d",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": ""
+          },
+          {
+            "affects": "entries.recursive.profiles.Global",
+            "arg": ", Light Troops",
+            "field": "e392-8a7b-7124-ec0d",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "self.profiles.Global",
+            "arg": "Light Troops, ",
+            "field": "e392-8a7b-7124-ec0d",
+            "position": 2,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": ""
+          },
+          {
+            "affects": "entries.recursive.profiles.Global",
+            "arg": "Light Troops, ",
+            "field": "e392-8a7b-7124-ec0d",
+            "position": 2,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "self.profiles.Global",
+            "arg": "Light Troops",
+            "field": "e392-8a7b-7124-ec0d",
+            "position": 3,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": ""
+          },
+          {
+            "affects": "entries.recursive.profiles.Global",
+            "arg": "Light Troops",
+            "field": "e392-8a7b-7124-ec0d",
+            "position": 3,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
       },
       {
         "name": "Storm Cloak",
@@ -1076,7 +1212,25 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
-        "infoLinks": [{"name": "Storm Cloak", "id": "fefd-be13-73a6-24e9", "hidden": false, "targetId": "9a72-807c-6674-7476", "type": "profile"}],
+        "infoLinks": [
+          {"name": "Storm Cloak", "id": "fefd-be13-73a6-24e9", "hidden": false, "targetId": "9a72-807c-6674-7476", "type": "profile"},
+          {
+            "name": "Hard Target",
+            "id": "dea1-16c5-f52f-cb35",
+            "hidden": false,
+            "targetId": "5edf-edf0-2a52-ca2d",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Hard Target (1)"}]
+          },
+          {
+            "name": "Magic Resistance",
+            "id": "3438-b928-671f-feef",
+            "hidden": false,
+            "targetId": "c2c3-399d-227c-e712",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Magic Resistance (2)"}]
+          }
+        ],
         "modifiers": [
           {
             "field": "hidden",
@@ -1435,7 +1589,11 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
-        "infoLinks": [{"name": "Banner of Tides", "id": "d7e5-93c0-ce13-a3f3", "hidden": false, "targetId": "afb9-f786-8440-588c", "type": "profile"}],
+        "infoLinks": [
+          {"name": "Banner of Tides", "id": "d7e5-93c0-ce13-a3f3", "hidden": false, "targetId": "afb9-f786-8440-588c", "type": "profile"},
+          {"name": "Feigned Flight", "id": "ee17-4cdf-2302-942f", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
+          {"name": "Hit and Run", "id": "f37c-d93a-16ae-340a", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"}
+        ],
         "modifiers": [
           {
             "comment": "Rare",
@@ -1606,7 +1764,15 @@
               {"name": "Paired Weapons", "id": "7789-a6e7-969c-86a8", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"},
               {"name": "Hand Weapon", "id": "7447-9a81-e495-e88c", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
               {"name": "Worshipper of Harag", "id": "5a4c-1adb-b82a-f4f4", "hidden": false, "targetId": "dd1b-06f5-3d82-14fa", "type": "profile"},
-              {"name": "Kraken's Hide", "id": "b0c5-e208-6079-ec4f", "hidden": false, "targetId": "72d6-ba73-6f62-f0ed", "type": "profile"}
+              {"name": "Kraken's Hide", "id": "b0c5-e208-6079-ec4f", "hidden": false, "targetId": "72d6-ba73-6f62-f0ed", "type": "profile"},
+              {
+                "name": "Strider",
+                "id": "eb48-e1f6-72d7-d3fa",
+                "hidden": false,
+                "targetId": "1408-f621-8299-4cc5",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
+              }
             ],
             "profiles": [
               {
@@ -1620,7 +1786,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Worshipper of Harag", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Worshipper of Harag, Strider (Water Terrain)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -1959,7 +2125,15 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "Afflict (-1 Di)"}]
               },
-              {"name": "Kraken's Hide", "id": "b6a1-98e1-9b8c-f897", "hidden": false, "targetId": "72d6-ba73-6f62-f0ed", "type": "profile"}
+              {"name": "Kraken's Hide", "id": "b6a1-98e1-9b8c-f897", "hidden": false, "targetId": "72d6-ba73-6f62-f0ed", "type": "profile"},
+              {
+                "name": "Strider",
+                "id": "a387-b991-022c-0dfd",
+                "hidden": false,
+                "targetId": "1408-f621-8299-4cc5",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
+              }
             ],
             "profiles": [
               {
@@ -1973,7 +2147,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Worshipper of Harag, Light Troops, Afflict (-1 Di)", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Worshipper of Harag, Light Troops, Afflict (-1 Di), Strider (Water Terrain)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -2302,6 +2476,14 @@
                 "targetId": "0ec9-28a5-cdcb-63a5",
                 "type": "profile",
                 "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "3+"}]
+              },
+              {
+                "name": "Strider",
+                "id": "610d-376e-2be3-396d",
+                "hidden": false,
+                "targetId": "1408-f621-8299-4cc5",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
               }
             ],
             "profiles": [
@@ -2316,7 +2498,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Worshipper of Harag, First Strike (Stubborn), Disciplined", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Worshipper of Harag, First Strike (Stubborn), Disciplined, Strider (Water Terrain)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -2564,6 +2746,14 @@
                 "targetId": "ce0e-c1b2-a268-c6da",
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Artistry of Death)"}]
+              },
+              {
+                "name": "Strider",
+                "id": "2c62-dcee-ca7c-eaf2",
+                "hidden": false,
+                "targetId": "1408-f621-8299-4cc5",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
               }
             ],
             "profiles": [
@@ -2578,7 +2768,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Worshipper of Harag", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Worshipper of Harag, Strider (Water Terrain)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -3064,7 +3254,15 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Afflict (-1 Di)"}]
               },
               {"name": "Kraken's Hide", "id": "bb68-2df7-db9a-3d5d", "hidden": false, "targetId": "72d6-ba73-6f62-f0ed", "type": "profile"},
-              {"name": "Barbed Nets", "id": "fffc-3ca9-3f60-c22e", "hidden": false, "targetId": "e848-705a-5fd5-e16b", "type": "profile"}
+              {"name": "Barbed Nets", "id": "fffc-3ca9-3f60-c22e", "hidden": false, "targetId": "e848-705a-5fd5-e16b", "type": "profile"},
+              {
+                "name": "Strider",
+                "id": "9171-b127-619b-cf92",
+                "hidden": false,
+                "targetId": "1408-f621-8299-4cc5",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
+              }
             ],
             "profiles": [
               {
@@ -3078,7 +3276,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Worshipper of Harag, Afflict (-1 Di)", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Worshipper of Harag, Afflict (-1 Di), Strider (Water Terrain)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -3214,7 +3412,59 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
-                    "infoLinks": [{"name": "Captain's Favored", "id": "902e-ee4d-388a-5b68", "hidden": false, "targetId": "1534-62c1-5dfd-a836", "type": "profile"}]
+                    "infoLinks": [
+                      {"name": "Captain's Favored", "id": "902e-ee4d-388a-5b68", "hidden": false, "targetId": "1534-62c1-5dfd-a836", "type": "profile"},
+                      {
+                        "name": "Devastating Charge",
+                        "id": "b95d-3990-58a2-e7b9",
+                        "hidden": false,
+                        "targetId": "e052-9518-2b65-26d1",
+                        "type": "profile",
+                        "modifiers": [
+                          {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP)"},
+                          {
+                            "affects": "self.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "12ea-f281-a7e1-3e1f",
+                            "position": "1",
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1
+                          },
+                          {
+                            "affects": "entries.recursive.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "12ea-f281-a7e1-3e1f",
+                            "position": "1",
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1,
+                            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                          },
+                          {
+                            "affects": "self.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "5b66-2cef-4a23-a567",
+                            "position": "1",
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1
+                          },
+                          {
+                            "affects": "entries.recursive.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "5b66-2cef-4a23-a567",
+                            "position": "1",
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1,
+                            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      },
+                      {"name": "Fearless", "id": "fc0a-74bc-71f2-b9e6", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
+                      {"name": "Unruly", "id": "668a-829f-1392-da4c", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"}
+                    ]
                   },
                   {
                     "name": "Forerunners",
@@ -3237,7 +3487,12 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Forerunners", "id": "85e5-e7ca-a14a-689a", "hidden": false, "targetId": "328d-1649-269f-36c0", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Forerunners", "id": "85e5-e7ca-a14a-689a", "hidden": false, "targetId": "328d-1649-269f-36c0", "type": "profile"},
+                      {"name": "Light Troops", "id": "9628-5839-1d8a-00a2", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
+                      {"name": "Scout", "id": "dfa8-e41a-e654-0f89", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
+                      {"name": "Vanguard", "id": "cc97-6461-d1ea-8c41", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"}
+                    ],
                     "selectionEntries": [
                       {
                         "name": "Ambush (Battlefield Edge)",
@@ -3675,7 +3930,7 @@
             "modifiers": [
               {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP)"},
               {
-                "affects": "self.profiles.Offensive",
+                "affects": "self.profiles.a3a1-2c6b-ec4e-ba5b",
                 "comment": "<conditional> Charging (Devastating Charge)",
                 "field": "12ea-f281-a7e1-3e1f",
                 "position": "1",
@@ -3684,7 +3939,7 @@
                 "value": 1
               },
               {
-                "affects": "entries.recursive.profiles.Offensive",
+                "affects": "entries.recursive.profiles.a3a1-2c6b-ec4e-ba5b",
                 "comment": "<conditional> Charging (Devastating Charge)",
                 "field": "12ea-f281-a7e1-3e1f",
                 "position": "1",
@@ -3694,7 +3949,7 @@
                 "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
               },
               {
-                "affects": "self.profiles.Offensive",
+                "affects": "self.profiles.a3a1-2c6b-ec4e-ba5b",
                 "comment": "<conditional> Charging (Devastating Charge)",
                 "field": "5b66-2cef-4a23-a567",
                 "position": "1",
@@ -3703,7 +3958,7 @@
                 "value": 1
               },
               {
-                "affects": "entries.recursive.profiles.Offensive",
+                "affects": "entries.recursive.profiles.a3a1-2c6b-ec4e-ba5b",
                 "comment": "<conditional> Charging (Devastating Charge)",
                 "field": "5b66-2cef-4a23-a567",
                 "position": "1",
@@ -3922,7 +4177,7 @@
                 "modifiers": [
                   {"field": "name", "type": "set", "value": "Devastating Charge (1 At)"},
                   {
-                    "affects": "self.profiles.2895-83c0-8bee-a111",
+                    "affects": "self.profiles.818c-e4ae-1a92-5cd5",
                     "comment": "<conditional> Charging (Devastating Charge)",
                     "field": "7e95-b3fb-a6d6-4cd9",
                     "position": "1",
@@ -3931,7 +4186,7 @@
                     "value": 1
                   },
                   {
-                    "affects": "entries.recursive.profiles.2895-83c0-8bee-a111",
+                    "affects": "entries.recursive.profiles.818c-e4ae-1a92-5cd5",
                     "comment": "<conditional> Charging (Devastating Charge)",
                     "field": "7e95-b3fb-a6d6-4cd9",
                     "position": "1",
@@ -3954,7 +4209,15 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Artistry of Death)"}]
               },
-              {"name": "Light Lance", "id": "b1ee-e0e9-b6d8-b540", "hidden": false, "targetId": "78bf-1cd9-b47f-43d7", "type": "profile"}
+              {"name": "Light Lance", "id": "b1ee-e0e9-b6d8-b540", "hidden": false, "targetId": "78bf-1cd9-b47f-43d7", "type": "profile"},
+              {
+                "name": "Strider",
+                "id": "3740-67b6-a6e9-7ace",
+                "hidden": false,
+                "targetId": "1408-f621-8299-4cc5",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
+              }
             ],
             "profiles": [
               {
@@ -3968,7 +4231,11 @@
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Fly, Light Troops, Skirmisher, Vanguard, Swiftstride, Worshipper of Harag", "typeId": "e392-8a7b-7124-ec0d"}
+                  {
+                    "name": "Rules",
+                    "$text": "Fly, Light Troops, Skirmisher, Vanguard, Swiftstride, Worshipper of Harag, Strider (Water Terrain)",
+                    "typeId": "e392-8a7b-7124-ec0d"
+                  }
                 ]
               },
               {
@@ -4047,7 +4314,7 @@
                     "modifiers": [
                       {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP)"},
                       {
-                        "affects": "self.profiles.Offensive",
+                        "affects": "self.profiles.a869-51d3-080b-5a6f",
                         "comment": "<conditional> Charging (Devastating Charge)",
                         "field": "12ea-f281-a7e1-3e1f",
                         "position": "1",
@@ -4056,7 +4323,7 @@
                         "value": 1
                       },
                       {
-                        "affects": "entries.recursive.profiles.Offensive",
+                        "affects": "entries.recursive.profiles.a869-51d3-080b-5a6f",
                         "comment": "<conditional> Charging (Devastating Charge)",
                         "field": "12ea-f281-a7e1-3e1f",
                         "position": "1",
@@ -4066,7 +4333,7 @@
                         "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
                       },
                       {
-                        "affects": "self.profiles.Offensive",
+                        "affects": "self.profiles.a869-51d3-080b-5a6f",
                         "comment": "<conditional> Charging (Devastating Charge)",
                         "field": "5b66-2cef-4a23-a567",
                         "position": "1",
@@ -4075,7 +4342,7 @@
                         "value": 1
                       },
                       {
-                        "affects": "entries.recursive.profiles.Offensive",
+                        "affects": "entries.recursive.profiles.a869-51d3-080b-5a6f",
                         "comment": "<conditional> Charging (Devastating Charge)",
                         "field": "5b66-2cef-4a23-a567",
                         "position": "1",
@@ -5750,7 +6017,15 @@
           },
           {"name": "Hand Weapon", "id": "1958-81b4-3050-3ad9", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
           {"name": "Worshipper of Harag", "id": "3c29-f3d1-5590-9879", "hidden": false, "targetId": "dd1b-06f5-3d82-14fa", "type": "profile"},
-          {"name": "Kraken's Hide", "id": "74db-0beb-b237-8b6a", "hidden": false, "targetId": "72d6-ba73-6f62-f0ed", "type": "profile"}
+          {"name": "Kraken's Hide", "id": "74db-0beb-b237-8b6a", "hidden": false, "targetId": "72d6-ba73-6f62-f0ed", "type": "profile"},
+          {
+            "name": "Strider",
+            "id": "002e-fe04-dba8-0f08",
+            "hidden": false,
+            "targetId": "1408-f621-8299-4cc5",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
+          }
         ],
         "modifiers": [
           {
@@ -5804,7 +6079,7 @@
               {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Disciplined, Worshipper of Harag", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Disciplined, Worshipper of Harag, Strider (Water Terrain)", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
