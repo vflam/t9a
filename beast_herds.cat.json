@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 376,
+    "revision": 377,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -257,6 +257,55 @@
           },
           {
             "field": "a725-13e0-5404-7327",
+            "type": "ceil",
+            "value": -1,
+            "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Looted Booze (Wildhorn Chieftain)",
+        "id": "c5f9-75ff-114d-81e3",
+        "comment": "Rare",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "c484-183a-9ad3-b13e",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of **Looted Booze (Wildhorn Chieftain)** (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "c484-183a-9ad3-b13e",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          },
+          {
+            "field": "c484-183a-9ad3-b13e",
             "type": "ceil",
             "value": -1,
             "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
@@ -811,26 +860,6 @@
         ]
       },
       {
-        "name": "Beer Barrel",
-        "id": "f8a3-9eeb-36be-252a",
-        "hidden": false,
-        "typeId": "6eab-f769-f198-f178",
-        "typeName": "Ranged Weapon",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "73df-ea60-2ff9-4990"}],
-        "characteristics": [
-          {"name": "Aim", "$text": "2+", "typeId": "ac5e-bed6-2a99-99d3"},
-          {"name": "Range", "$text": "8\"", "typeId": "62d1-7a86-4af8-4171"},
-          {"name": "Shots", "$text": "1", "typeId": "1de3-fb36-4d10-cc37"},
-          {"name": "Str", "$text": "4", "typeId": "5d01-af22-06d7-f739"},
-          {"name": "AP", "$text": "0", "typeId": "bc90-9052-4ad9-d5f7"},
-          {
-            "name": "Attack Attributes",
-            "$text": "Accurate, Quick to Fire, Area Attack (3×3), March and Shoot<br>The model gains <b>Looted Booze</b>. One use only: this weapon can be used as a Shooting Weapon with the following profile.<br>After this weapon has been used as a Shooting Weapon, the model loses <b>Looted Booze</b>.",
-            "typeId": "b775-3a93-d8ad-0967"
-          }
-        ]
-      },
-      {
         "name": "Black Wing Totem",
         "id": "44a9-de7e-5aae-9b55",
         "hidden": false,
@@ -1337,7 +1366,7 @@
         ]
       },
       {
-        "name": "Spirit Caller's Charm",
+        "name": "Spirit Caller’s Charm",
         "id": "d498-e313-27fe-f91a",
         "hidden": false,
         "typeId": "9f1d-8cd5-aa75-60a8",
@@ -1435,6 +1464,33 @@
             "name": "Armour Enchant",
             "$text": "During Combat Choices, the bearer may gain either of the following, with Duration: Round of Combat: <br>&nbsp;&nbsp;&bull; −1 Res, +1 Str, +1 AP <br>&nbsp;&nbsp;&bull; +1 Res, −1 Str, −1 AP",
             "typeId": "ddfb-d964-d4d4-ca48"
+          }
+        ]
+      },
+      {
+        "name": "Big Brother",
+        "id": "032f-314d-f2e7-013d",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The model’s HP are <b>set</b> to 8, its base size is changed to 75×100 mm, and the roll for the number of hits it does with its <b>Stomp Attack</b> is <b>Maximised</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.profiles.Defensive", "field": "78b5-478f-5615-ac81", "position": 1, "scope": "non-upgrade-entry-self", "type": "set", "value": 8},
+          {
+            "affects": "entries.recursive.profiles.Defensive",
+            "field": "78b5-478f-5615-ac81",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "set",
+            "value": 8,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
       }
@@ -1804,57 +1860,37 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [{"name": "Light Troops", "id": "a542-458b-0c89-67c0", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}]
-              },
-              {
-                "name": "Ambush (Battlefield Edge) and Light Troops",
-                "id": "4edd-aad0-75e9-961c",
-                "collective": true,
-                "comment": "restriction: General only",
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "categoryLinks": [
-                  {"name": "Ambush and Light Troops", "id": "fd54-b55d-b332-c6c2", "hidden": true, "primary": false, "targetId": "ea8e-931d-76e2-b275"},
-                  {"name": "Ambush Battlefield Edge", "id": "fd54-6b3d-97bb-ff1b", "hidden": true, "primary": false, "targetId": "330a-8d44-4e14-5327"},
-                  {"name": "Ambush", "id": "59f0-a789-7e22-b9a2", "hidden": true, "primary": false, "targetId": "36cb-ee9b-6208-75ea"}
-                ],
-                "constraints": [
+                "infoLinks": [{"name": "Light Troops", "id": "a542-458b-0c89-67c0", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}],
+                "selectionEntries": [
                   {
-                    "id": "2be4-84f9-976d-9ad3",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                "infoLinks": [
-                  {"name": "Ambush", "id": "ff46-d036-2f96-2d0d", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"},
-                  {"name": "Light Troops", "id": "6fa0-eb8f-934a-dcac", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}
-                ],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
+                    "name": "Ambush (Battlefield Edge)",
+                    "id": "4edd-aad0-75e9-961c",
+                    "collective": true,
+                    "comment": "alias: Ambush (Battlefield Edge) and Light Troops",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {"name": "Ambush and Light Troops", "id": "fd54-b55d-b332-c6c2", "hidden": true, "primary": false, "targetId": "ea8e-931d-76e2-b275"},
+                      {"name": "Ambush Battlefield Edge", "id": "fd54-6b3d-97bb-ff1b", "hidden": true, "primary": false, "targetId": "330a-8d44-4e14-5327"},
+                      {"name": "Ambush", "id": "59f0-a789-7e22-b9a2", "hidden": true, "primary": false, "targetId": "36cb-ee9b-6208-75ea"}
+                    ],
+                    "constraints": [
                       {
-                        "childId": "fffd-0772-fb48-80fb",
+                        "id": "2be4-84f9-976d-9ad3",
                         "field": "selections",
                         "includeChildForces": false,
-                        "includeChildSelections": true,
+                        "includeChildSelections": false,
                         "percentValue": false,
-                        "scope": "root-entry-self",
+                        "scope": "parent",
                         "shared": true,
-                        "type": "atMost",
-                        "value": 0
+                        "type": "max",
+                        "value": 1
                       }
-                    ]
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "infoLinks": [{"name": "Ambush", "id": "ff46-d036-2f96-2d0d", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"}]
                   }
                 ]
               }
@@ -2257,13 +2293,13 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
                     "entryLinks": [
                       {
-                        "name": "Lance Enchant",
+                        "name": "Great Weapon Enchant",
                         "id": "b3bb-e887-5ede-761f",
                         "collapsible": true,
                         "collective": true,
                         "hidden": false,
                         "sortIndex": 1,
-                        "targetId": "62ea-3698-ba38-4351",
+                        "targetId": "715e-8dd6-6d97-9f91",
                         "type": "selectionEntryGroup",
                         "constraints": [
                           {
@@ -2382,6 +2418,250 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Options",
+            "id": "c56a-16fc-09cc-0a61",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 4,
+            "selectionEntries": [
+              {
+                "name": "Greater Totem Bearer",
+                "id": "2278-f9a0-d56a-2d7e",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "0934-46fc-e179-c2e6",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Greater Totem Bearers", "id": "fe16-e40e-4229-a181", "hidden": false, "targetId": "175d-6e3b-4a7b-b915", "type": "profile"}],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Bound Spells",
+                    "id": "978a-0031-1641-bd61",
+                    "collective": true,
+                    "hidden": false,
+                    "sortIndex": 1,
+                    "selectionEntries": [
+                      {
+                        "name": "Black Wing Totem (Bound)",
+                        "id": "6460-8dd3-3bd5-19f9",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "c917-ec26-fe95-0218",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9dc8-6871-2778-2531",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [
+                          {
+                            "name": "Black Wing Totem",
+                            "id": "2e44-7478-6786-908b",
+                            "hidden": false,
+                            "targetId": "0b7d-7370-8fd1-9b29",
+                            "type": "profile",
+                            "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Blooded Horn Totem (Bound)",
+                        "id": "babb-5282-06c0-0b12",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "e4c9-e761-c752-3c66",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "d7dc-8d14-647b-7d04",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [
+                          {
+                            "name": "Blooded Horn Totem",
+                            "id": "5be5-6972-99cf-90be",
+                            "hidden": false,
+                            "targetId": "f2fd-c016-ce47-f92e",
+                            "type": "profile",
+                            "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Clouded Eye Totem (Bound)",
+                        "id": "2175-4abb-01b2-4ec2",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 3,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "b297-5be8-acf4-ae10",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "b4a6-eafb-afaf-cfc9",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [
+                          {
+                            "name": "Clouded Eye Totem",
+                            "id": "4fa3-c979-90d0-b10d",
+                            "hidden": false,
+                            "targetId": "261f-f72c-7280-0680",
+                            "type": "profile",
+                            "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Gnarled Hide Totem (Bound)",
+                        "id": "3a22-fe29-35f5-5bf7",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 4,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "4df0-40c1-7f64-8cf2",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "7b1f-02e8-0d47-9009",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [
+                          {
+                            "name": "Gnarled Hide Totem",
+                            "id": "74c3-f845-2d05-4305",
+                            "hidden": false,
+                            "targetId": "b984-2ed8-251c-b1f6",
+                            "type": "profile",
+                            "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Looted Booze",
+                "id": "d41d-af69-920f-8aea",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "e125-d05f-fb17-fb54",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Looted Booze", "id": "b25f-872e-dc41-1824", "hidden": false, "targetId": "19dc-3dfd-09e5-22e5", "type": "profile"}]
+              }
+            ]
           }
         ]
       },
@@ -2494,6 +2774,24 @@
                 "includeChildSelections": true,
                 "percentValue": false,
                 "scope": "0e94-9a84-69da-47b8",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "c5f9-75ff-114d-81e3",
+            "conditions": [
+              {
+                "childId": "8bef-d4cd-9570-b5c3",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "self",
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
@@ -2802,6 +3100,31 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}]
+              },
+              {
+                "name": "Razortusk Chariot",
+                "id": "d5de-f71e-b7d0-0ef6",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 4,
+                "targetId": "c522-5cf3-e24a-d386",
+                "type": "selectionEntry",
+                "categoryLinks": [{"name": "Mount", "id": "07c8-2017-f0d5-26e7", "hidden": true, "primary": false, "targetId": "db21-6ca1-547b-551a"}],
+                "constraints": [
+                  {
+                    "id": "bd66-5aa6-f610-610f",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}]
               }
             ],
             "selectionEntries": [
@@ -2847,57 +3170,37 @@
                       }
                     ]
                   }
-                ]
-              },
-              {
-                "name": "Ambush (Battlefield Edge) and Light Troops",
-                "id": "ae01-1697-6d96-c8b5",
-                "collective": true,
-                "comment": "restriction: Cannot be taken by Solitary",
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "categoryLinks": [
-                  {"name": "Ambush and Light Troops", "id": "0eb8-35f1-ddcb-8db4", "hidden": true, "primary": false, "targetId": "ea8e-931d-76e2-b275"},
-                  {"name": "Ambush Battlefield Edge", "id": "3d63-7133-ecd1-35d3", "hidden": true, "primary": false, "targetId": "330a-8d44-4e14-5327"},
-                  {"name": "Ambush", "id": "625f-9cc4-4271-9033", "hidden": true, "primary": false, "targetId": "36cb-ee9b-6208-75ea"}
                 ],
-                "constraints": [
+                "selectionEntries": [
                   {
-                    "id": "59dc-0388-ddcc-475b",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                "infoLinks": [
-                  {"name": "Ambush", "id": "13f9-4e59-d937-28c7", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"},
-                  {"name": "Light Troops", "id": "7919-b8fb-e45a-c038", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}
-                ],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
+                    "name": "Ambush (Battlefield Edge)",
+                    "id": "ae01-1697-6d96-c8b5",
+                    "collective": true,
+                    "comment": "alias: Ambush (Battlefield Edge) and Light Troops",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {"name": "Ambush and Light Troops", "id": "0eb8-35f1-ddcb-8db4", "hidden": true, "primary": false, "targetId": "ea8e-931d-76e2-b275"},
+                      {"name": "Ambush Battlefield Edge", "id": "3d63-7133-ecd1-35d3", "hidden": true, "primary": false, "targetId": "330a-8d44-4e14-5327"},
+                      {"name": "Ambush", "id": "625f-9cc4-4271-9033", "hidden": true, "primary": false, "targetId": "36cb-ee9b-6208-75ea"}
+                    ],
+                    "constraints": [
                       {
-                        "childId": "499f-aeb4-d942-d4bc",
+                        "id": "59dc-0388-ddcc-475b",
                         "field": "selections",
                         "includeChildForces": false,
-                        "includeChildSelections": true,
+                        "includeChildSelections": false,
                         "percentValue": false,
-                        "scope": "root-entry-self",
+                        "scope": "parent",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "max",
                         "value": 1
                       }
-                    ]
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "infoLinks": [{"name": "Ambush", "id": "13f9-4e59-d937-28c7", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"}]
                   }
                 ]
               }
@@ -3274,13 +3577,13 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
                     "entryLinks": [
                       {
-                        "name": "Lance Enchant",
+                        "name": "Great Weapon Enchant",
                         "id": "dc20-5bc8-a56d-4647",
                         "collapsible": true,
                         "collective": true,
                         "hidden": false,
                         "sortIndex": 1,
-                        "targetId": "62ea-3698-ba38-4351",
+                        "targetId": "715e-8dd6-6d97-9f91",
                         "type": "selectionEntryGroup",
                         "constraints": [
                           {
@@ -3681,6 +3984,30 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Looted Booze",
+                "id": "8bef-d4cd-9570-b5c3",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "8f08-38f6-16bb-bc52",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Looted Booze", "id": "8e8b-86fc-876d-e736", "hidden": false, "targetId": "19dc-3dfd-09e5-22e5", "type": "profile"}]
               }
             ]
           }
@@ -3980,37 +4307,38 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [{"name": "Light Troops", "id": "f37f-fac6-104a-2722", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}]
-              },
-              {
-                "name": "Ambush (Battlefield Edge) and Light Troops",
-                "id": "9c62-cd9a-d736-b43e",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "categoryLinks": [
-                  {"name": "Ambush and Light Troops", "id": "46d1-d63a-8ad7-a599", "hidden": true, "primary": false, "targetId": "ea8e-931d-76e2-b275"},
-                  {"name": "Ambush Battlefield Edge", "id": "7ee7-00f7-ef92-3d4e", "hidden": true, "primary": false, "targetId": "330a-8d44-4e14-5327"},
-                  {"name": "Ambush", "id": "1ea3-520b-717b-8d4b", "hidden": true, "primary": false, "targetId": "36cb-ee9b-6208-75ea"}
-                ],
-                "constraints": [
+                "infoLinks": [{"name": "Light Troops", "id": "f37f-fac6-104a-2722", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}],
+                "selectionEntries": [
                   {
-                    "id": "2873-e667-69f5-cd5d",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
+                    "name": "Ambush (Battlefield Edge)",
+                    "id": "9c62-cd9a-d736-b43e",
+                    "collective": true,
+                    "comment": "alias: Ambush (Battlefield Edge) and Light Troops",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {"name": "Ambush and Light Troops", "id": "46d1-d63a-8ad7-a599", "hidden": true, "primary": false, "targetId": "ea8e-931d-76e2-b275"},
+                      {"name": "Ambush Battlefield Edge", "id": "7ee7-00f7-ef92-3d4e", "hidden": true, "primary": false, "targetId": "330a-8d44-4e14-5327"},
+                      {"name": "Ambush", "id": "1ea3-520b-717b-8d4b", "hidden": true, "primary": false, "targetId": "36cb-ee9b-6208-75ea"}
+                    ],
+                    "constraints": [
+                      {
+                        "id": "2873-e667-69f5-cd5d",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "infoLinks": [{"name": "Ambush", "id": "81cf-f3ce-3bd6-a157", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"}]
                   }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                "infoLinks": [
-                  {"name": "Ambush", "id": "81cf-f3ce-3bd6-a157", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"},
-                  {"name": "Light Troops", "id": "b1ab-c7b0-5442-a21a", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}
                 ]
               }
             ]
@@ -5319,13 +5647,13 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
                     "entryLinks": [
                       {
-                        "name": "Lance Enchant",
+                        "name": "Great Weapon Enchant",
                         "id": "95be-3032-4100-2323",
                         "collapsible": true,
                         "collective": true,
                         "hidden": false,
                         "sortIndex": 1,
-                        "targetId": "62ea-3698-ba38-4351",
+                        "targetId": "715e-8dd6-6d97-9f91",
                         "type": "selectionEntryGroup",
                         "constraints": [
                           {
@@ -6076,13 +6404,13 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                     "entryLinks": [
                       {
-                        "name": "Lance Enchant",
+                        "name": "Great Weapon Enchant",
                         "id": "8552-a842-53ed-91cd",
                         "collapsible": true,
                         "collective": true,
                         "hidden": false,
                         "sortIndex": 1,
-                        "targetId": "62ea-3698-ba38-4351",
+                        "targetId": "715e-8dd6-6d97-9f91",
                         "type": "selectionEntryGroup",
                         "constraints": [
                           {
@@ -6407,10 +6735,11 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Strider (Forest)"}]
           },
           {"name": "Looted Booze", "id": "7362-cf11-fdb2-24e1", "hidden": false, "targetId": "19dc-3dfd-09e5-22e5", "type": "profile"},
-          {"name": "Drunkard", "id": "8345-cd76-2abc-3940", "hidden": false, "targetId": "5f67-f77c-989b-bcec", "type": "profile"},
           {"name": "Swiftstride", "id": "30d6-49af-6194-7302", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Primal Instinct", "id": "7c85-8c75-9509-9f39", "hidden": false, "targetId": "bac1-01cb-764e-6715", "type": "profile"},
-          {"name": "Hand Weapon", "id": "f912-3a26-a9d4-19bf", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "f912-3a26-a9d4-19bf", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Light Troops", "id": "deb5-89e9-0ef5-9a98", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
+          {"name": "Vanguard", "id": "7182-b63e-5c36-4383", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -6500,7 +6829,7 @@
               {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Strider (Forest), Looted Booze, Drunkard, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Strider (Forest), Looted Booze, Swiftstride, Light Troops, Vanguard", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -6822,6 +7151,26 @@
                 ]
               }
             ],
+            "modifiers": [
+              {
+                "field": "e699-6551-d4bd-4119",
+                "type": "set",
+                "value": 200,
+                "conditions": [
+                  {
+                    "childId": "bf19-2ae3-58d2-5ff5",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "root-entry-self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
             "selectionEntries": [
               {
                 "name": "Throwing Weapons (4+)",
@@ -7010,13 +7359,13 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
                     "entryLinks": [
                       {
-                        "name": "Lance Enchant",
+                        "name": "Great Weapon Enchant",
                         "id": "ad85-b4f5-03bd-856a",
                         "collapsible": true,
                         "collective": true,
                         "hidden": false,
                         "sortIndex": 1,
-                        "targetId": "62ea-3698-ba38-4351",
+                        "targetId": "715e-8dd6-6d97-9f91",
                         "type": "selectionEntryGroup",
                         "constraints": [
                           {
@@ -9488,20 +9837,12 @@
                 "scope": "parent",
                 "shared": true,
                 "type": "max",
-                "value": 15
+                "value": 20
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}],
             "infoLinks": [
               {"name": "Insignificant", "id": "dc66-b816-1859-8805", "hidden": false, "targetId": "f48c-19de-c165-c406", "type": "profile"},
-              {
-                "name": "Ambush",
-                "id": "39fc-e4a6-b493-ecf5",
-                "hidden": false,
-                "targetId": "3bc5-40b3-2dc8-4226",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Ambush (Battlefield Edge)"}]
-              },
               {"name": "Vanguard", "id": "022d-57fa-5f62-fc2a", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"},
               {
                 "name": "Strider",
@@ -9528,11 +9869,7 @@
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "5", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {
-                    "name": "Rules",
-                    "$text": "Insignificant, Ambush (Battlefield Edge), Vanguard, Strider (Forest), Pack Tactics, Swiftstride, Unruly",
-                    "typeId": "e392-8a7b-7124-ec0d"
-                  }
+                  {"name": "Rules", "$text": "Insignificant, Vanguard, Strider (Forest), Pack Tactics, Swiftstride, Unruly", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -9578,6 +9915,42 @@
                   {"name": "Base", "$text": "25×50", "typeId": "a8c6-520e-1327-a8bc"},
                   {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
                 ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Options",
+            "id": "2aef-fe0b-f438-65b5",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "selectionEntries": [
+              {
+                "name": "Ambush (Battlefield Edge)",
+                "id": "f76d-bb02-b2d8-47ff",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Ambush Battlefield Edge", "id": "fb74-ef73-afee-8904", "hidden": true, "primary": false, "targetId": "330a-8d44-4e14-5327"}],
+                "constraints": [
+                  {
+                    "id": "5c6c-76a4-fda1-3665",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Ambush", "id": "67ce-c634-96ee-0f64", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"}]
               }
             ]
           }
@@ -10920,44 +11293,6 @@
               {"name": "Primal Instinct", "id": "8fdc-2e44-3a4d-5bdb", "hidden": false, "targetId": "bac1-01cb-764e-6715", "type": "profile"},
               {"name": "Hand Weapon", "id": "93fa-7d54-b836-a32c", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
-            "modifiers": [
-              {
-                "field": "6819-2a86-5a92-b1b6",
-                "type": "set",
-                "value": 12,
-                "conditions": [
-                  {
-                    "childId": "36cb-ee9b-6208-75ea",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "root-entry-self",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "field": "6819-2a86-5a92-b1b6",
-                "type": "set",
-                "value": 12,
-                "conditions": [
-                  {
-                    "childId": "330a-8d44-4e14-5327",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "root-entry-self",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ],
             "profiles": [
               {
                 "name": "Centaurs (Global)",
@@ -11339,6 +11674,115 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Special Rules",
+                "id": "e720-6a31-ea37-05e8",
+                "collective": true,
+                "defaultSelectionEntryId": "none",
+                "hidden": false,
+                "sortIndex": 4,
+                "constraints": [
+                  {
+                    "id": "504d-6d9c-6276-e6f8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "fffa-700d-567b-0ef6",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Light Troops and Vanguard",
+                    "id": "9294-fee8-2c3a-2605",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "58d4-2bc1-3a7e-6fa3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "infoLinks": [
+                      {"name": "Light Troops", "id": "67a2-72bd-5164-5a62", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
+                      {"name": "Vanguard", "id": "8d69-4bff-fad2-ad50", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"}
+                    ]
+                  },
+                  {
+                    "name": "Vanguard",
+                    "id": "7fbf-fb71-d6f2-4532",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "24df-f4e3-ef43-3695",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "infoLinks": [{"name": "Vanguard", "id": "d248-9839-b7b1-d93c", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"}]
+                  },
+                  {
+                    "name": "Drunkard",
+                    "id": "a1cb-9a40-ca33-907a",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "7231-b4cf-4ebf-85b2",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "infoLinks": [{"name": "Drunkard", "id": "5245-579f-5b3e-fa0f", "hidden": false, "targetId": "5f67-f77c-989b-bcec", "type": "profile"}]
+                  }
+                ]
               }
             ]
           }
@@ -11566,7 +12010,6 @@
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
             "infoLinks": [
-              {"name": "Light Troops", "id": "9d3c-0974-2996-2efb", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {
                 "name": "Strider",
                 "id": "55b8-24d7-fe12-c9d3",
@@ -11657,7 +12100,7 @@
                   {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Light Troops, Strider (Forest), Swiftstride, Exclusive (Raiding Chariots)", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Strider (Forest), Swiftstride, Exclusive (Raiding Chariots)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -11771,6 +12214,341 @@
                       {"name": "Type", "$text": "Wildhornspecies,\n\t\tMetal Armour", "typeId": "9b0f-0212-9927-48e3"},
                       {"name": "Base", "$text": "50×100", "typeId": "a8c6-520e-1327-a8bc"},
                       {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Options",
+            "id": "c394-5ae0-50e8-010e",
+            "collective": true,
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "sortIndex": 1,
+            "constraints": [
+              {
+                "id": "436c-1bbc-73c0-b60d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "196c-9228-d6c3-99f6",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Light Troops",
+                "id": "6dc5-d112-fc87-8962",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "3e29-2fd2-57aa-85db",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Light Troops", "id": "8123-6c0e-0fe9-581e", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}]
+              },
+              {
+                "name": "Standard Bearer",
+                "id": "f8a3-1328-0e01-c0de",
+                "collective": true,
+                "comment": "restriction: Only if the unit has at least 3 models",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "associations": [
+                  {
+                    "name": "Standard Bearer",
+                    "id": "66af-e6de-f929-d476",
+                    "childId": "29db-9091-275f-34b5",
+                    "childName": "Raiding Chariot",
+                    "max": 1,
+                    "min": 1,
+                    "scope": "parent"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9cc8-9cce-ffe0-1b48",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "entryLinks": [
+                  {
+                    "name": "Banner Enchant",
+                    "id": "ed0e-bb35-ca5b-ac78",
+                    "collapsible": true,
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "16d5-2950-c275-af58",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {
+                        "id": "79b3-6b7e-76ee-f160",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [{"name": "Standard Bearer", "id": "8256-17e0-4526-7f4e", "hidden": false, "targetId": "6f1b-033a-b249-8280", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "29db-9091-275f-34b5",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 3
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Command Group",
+            "id": "9601-99b6-7ea2-9c70",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Musician",
+                "id": "1c0d-1517-df73-daa9",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "associations": [{"name": "Musician", "id": "a77a-4fb5-917b-1b69", "childId": "29db-9091-275f-34b5", "childName": "Raiding Chariot", "max": 1, "min": 1, "scope": "parent"}],
+                "constraints": [
+                  {
+                    "id": "e84d-f64b-7d67-6439",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Musician", "id": "809f-4414-8758-6e88", "hidden": false, "targetId": "daca-7fcd-9a96-7af0", "type": "profile"}]
+              },
+              {
+                "name": "Totem Bearer",
+                "id": "3600-a6e7-70cf-75cf",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "466b-8a29-e1d4-c3e3",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [
+                  {"name": "Totem Bearer", "id": "cd35-f7a9-e74d-0509", "hidden": false, "targetId": "a406-6791-8ca2-3626", "type": "profile"},
+                  {"name": "Totem Bearers", "id": "98e8-7f7d-b869-c517", "hidden": false, "targetId": "47c8-75c1-ad86-fa45", "type": "profile"}
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Bound Spell",
+                    "id": "ef5a-98b8-4700-163e",
+                    "collective": true,
+                    "defaultSelectionEntryId": "7a8c-adf0-9361-3ece",
+                    "hidden": false,
+                    "sortIndex": 1,
+                    "constraints": [
+                      {
+                        "id": "e814-fed5-f13a-baac",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "ce34-274d-a681-d788",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Black Wing Totem",
+                        "id": "e5b9-2e9a-27ad-ad02",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "10cf-d972-25bf-8f52",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [{"name": "Black Wing Totem", "id": "46ce-9d39-fad6-ea76", "hidden": false, "targetId": "44a9-de7e-5aae-9b55", "type": "profile"}]
+                      },
+                      {
+                        "name": "Blooded Horn Totem",
+                        "id": "ece8-c73f-2ce5-33a5",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "7d18-5102-238d-987d",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [{"name": "Blooded Horn Totem", "id": "6416-0427-89cf-8195", "hidden": false, "targetId": "571b-d1be-dd80-4026", "type": "profile"}]
+                      },
+                      {
+                        "name": "Clouded Eye Totem",
+                        "id": "58db-8769-71a6-a6ac",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 3,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "32f9-b3df-8a28-857a",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [{"name": "Clouded Eye Totem", "id": "1a82-0878-2706-3008", "hidden": false, "targetId": "9d99-7fa0-4ac1-efd9", "type": "profile"}]
+                      },
+                      {
+                        "name": "Gnarled Hide Totem",
+                        "id": "6abc-8586-6d79-2cf8",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 4,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "53bc-f470-dd45-9485",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [{"name": "Gnarled Hide Totem", "id": "7da3-4a63-17be-5000", "hidden": false, "targetId": "64fc-8dc6-b16d-659b", "type": "profile"}]
+                      }
                     ]
                   }
                 ]
@@ -11934,7 +12712,8 @@
                   }
                 ]
               },
-              {"name": "Innate Weapons", "id": "5175-9a49-c1c2-9737", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+              {"name": "Innate Weapons", "id": "5175-9a49-c1c2-9737", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+              {"name": "Insignificant", "id": "e16b-830d-979f-d3fb", "hidden": false, "targetId": "f48c-19de-c165-c406", "type": "profile"}
             ],
             "profiles": [
               {
@@ -11948,7 +12727,7 @@
                   {"name": "Mar", "$text": "7", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Strider (Forest), Swiftstride, Unruly", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Strider (Forest), Swiftstride, Unruly, Insignificant", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -12279,7 +13058,10 @@
         "collective": true,
         "hidden": false,
         "type": "model",
-        "categoryLinks": [{"name": "⟨Hgt:3⟩", "id": "5d2f-b994-f37e-76ca", "hidden": true, "primary": false, "targetId": "8425-1339-fedd-7297"}],
+        "categoryLinks": [
+          {"name": "⟨Hgt:3⟩", "id": "5d2f-b994-f37e-76ca", "hidden": true, "primary": false, "targetId": "8425-1339-fedd-7297"},
+          {"name": "Ambush Predators", "id": "41c6-841f-1c48-2d1e", "hidden": false, "primary": false, "targetId": "809a-41a0-113a-5af8"}
+        ],
         "constraints": [
           {
             "id": "4ef7-b2ff-515e-3d82",
@@ -12561,7 +13343,8 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "Devastating Charge (Distracting)"}]
               },
-              {"name": "Innate Weapons", "id": "c297-1d8e-482f-da4c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+              {"name": "Innate Weapons", "id": "c297-1d8e-482f-da4c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+              {"name": "Hit and Run", "id": "4e4b-5d14-5b0a-d9d7", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"}
             ],
             "profiles": [
               {
@@ -12575,7 +13358,7 @@
                   {"name": "Mar", "$text": "9", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Skirmisher, Fly, Strider (Forest), Light Troops, Swiftstride, Hard Target (1), Scout", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Skirmisher, Fly, Strider (Forest), Light Troops, Swiftstride, Hard Target (1), Scout, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -13241,7 +14024,7 @@
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
               {"name": "Rules", "$text": "Rage, Stomp Attack (D6)", "typeId": "b4ba-0abc-3bab-171b"},
-              {"name": "Tags", "$text": "Giant, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
+              {"name": "Tags", "$text": "Giant", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
           {
@@ -13252,7 +14035,7 @@
             "typeName": "Size",
             "characteristics": [
               {"name": "Height", "$text": "5", "typeId": "7606-12ef-d609-88b4"},
-              {"name": "Type", "$text": "Giant,\n\t\tLight Armour", "typeId": "9b0f-0212-9927-48e3"},
+              {"name": "Type", "$text": "Giant", "typeId": "9b0f-0212-9927-48e3"},
               {"name": "Base", "$text": "50×75", "typeId": "a8c6-520e-1327-a8bc"},
               {"name": "Rarity", "$text": "Uncommon", "typeId": "117e-0987-cb97-4ccc"}
             ]
@@ -13338,15 +14121,16 @@
                 "infoLinks": [{"name": "Giant Club", "id": "2b31-0e57-59ca-ac4a", "hidden": false, "targetId": "a636-8e62-64b3-06ba", "type": "profile"}]
               },
               {
-                "name": "Beer Barrel",
-                "id": "1ba4-98a5-1ce3-56b3",
+                "name": "Beast Axe",
+                "id": "c8a0-e429-e29f-0619",
                 "collective": true,
                 "hidden": false,
+                "import": true,
                 "sortIndex": 3,
                 "type": "upgrade",
                 "constraints": [
                   {
-                    "id": "f57d-41bd-98c2-38a6",
+                    "id": "3cc9-9056-da3f-e1e2",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -13357,8 +14141,8 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
-                "infoLinks": [{"name": "Beer Barrel", "id": "521d-6244-4684-fde0", "hidden": false, "targetId": "f8a3-9eeb-36be-252a", "type": "profile"}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Beast Axe", "id": "63b2-ab49-7055-e50b", "hidden": false, "targetId": "85dd-07b7-c42b-e10c", "type": "profile"}]
               }
             ]
           },
@@ -13390,7 +14174,7 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
-                "infoLinks": [{"name": "Big Brother", "id": "fc87-6286-c7fa-4e3a", "hidden": false, "targetId": "f207-5e9d-fd90-66e0", "type": "profile"}]
+                "infoLinks": [{"name": "Big Brother", "id": "fc87-6286-c7fa-4e3a", "hidden": false, "targetId": "032f-314d-f2e7-013d", "type": "profile"}]
               }
             ]
           }
@@ -14776,9 +15560,10 @@
         "infoLinks": [{"name": "Crown of Madness", "id": "9c01-1bb6-3531-3085", "hidden": false, "targetId": "d66e-fecb-cff8-9b05", "type": "profile"}]
       },
       {
-        "name": "Spirit Caller's Charm",
+        "name": "Spirit Caller’s Charm",
         "id": "204a-fd82-4b46-0f72",
         "collective": true,
+        "comment": "alias: Spirit Caller's Charm",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -14821,7 +15606,7 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
-        "infoLinks": [{"name": "Spirit Caller's Charm", "id": "cf48-e904-56fc-69b3", "hidden": false, "targetId": "d498-e313-27fe-f91a", "type": "profile"}]
+        "infoLinks": [{"name": "Spirit Caller’s Charm", "id": "cf48-e904-56fc-69b3", "hidden": false, "targetId": "d498-e313-27fe-f91a", "type": "profile"}]
       },
       {
         "name": "Rain Augur Brew",
@@ -15052,7 +15837,7 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "e025-e01f-615f-53e7", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "a0f7-2191-f540-95f8",
             "collective": true,
             "hidden": false,
@@ -15243,7 +16028,7 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "b14b-8611-65ae-f686", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "537c-7afe-2412-7641",
             "collective": true,
             "hidden": false,
@@ -15363,6 +16148,17 @@
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "a80c-a1a1-d46d-295f", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
             "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
+          },
+          {
+            "name": "Twin Hungers",
+            "id": "3e60-e386-436e-7440",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 7,
+            "targetId": "aa73-bbed-aad1-3ca5",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "78a3-13c3-34c3-cc42", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       },
@@ -15374,9 +16170,10 @@
         "hidden": false,
         "entryLinks": [
           {
-            "name": "Spirit Caller's Charm",
+            "name": "Spirit Caller’s Charm",
             "id": "d321-d07a-178c-3c96",
             "collective": true,
+            "comment": "alias: Spirit Caller's Charm",
             "hidden": false,
             "sortIndex": 1,
             "targetId": "204a-fd82-4b46-0f72",
@@ -15667,6 +16464,82 @@
             "targetId": "4e0f-7482-7833-c25a",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "7fa9-bc0b-f26b-2c59", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          }
+        ]
+      },
+      {
+        "name": "Great Weapon Enchant",
+        "id": "715e-8dd6-6d97-9f91",
+        "collective": true,
+        "defaultSelectionEntryId": "none",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Touch of Greatness",
+            "id": "18d8-42a3-cd3a-b133",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "7cfc-3b95-6969-929b",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "d49c-518c-7f29-cf46", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Vorpal Binding",
+            "id": "a23c-69ef-1d08-0914",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "dc43-9d4c-3ef7-5c8c",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "86c5-8f1b-91a7-3a7d", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "King Slayer",
+            "id": "3fe4-7d71-9c0a-85d7",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "d9bd-9ee6-564b-e050",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "9f79-d0e8-6dd1-f7b7", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Giant Slayer",
+            "id": "4e0b-3196-0ba4-6051",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "ec30-2e97-7e13-f776",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "5b83-7532-cc4c-7eb1", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Supernatural Dexterity",
+            "id": "5b2e-7579-5324-78ce",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "971e-65ca-9600-76d6",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "185b-6139-0516-f89a", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
+          },
+          {
+            "name": "Fatal Folly",
+            "id": "bec3-7569-267b-a45a",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "e284-7af5-04f2-0adc",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "ae32-197e-aac7-90b0", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       }

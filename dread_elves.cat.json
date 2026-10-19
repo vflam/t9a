@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 394,
+    "revision": 395,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -334,6 +334,55 @@
           },
           {
             "field": "0601-acfa-4dbe-8218",
+            "type": "ceil",
+            "value": -1,
+            "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Decorated Corsair",
+        "id": "35aa-50b3-dd4c-b49e",
+        "comment": "Uncommon",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "121f-b8de-4cab-22cf",
+            "comment": "Uncommon",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of **Decorated Corsair** (max {value}, **Uncommon**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Uncommon",
+            "field": "121f-b8de-4cab-22cf",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 1500
+              }
+            ]
+          },
+          {
+            "field": "121f-b8de-4cab-22cf",
             "type": "ceil",
             "value": -1,
             "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
@@ -877,7 +926,7 @@
         "typeId": "9f1d-8cd5-aa75-60a8",
         "typeName": "Artefact",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "5679-0040-2585-071a"}],
-        "characteristics": [{"name": "Artefact", "$text": "", "typeId": "d5ea-130f-c160-2568"}]
+        "characteristics": [{"name": "Artefact", "$text": "The bearer can cast <b>Whispers of the Veil</b> (Evocation) as a Bound Spell (4+).", "typeId": "d5ea-130f-c160-2568"}]
       },
       {
         "name": "Coastal Predator",
@@ -1073,36 +1122,6 @@
             "name": "Rule",
             "$text": "When casting a Learned Spell, any Dispelling Roll made against its Casting Roll suffers a −1 modifier.",
             "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
-      },
-      {
-        "name": "Kraken’s Hide",
-        "id": "f772-5050-456f-7f43",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The wearer gains +1 Armour and <b>Strider (Water Terrain)</b>.", "typeId": "5e36-ea13-a37c-73d0"}],
-        "modifiers": [
-          {
-            "affects": "self.profiles.Defensive",
-            "comment": "<conditional> see rule",
-            "field": "00fe-697b-eb17-c206",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 1
-          },
-          {
-            "affects": "entries.recursive.profiles.Defensive",
-            "comment": "<conditional> see rule",
-            "field": "00fe-697b-eb17-c206",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 1,
-            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
       },
@@ -1313,21 +1332,6 @@
         "characteristics": [{"name": "Rule", "$text": "The “Dread Acolyte” model part gains <b>Artistry of Death</b>, Paired Weapons and Temple.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
-        "name": "Transcendence",
-        "id": "ecbb-aaae-fdfa-3996",
-        "hidden": false,
-        "typeId": "1c2a-3d58-9c7c-a174",
-        "typeName": "Weapon Enchant",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [
-          {
-            "name": "Weapon Enchant",
-            "$text": "For each HP loss the wielder inflicts with this weapon on enemy models, it gains +1 Str and +1 AP, up to a maximum of +2 each, with Duration: Permanent.",
-            "typeId": "0817-5783-f763-200f"
-          }
-        ]
-      },
-      {
         "name": "Under the Cover of Mists",
         "id": "b1bb-66c1-7a1e-dc33",
         "hidden": false,
@@ -1354,6 +1358,63 @@
             "name": "Rule",
             "$text": "The unit gains <b>Irresistible Will</b> and <b>Wizard Conclave (2)</b>. <br> The “Dread Acolyte” model part gains Warlock. <br> The unit selects its spells from: <br>&nbsp;&nbsp;&bull; <i>Ice and Fire</i> (Cosmology) <br>&nbsp;&nbsp;&bull; <i>Whispers of the Veil</i> (Evocation) <br>&nbsp;&nbsp;&bull; <i>Illusory Paths</i> (Witchcraft) <br>&nbsp;&nbsp;&bull; <i>Curse of the Phantom Queen</i> (Hereditary Spell)",
             "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Decorated Corsair",
+        "id": "bbec-5ab4-03cd-7753",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [{"name": "Rule", "$text": "+1 Att", "typeId": "5e36-ea13-a37c-73d0"}],
+        "modifiers": [
+          {"affects": "self.profiles.Offensive", "field": "7e95-b3fb-a6d6-4cd9", "position": 1, "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "field": "7e95-b3fb-a6d6-4cd9",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Hunter's Mark",
+        "id": "67a7-55bf-4b2d-5221",
+        "hidden": false,
+        "typeId": "1c2a-3d58-9c7c-a174",
+        "typeName": "Weapon Enchant",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
+        "characteristics": [{"name": "Weapon Enchant", "$text": "Afflict(Weakness(Beast, Mount))", "typeId": "0817-5783-f763-200f"}]
+      },
+      {
+        "name": "Big Brother",
+        "id": "85bd-bec3-ea84-6f85",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The model’s HP are <b>set</b> to 8, its base size is changed to 75×100 mm, and the roll for the number of hits it does with its <b>Stomp Attack</b> is <b>Maximised</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.profiles.Defensive", "field": "78b5-478f-5615-ac81", "position": 1, "scope": "non-upgrade-entry-self", "type": "set", "value": 8},
+          {
+            "affects": "entries.recursive.profiles.Defensive",
+            "field": "78b5-478f-5615-ac81",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "set",
+            "value": 8,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
       }
@@ -1774,6 +1835,24 @@
                                 "value": 0
                               }
                             ]
+                          },
+                          {
+                            "field": "hidden",
+                            "type": "set",
+                            "value": true,
+                            "conditions": [
+                              {
+                                "childId": "cd48-5f1f-d2ff-34d6",
+                                "field": "selections",
+                                "includeChildForces": false,
+                                "includeChildSelections": true,
+                                "percentValue": false,
+                                "scope": "root-entry-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
                           }
                         ]
                       },
@@ -1816,6 +1895,24 @@
                                 "shared": true,
                                 "type": "atMost",
                                 "value": 0
+                              }
+                            ]
+                          },
+                          {
+                            "field": "hidden",
+                            "type": "set",
+                            "value": true,
+                            "conditions": [
+                              {
+                                "childId": "cd48-5f1f-d2ff-34d6",
+                                "field": "selections",
+                                "includeChildForces": false,
+                                "includeChildSelections": true,
+                                "percentValue": false,
+                                "scope": "root-entry-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
                               }
                             ]
                           }
@@ -2166,50 +2263,6 @@
                   }
                 ],
                 "infoLinks": [{"name": "Shield", "id": "7ef4-6618-20a6-9c3b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
-              },
-              {
-                "name": "Kraken's Hide",
-                "id": "7f6b-ed54-d7e9-8ae9",
-                "collective": true,
-                "comment": "restriction: without Mount only",
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "c0bf-fc3f-9fe1-a7aa",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-                "infoLinks": [{"name": "Kraken’s Hide", "id": "87c8-72ee-42c5-4969", "hidden": false, "targetId": "f772-5050-456f-7f43", "type": "profile"}],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "db21-6ca1-547b-551a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
               }
             ],
             "selectionEntryGroups": [
@@ -2577,6 +2630,88 @@
                     "infoLinks": [
                       {"name": "Great Weapon", "id": "3839-2e88-c7f2-4cdb", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"},
                       {"name": "Elven Finesse", "id": "0ff9-f63c-cf1c-f979", "hidden": false, "targetId": "181c-f9d5-5d2c-ceb8", "type": "profile"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Options",
+            "id": "da64-6091-8ad5-aa2b",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 4,
+            "selectionEntries": [
+              {
+                "name": "Decorated Corsair",
+                "id": "cd48-5f1f-d2ff-34d6",
+                "collective": true,
+                "comment": "restriction: Models without Mount only",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Decorated Corsair", "id": "c45a-822a-cd2c-736d", "hidden": true, "primary": false, "targetId": "35aa-50b3-dd4c-b49e"}],
+                "constraints": [
+                  {
+                    "id": "5d10-4f9e-b19e-a040",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Decorated Corsair", "id": "bd86-c2c9-9ded-ad33", "hidden": false, "targetId": "bbec-5ab4-03cd-7753", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "8f29-751f-db8c-5da5",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "266d-e959-67f7-cae7",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "5986-fcce-6cad-dd04",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -3377,50 +3512,6 @@
                       }
                     ],
                     "infoLinks": [{"name": "Shield", "id": "b4a8-9c7c-c4e4-b05e", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
-                  },
-                  {
-                    "name": "Kraken's Hide",
-                    "id": "75fa-118a-bc29-9201",
-                    "collective": true,
-                    "comment": "restriction: without Mount only",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "9290-7d40-4781-6621",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
-                    "infoLinks": [{"name": "Kraken’s Hide", "id": "ca88-d1b1-2422-17b5", "hidden": false, "targetId": "f772-5050-456f-7f43", "type": "profile"}],
-                    "modifiers": [
-                      {
-                        "field": "hidden",
-                        "type": "set",
-                        "value": true,
-                        "conditions": [
-                          {
-                            "childId": "db21-6ca1-547b-551a",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": true,
-                            "percentValue": false,
-                            "scope": "root-entry-self",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
                   }
                 ]
               },
@@ -3800,6 +3891,19 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 4,
+            "constraints": [
+              {
+                "id": "320c-1d63-a18a-d417",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
             "selectionEntries": [
               {
                 "name": "Commanding Presence (Academy)",
@@ -3823,6 +3927,57 @@
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
                 "infoLinks": [{"name": "Commanding Presence", "id": "76f6-f099-3dc9-79eb", "hidden": false, "targetId": "d374-5567-bff4-5ce0", "type": "profile"}]
+              },
+              {
+                "name": "Decorated Corsair",
+                "id": "97b9-2ac6-060b-16df",
+                "collective": true,
+                "comment": "restriction: Models without Mount only",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Decorated Corsair", "id": "502b-4284-afdc-5471", "hidden": true, "primary": false, "targetId": "35aa-50b3-dd4c-b49e"}],
+                "constraints": [
+                  {
+                    "id": "0669-3899-4ad5-f7c8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Decorated Corsair", "id": "7790-43c3-409f-19f1", "hidden": false, "targetId": "bbec-5ab4-03cd-7753", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "8f29-751f-db8c-5da5",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -3868,14 +4023,7 @@
           },
           {"name": "Hidden", "id": "d2a3-4c86-d48c-fe09", "hidden": false, "targetId": "f72f-05e5-b3d1-9bfe", "type": "profile"},
           {"name": "Light Troops", "id": "a6ad-c81b-ea3d-3957", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
-          {
-            "name": "Distracting",
-            "id": "2654-82fc-2809-ef3e",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "2654-82fc-2809-ef3e", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {
             "name": "First Strike",
             "id": "e82f-d333-6ebe-3718",
@@ -3964,7 +4112,7 @@
               {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Distracting", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -4208,6 +4356,32 @@
               {"name": "Base", "$text": "20×20", "typeId": "a8c6-520e-1327-a8bc"},
               {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
             ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Curse of the Phantom Queen",
+            "id": "2258-63f4-2b6e-4037",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "52ae-398d-e572-c3f5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+            "infoLinks": [{"name": "Curse of the Phantom Queen", "id": "800b-6e67-aed1-20df", "hidden": false, "targetId": "dcfa-0483-0d7a-6a82", "type": "profile"}]
           }
         ],
         "selectionEntryGroups": [
@@ -4766,7 +4940,7 @@
             "collapsible": true,
             "collective": true,
             "hidden": false,
-            "sortIndex": 4,
+            "sortIndex": 5,
             "constraints": [
               {
                 "id": "97f5-71ca-6acc-c3a8",
@@ -5615,6 +5789,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Curse of the Phantom Queen",
+                "id": "e816-8fe9-d766-ab2c",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "bba1-fc21-2b51-85a4",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Curse of the Phantom Queen", "id": "2de0-8796-e217-1662", "hidden": false, "targetId": "dcfa-0483-0d7a-6a82", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -7073,7 +7273,7 @@
                 "scope": "parent",
                 "shared": true,
                 "type": "max",
-                "value": 35
+                "value": 30
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 14}],
@@ -7646,7 +7846,7 @@
                 "scope": "parent",
                 "shared": true,
                 "type": "max",
-                "value": 25
+                "value": 20
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 12}],
@@ -7661,7 +7861,6 @@
               },
               {"name": "Daeb Warfare", "id": "f6eb-7926-2aa2-d858", "hidden": false, "targetId": "c011-6351-24fa-3d4b", "type": "profile"},
               {"name": "Light Troops", "id": "3a0b-9e98-a57a-8130", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
-              {"name": "Kraken’s Hide", "id": "4d15-d98e-a756-9888", "hidden": false, "targetId": "f772-5050-456f-7f43", "type": "profile"},
               {
                 "name": "First Strike",
                 "id": "adc3-15c4-d3fa-2e7f",
@@ -7671,7 +7870,15 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Artistry of Death)"}]
               },
               {"name": "Paired Weapons", "id": "531c-ced7-ae35-86c8", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"},
-              {"name": "Hand Weapon", "id": "3be5-e6cf-2fae-8e7c", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "3be5-e6cf-2fae-8e7c", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {
+                "name": "Strider",
+                "id": "5259-f6bf-2987-95ec",
+                "hidden": false,
+                "targetId": "1408-f621-8299-4cc5",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
+              }
             ],
             "modifiers": [
               {
@@ -7705,7 +7912,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Afflict (-1 Di), Daeb Warfare, Light Troops", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Afflict (-1 Di), Daeb Warfare, Light Troops, Strider (Water Terrain)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -7718,9 +7925,9 @@
                   {"name": "HP", "$text": "1", "typeId": "78b5-478f-5615-ac81"},
                   {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
-                  {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
+                  {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Kraken’s Hide", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -8388,7 +8595,6 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Artistry of Death)"}]
               },
-              {"name": "Light Lance", "id": "6846-1a2e-ba2b-3027", "hidden": false, "targetId": "78bf-1cd9-b47f-43d7", "type": "profile"},
               {"name": "Hand Weapon", "id": "f443-4afb-9c19-78db", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
             "modifiers": [
@@ -8453,7 +8659,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "First Strike (Artistry of Death), Light Lance", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "First Strike (Artistry of Death)", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Academy, Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -8560,9 +8766,10 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Shield",
+                    "name": "Lance and Shield",
                     "id": "e612-469d-feb1-b925",
                     "collective": true,
+                    "comment": "alias: Shield",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -8581,7 +8788,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Shield", "id": "2709-534c-371a-d7b3", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
+                    "infoLinks": [
+                      {"name": "Shield", "id": "2709-534c-371a-d7b3", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
+                      {"name": "Lance", "id": "c595-50d2-cadb-58a3", "hidden": false, "targetId": "7732-8bec-981c-6371", "type": "profile"}
+                    ]
                   },
                   {
                     "name": "Repeater Crossbow (3+)",
@@ -8949,6 +9159,17 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "0136-cc6c-9fd6-38ff",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
                     "value": 1
                   }
                 ],
@@ -9512,35 +9733,6 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Hard Target (1)"}]
               },
               {
-                "name": "Devastating Charge",
-                "id": "127a-588e-c0e9-9291",
-                "hidden": false,
-                "targetId": "e052-9518-2b65-26d1",
-                "type": "profile",
-                "modifiers": [
-                  {"field": "name", "type": "set", "value": "Devastating Charge (1 At)"},
-                  {
-                    "affects": "self.profiles.Offensive",
-                    "comment": "<conditional> Charging (Devastating Charge)",
-                    "field": "7e95-b3fb-a6d6-4cd9",
-                    "position": "1",
-                    "scope": "non-upgrade-entry-self",
-                    "type": "increment",
-                    "value": 1
-                  },
-                  {
-                    "affects": "entries.recursive.profiles.Offensive",
-                    "comment": "<conditional> Charging (Devastating Charge)",
-                    "field": "7e95-b3fb-a6d6-4cd9",
-                    "position": "1",
-                    "scope": "non-upgrade-entry-self",
-                    "type": "increment",
-                    "value": 1,
-                    "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
-                  }
-                ]
-              },
-              {
                 "name": "Sweeping Attack",
                 "id": "f4d3-34ad-4f36-bff9",
                 "hidden": false,
@@ -9592,7 +9784,7 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Devastating Charge (1 At), Sweeping Attack (1)", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Sweeping Attack (1)", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Beast", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -10034,7 +10226,14 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Artistry of Death)"}]
               },
               {"name": "Magical Attacks", "id": "a8ba-f43a-4f80-f779", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
-              {"name": "Petrifying Stare", "id": "e431-8eea-add6-d6c3", "hidden": false, "targetId": "cc0a-9d9c-5229-8a0d", "type": "profile"},
+              {
+                "name": "Petrifying Stare",
+                "id": "e431-8eea-add6-d6c3",
+                "hidden": false,
+                "targetId": "cc0a-9d9c-5229-8a0d",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Petrifying Stare (2)"}]
+              },
               {"name": "Hand Weapon", "id": "5839-aca7-c563-a678", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
             "profiles": [
@@ -10079,7 +10278,7 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "First Strike (Artistry of Death), Magical Attacks, Petrifying Stare", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "First Strike (Artistry of Death), Magical Attacks, Petrifying Stare (2)", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Elf, Temple", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -11044,7 +11243,7 @@
                 "scope": "parent",
                 "shared": true,
                 "type": "max",
-                "value": 12
+                "value": 10
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 28}],
@@ -12325,7 +12524,7 @@
                 "hidden": false,
                 "targetId": "ce0e-c1b2-a268-c6da",
                 "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Artistry of Death, 1 At)"}]
+                "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Artistry of Death, Reroll to-hit rolls of ‘1’)"}]
               },
               {"name": "Weapon Master", "id": "e055-e450-f671-f718", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
               {"name": "Halberd", "id": "6288-073a-0006-9fe0", "hidden": false, "targetId": "42b4-4d10-2466-39ce", "type": "profile"},
@@ -12395,7 +12594,11 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "First Strike (Artistry of Death, 1 At), Weapon Master, Halberd, Paired Weapons, Spear", "typeId": "b4ba-0abc-3bab-171b"},
+                  {
+                    "name": "Rules",
+                    "$text": "First Strike (Artistry of Death, Reroll to-hit rolls of ‘1’), Weapon Master, Halberd, Paired Weapons, Spear",
+                    "typeId": "b4ba-0abc-3bab-171b"
+                  },
                   {"name": "Tags", "$text": "Temple, Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -12546,14 +12749,7 @@
           {"name": "Swiftstride", "id": "88f1-9243-43af-86f5", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Terror", "id": "aaeb-27fd-9375-2a7a", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
           {"name": "Coastal Predator", "id": "614e-a7a7-745c-14d9", "hidden": false, "targetId": "a3b7-787a-c4d4-6a86", "type": "profile"},
-          {
-            "name": "Distracting",
-            "id": "404b-4c8b-a489-27fb",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "404b-4c8b-a489-27fb", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {
             "name": "Hard Target",
             "id": "c858-90ae-2410-0258",
@@ -12568,7 +12764,7 @@
             "hidden": false,
             "targetId": "39ee-98b3-7532-8dd3",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Hatred (towards Height (3-5))"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Hatred (VS Height (3-5))"}]
           },
           {
             "name": "Multiple Wounds",
@@ -12576,7 +12772,7 @@
             "hidden": false,
             "targetId": "7230-b501-e62b-1367",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Multiple Wounds (D3, towards Height (3-5))"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Multiple Wounds (D3, VS Height (3-5))"}]
           },
           {
             "name": "Stomp Attack",
@@ -12682,7 +12878,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Coastal Predator, Distracting (1), Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Coastal Predator, Distracting, Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -12697,7 +12893,7 @@
               {"name": "Str", "$text": "7", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "3", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Hatred (towards Height (3-5)), Multiple Wounds (D3, towards Height (3-5)), Stomp Attack (D6)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Hatred (VS Height (3-5)), Multiple Wounds (D3, VS Height (3-5)), Stomp Attack (D6)", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Beast", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -12980,14 +13176,7 @@
           {"name": "Swiftstride", "id": "454a-2384-4922-7889", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Terror", "id": "0b08-cebb-4c9e-f4fb", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
           {"name": "Under the Cover of Mists", "id": "16f5-75bc-512e-8461", "hidden": false, "targetId": "b1bb-66c1-7a1e-dc33", "type": "profile"},
-          {
-            "name": "Distracting",
-            "id": "734b-a54b-fcb3-ce37",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "734b-a54b-fcb3-ce37", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {
             "name": "First Strike",
             "id": "cc51-b466-690b-25b1",
@@ -13074,7 +13263,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Distracting", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -13250,7 +13439,7 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
-                "infoLinks": [{"name": "Big Brother", "id": "c6d1-b657-0af6-7042", "hidden": false, "targetId": "f207-5e9d-fd90-66e0", "type": "profile"}]
+                "infoLinks": [{"name": "Big Brother", "id": "c6d1-b657-0af6-7042", "hidden": false, "targetId": "85bd-bec3-ea84-6f85", "type": "profile"}]
               }
             ]
           }
@@ -14393,7 +14582,7 @@
         "name": "Eye of the Gorgon",
         "id": "d91b-679f-7013-9c43",
         "collective": true,
-        "comment": "restriction: Cannot be taken by units that count towards \"Core\".",
+        "comment": "",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -14423,27 +14612,7 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-        "infoLinks": [{"name": "Eye of the Gorgon", "id": "716b-8f85-2cef-1df7", "hidden": false, "targetId": "5da1-0565-4cef-9200", "type": "profile"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "bc9c-d563-7c81-e5a3",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Eye of the Gorgon", "id": "716b-8f85-2cef-1df7", "hidden": false, "targetId": "5da1-0565-4cef-9200", "type": "profile"}]
       },
       {
         "name": "Caedhren's Pennon",
@@ -14506,7 +14675,7 @@
         "name": "Banner of Urlain",
         "id": "b3ee-1780-a606-1cef",
         "collective": true,
-        "comment": "restriction: Cannot be taken by the Battle Standard Bearer.",
+        "comment": "restriction: Cannot be taken by the Battle Standard Bearer. Cannot be taken by units that count towards \"Core\".",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -14565,6 +14734,24 @@
             "conditions": [
               {
                 "childId": "7227-7a7f-4b51-86d7",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "bc9c-d563-7c81-e5a3",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -14688,43 +14875,6 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "infoLinks": [{"name": "Pride of Gar Daecos", "id": "2f15-aa7b-c84a-bceb", "hidden": false, "targetId": "63bc-e17c-0d28-0e31", "type": "profile"}]
-      },
-      {
-        "name": "Transcendence",
-        "id": "f15c-6a31-fe9f-0861",
-        "collective": true,
-        "comment": "restriction: Enchantment: Lance.",
-        "hidden": false,
-        "type": "upgrade",
-        "categoryLinks": [{"name": "Weapon Enchant", "id": "1df3-5b72-cc34-e664", "hidden": true, "primary": false, "targetId": "c68b-884a-a0d7-b8b4"}],
-        "constraints": [
-          {
-            "id": "e842-7db4-e910-7d27",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "percentValue": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "e420-9089-440a-30fe",
-            "comment": "Legendary",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Legendary**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-        "infoLinks": [{"name": "Transcendence", "id": "05cf-e0d5-d3b5-fe61", "hidden": false, "targetId": "ecbb-aaae-fdfa-3996", "type": "profile"}]
       },
       {
         "name": "Lacerating Touch",
@@ -15153,6 +15303,166 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "infoLinks": [{"name": "Beastmaster’s Vial", "id": "5d8c-7ec8-05e6-86e7", "hidden": false, "targetId": "d700-2ebc-f975-8115", "type": "profile"}]
+      },
+      {
+        "name": "Hunter's Mark",
+        "id": "50f8-9fc7-97f5-f879",
+        "collective": true,
+        "comment": "restriction: Enchantment: Lance. Height 1-4 only.",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Weapon Enchant", "id": "1516-62d5-68d0-40bf", "hidden": true, "primary": false, "targetId": "c68b-884a-a0d7-b8b4"}],
+        "constraints": [
+          {
+            "id": "ea12-20e9-19c1-b682",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "percentValue": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "84f5-e6b6-6016-3b4d",
+            "comment": "Legendary",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Legendary**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "infoLinks": [{"name": "Hunter's Mark", "id": "0cf6-eee0-725b-674b", "hidden": false, "targetId": "67a7-55bf-4b2d-5221", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8ae7-fb8a-bebd-4980",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "8ae7-fb8a-bebd-4980",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5c6c-cc9e-9ab6-e6bd",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "5c6c-cc9e-9ab6-e6bd",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8425-1339-fedd-7297",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "8425-1339-fedd-7297",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b2ef-7b34-2347-daab",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "b2ef-7b34-2347-daab",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -15323,7 +15633,7 @@
         "hidden": false,
         "entryLinks": [
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "caee-545a-02a1-b396",
             "collective": true,
             "hidden": false,
@@ -15548,16 +15858,6 @@
             "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 30}]
           },
           {
-            "name": "Transcendence",
-            "id": "c16e-2398-7861-3f52",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 6,
-            "targetId": "f15c-6a31-fe9f-0861",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "e49c-8ad8-1cb3-5def", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
-          },
-          {
             "name": "Giant Slayer",
             "id": "ac4f-94a6-8a72-6d62",
             "collective": true,
@@ -15566,6 +15866,17 @@
             "targetId": "ec30-2e97-7e13-f776",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "b3b1-27ce-57bd-4854", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Hunter's Mark",
+            "id": "3551-05d4-f2d9-54d1",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "50f8-9fc7-97f5-f879",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "f29d-8e17-25f9-6e40", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       },
@@ -15587,7 +15898,7 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "7b35-7b4d-86b0-972f", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "ff6f-e73f-5f6e-a009",
             "collective": true,
             "hidden": false,
