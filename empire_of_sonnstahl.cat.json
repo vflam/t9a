@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 378,
+    "revision": 379,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -50,55 +50,6 @@
         ]
       },
       {"name": "Imperial Authority", "id": "bfd4-1c45-8b4e-75a4", "comment": "imperialAuthority", "hidden": true},
-      {
-        "name": "Electoral Cavalry or Knightly Orders",
-        "id": "7d98-1498-d9bc-ecd3",
-        "comment": "srar:knightly_electoral",
-        "hidden": true,
-        "constraints": [
-          {
-            "id": "d0ca-239b-5673-9233",
-            "comment": "Common",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of **Electoral Cavalry or Knightly Orders** (max {value}, **Common**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
-          }
-        ],
-        "modifiers": [
-          {
-            "comment": "Common",
-            "field": "d0ca-239b-5673-9233",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1000
-              }
-            ]
-          },
-          {
-            "field": "d0ca-239b-5673-9233",
-            "type": "ceil",
-            "value": -1,
-            "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
-          }
-        ]
-      },
       {
         "name": "Imperial Rocketeer (5+)",
         "id": "c5ed-5477-0c47-da2a",
@@ -247,7 +198,7 @@
         ]
       },
       {
-        "name": "Cannon (4+)",
+        "name": "Imperial Cannon (4+)",
         "id": "f2ff-669d-e94e-d9ec",
         "comment": "Rare",
         "hidden": true,
@@ -258,7 +209,7 @@
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of **Cannon (4+)** (max {value}, **Rare**)",
+            "message": "{roster} has {difference} too many selections of **Imperial Cannon (4+)** (max {value}, **Rare**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -298,7 +249,8 @@
     ],
     "costTypes": [
       {"name": "Imperial Armoury", "id": "8a5a-a70b-5f22-5426", "comment": "costIndicator", "defaultCostLimit": -1, "hidden": true},
-      {"name": "Imperial Auxiliaries", "id": "22a5-b312-12e8-f42d", "comment": "costIndicator", "defaultCostLimit": -1, "hidden": true}
+      {"name": "Imperial Auxiliaries", "id": "22a5-b312-12e8-f42d", "comment": "costIndicator", "defaultCostLimit": -1, "hidden": true},
+      {"name": "Emperor Matthias Stables", "id": "2dd1-3702-e190-748c", "comment": "costIndicator", "defaultCostLimit": -1, "hidden": true}
     ],
     "entryLinks": [
       {
@@ -439,7 +391,7 @@
         "sortIndex": 14,
         "targetId": "b260-84d8-8184-86ac",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Core", "id": "cdd2-e9a9-efec-1026", "hidden": false, "primary": true, "targetId": "fde7-926a-9731-51a5"}]
+        "categoryLinks": [{"name": "Special", "id": "cdd2-e9a9-efec-1026", "hidden": false, "primary": true, "targetId": "a5d7-5262-3871-9d2f"}]
       },
       {
         "name": "Imperial Guard",
@@ -625,6 +577,18 @@
             "shared": true,
             "type": "max",
             "value": 0
+          },
+          {
+            "id": "239a-4168-47d5-a247",
+            "childId": "any",
+            "field": "2dd1-3702-e190-748c",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
           }
         ],
         "modifiers": [
@@ -663,6 +627,25 @@
                 "scope": "roster",
                 "shared": true,
                 "value": 1000
+              }
+            ]
+          },
+          {
+            "field": "239a-4168-47d5-a247",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 1500
               }
             ]
           }
@@ -802,7 +785,7 @@
         ]
       },
       {
-        "name": "Cannon",
+        "name": "Imperial Cannon",
         "id": "2340-df05-229e-44ea",
         "hidden": false,
         "typeId": "6eab-f769-f198-f178",
@@ -1439,21 +1422,6 @@
         ]
       },
       {
-        "name": "Trained Ferocity",
-        "id": "8dc1-25db-3115-a401",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "While Engaged in the same Combined Combat as another friendly unit, the model part benefits from +1 Att and <b>First Strike (Hatred)</b>.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
-      },
-      {
         "name": "Ullor’s Horn",
         "id": "a906-4f67-3f93-7638",
         "hidden": false,
@@ -1543,6 +1511,21 @@
           {
             "name": "Rule",
             "$text": "The model gains <b>Dying Blow</b>, <b>Exclusive (Flagellants)</b>, <b>Fearless</b>, and <b>Unstable</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Lead the Charge",
+        "id": "2489-9107-99a3-b873",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "Combats Containing a Charging model with Lead the Charge add +1 Combat Resolution to the Combined Combat for each Charging friendly unit with Parent Unit or Support Unit Engaged in the Combined Combat. <br>Other units without Lead the Charge gain Maximised Charge Range rolls when Charging the same target as a model with Lead the Charge.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1981,9 +1964,10 @@
                 ]
               },
               {
-                "name": "Pegasus",
+                "name": "Vetian Pegasus",
                 "id": "4668-071d-f0b4-5d32",
                 "collective": true,
+                "comment": "alias: Pegasus",
                 "hidden": false,
                 "sortIndex": 3,
                 "targetId": "6719-6f9e-1ac1-4be1",
@@ -2002,49 +1986,6 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "cda6-3d55-eecf-4914",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Great Griffon",
-                "id": "a834-1ebc-df44-28e6",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 4,
-                "targetId": "ba77-f899-3daf-f704",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "a327-8c29-8275-0289",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -2852,7 +2793,9 @@
         "infoLinks": [
           {"name": "Disciplined", "id": "d707-527f-ad69-bffe", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
           {"name": "First Knight", "id": "47de-da26-d6b0-3335", "hidden": false, "targetId": "8e79-2c19-dd69-4021", "type": "profile"},
-          {"name": "Hand Weapon", "id": "0f87-9b3c-522b-8cd2", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "0f87-9b3c-522b-8cd2", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Weapon Master", "id": "77d8-8eee-3db4-eef5", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
+          {"name": "Shield", "id": "bae6-0d8c-6d40-0e81", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -2888,7 +2831,7 @@
               {"name": "Mar", "$text": "seeMount", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Disciplined, First Knight", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Disciplined, First Knight, Weapon Master", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -2903,7 +2846,7 @@
               {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -3064,6 +3007,30 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}]
+              },
+              {
+                "name": "Great Griffon",
+                "id": "783e-0ac6-5b49-b053",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "targetId": "ba77-f899-3daf-f704",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "10ea-35bc-5513-4b9f",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}]
               }
             ]
           },
@@ -3157,19 +3124,20 @@
                     "value": 1
                   }
                 ]
-              }
-            ],
-            "selectionEntries": [
+              },
               {
-                "name": "Shield",
-                "id": "12fa-9f37-b263-51d8",
+                "name": "Shield Enchant",
+                "id": "af2d-8e85-edc1-f541",
+                "collapsible": true,
                 "collective": true,
                 "hidden": false,
+                "import": true,
                 "sortIndex": 1,
-                "type": "upgrade",
+                "targetId": "f453-fcdb-48e7-2594",
+                "type": "selectionEntryGroup",
                 "constraints": [
                   {
-                    "id": "faa2-f57d-68b0-bdd7",
+                    "id": "e7a9-e522-1c82-6211",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -3179,34 +3147,7 @@
                     "type": "max",
                     "value": 1
                   }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "entryLinks": [
-                  {
-                    "name": "Shield Enchant",
-                    "id": "aaee-8e17-a810-965c",
-                    "collapsible": true,
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "targetId": "f453-fcdb-48e7-2594",
-                    "type": "selectionEntryGroup",
-                    "constraints": [
-                      {
-                        "id": "1a31-5243-1d61-a579",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "infoLinks": [{"name": "Shield", "id": "0b28-8134-a90d-b16b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -3228,17 +3169,6 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "4819-83d3-4d44-5015",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
                     "value": 1
                   }
                 ],
@@ -3663,6 +3593,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "a993-c355-3b97-7b3c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
               }
             ],
             "selectionEntries": [
@@ -3692,6 +3633,55 @@
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [{"name": "General", "id": "5c2d-efe2-aff4-69b6", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"}]
+              },
+              {
+                "name": "Solitary",
+                "id": "428f-187b-4e72-6c83",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "Solitary", "id": "86df-8026-c2c9-83e5", "hidden": true, "primary": false, "targetId": "499f-aeb4-d942-d4bc"}],
+                "constraints": [
+                  {
+                    "id": "14a5-20c1-a4aa-51ea",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Solitary", "id": "2a4e-6fe2-f263-82e8", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"}]
+              },
+              {
+                "name": "Attached",
+                "id": "c25c-6171-2d9e-ea89",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "4147-3745-de91-d5b4",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Attached", "id": "3e40-89f4-5843-feb3", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}]
               }
             ]
           },
@@ -3756,6 +3746,7 @@
                 "name": "Altar of Battle",
                 "id": "4d66-69bc-5268-31c0",
                 "collective": true,
+                "comment": "restriction: *Cannot be taken by Attached",
                 "hidden": false,
                 "sortIndex": 3,
                 "targetId": "ebf1-810b-db17-29cf",
@@ -3773,7 +3764,27 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 280}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 280}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "c25c-6171-2d9e-ea89",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ],
             "selectionEntries": [
@@ -3845,7 +3856,7 @@
                 "scope": "root-entry",
                 "shared": true,
                 "type": "max",
-                "value": 200
+                "value": 100
               }
             ],
             "entryLinks": [
@@ -3914,6 +3925,26 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "b6d9-4232-092d-779a",
+                "type": "set",
+                "value": 200,
+                "conditions": [
+                  {
+                    "childId": "fffd-0772-fb48-80fb",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "root-entry-self",
+                    "shared": true,
+                    "type": "atLeast",
                     "value": 1
                   }
                 ]
@@ -4527,9 +4558,10 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}]
               },
               {
-                "name": "Pegasus",
+                "name": "Vetian Pegasus",
                 "id": "d640-6175-df52-23a8",
                 "collective": true,
+                "comment": "alias: Pegasus",
                 "hidden": false,
                 "sortIndex": 3,
                 "targetId": "6719-6f9e-1ac1-4be1",
@@ -8882,17 +8914,16 @@
           {"name": "Metal Armour", "id": "debc-ae34-9746-f30b", "hidden": true, "primary": false, "targetId": "f98e-90de-1eac-f873"},
           {"name": "Mount", "id": "686c-80ac-2756-3236", "hidden": true, "primary": false, "targetId": "31a4-1a73-082e-1ba9"},
           {"name": "Core Unit", "id": "e083-9cb1-4537-136a", "hidden": true, "primary": false, "targetId": "bc9c-d563-7c81-e5a3"},
-          {"name": "⟨Hgt:2⟩", "id": "61a7-66f7-7e61-69d9", "hidden": true, "primary": false, "targetId": "5c6c-cc9e-9ab6-e6bd"},
-          {"name": "Electoral Cavalry or Knightly Orders", "id": "f28a-ded4-d079-7a63", "hidden": true, "primary": false, "targetId": "7d98-1498-d9bc-ecd3"}
+          {"name": "⟨Hgt:2⟩", "id": "61a7-66f7-7e61-69d9", "hidden": true, "primary": false, "targetId": "5c6c-cc9e-9ab6-e6bd"}
         ],
         "constraints": [
           {
             "id": "d7fc-85ff-0c3a-d02d",
-            "comment": "Regular",
+            "comment": "Common",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Regular**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Common**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -8903,7 +8934,7 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
         "modifiers": [
           {
-            "comment": "Regular",
+            "comment": "Common",
             "field": "d7fc-85ff-0c3a-d02d",
             "type": "increment",
             "value": 1,
@@ -8918,7 +8949,7 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 500
+                "value": 1000
               }
             ]
           },
@@ -9087,7 +9118,7 @@
                       {"name": "Height", "$text": "2", "typeId": "7606-12ef-d609-88b4"},
                       {"name": "Type", "$text": "Human,\n\t\tMetal Armour", "typeId": "9b0f-0212-9927-48e3"},
                       {"name": "Base", "$text": "25×50", "typeId": "a8c6-520e-1327-a8bc"},
-                      {"name": "Rarity", "$text": "Regular", "typeId": "117e-0987-cb97-4ccc"}
+                      {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
                     ]
                   }
                 ]
@@ -9301,8 +9332,7 @@
           {"name": "Metal Armour", "id": "8f8c-262e-e7e8-1933", "hidden": true, "primary": false, "targetId": "f98e-90de-1eac-f873"},
           {"name": "Mount", "id": "755c-01c3-07fc-499d", "hidden": true, "primary": false, "targetId": "31a4-1a73-082e-1ba9"},
           {"name": "Core Unit", "id": "add0-927f-79e3-af84", "hidden": true, "primary": false, "targetId": "bc9c-d563-7c81-e5a3"},
-          {"name": "⟨Hgt:2⟩", "id": "dd0d-de85-52c4-8424", "hidden": true, "primary": false, "targetId": "5c6c-cc9e-9ab6-e6bd"},
-          {"name": "Electoral Cavalry or Knightly Orders", "id": "c1ec-a321-5511-b316", "hidden": true, "primary": false, "targetId": "7d98-1498-d9bc-ecd3"}
+          {"name": "⟨Hgt:2⟩", "id": "dd0d-de85-52c4-8424", "hidden": true, "primary": false, "targetId": "5c6c-cc9e-9ab6-e6bd"}
         ],
         "constraints": [
           {
@@ -9326,19 +9356,6 @@
             "field": "f96b-5e0f-fd04-7f3e",
             "type": "increment",
             "value": 1,
-            "conditions": [
-              {
-                "childId": "921a-1e8f-72c3-f78b",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ],
             "repeats": [
               {
                 "childId": "any",
@@ -9352,101 +9369,6 @@
                 "shared": true,
                 "value": 2500
               }
-            ]
-          },
-          {
-            "comment": "Common",
-            "field": "f96b-5e0f-fd04-7f3e",
-            "type": "set",
-            "value": 0,
-            "conditions": [
-              {
-                "childId": "921a-1e8f-72c3-f78b",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "comment": "Common",
-            "field": "f96b-5e0f-fd04-7f3e",
-            "type": "increment",
-            "value": 1,
-            "conditions": [
-              {
-                "childId": "921a-1e8f-72c3-f78b",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ],
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1000
-              }
-            ]
-          },
-          {
-            "affects": "self.profiles.Size",
-            "field": "117e-0987-cb97-4ccc",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "set",
-            "value": "Common",
-            "conditions": [
-              {
-                "childId": "921a-1e8f-72c3-f78b",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "affects": "entries.recursive.profiles.Size",
-            "field": "117e-0987-cb97-4ccc",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "set",
-            "value": "Common",
-            "conditions": [
-              {
-                "childId": "921a-1e8f-72c3-f78b",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              },
-              {"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}
             ]
           },
           {
@@ -9464,6 +9386,44 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "comment": "Core if a Knight Commander is the General",
+            "field": "category",
+            "type": "set-primary",
+            "value": "fde7-926a-9731-51a5",
+            "conditions": [
+              {
+                "childId": "1f10-86c5-2260-80a3",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "comment": "Core if a Knight Commander is the General",
+            "field": "category",
+            "type": "remove",
+            "value": "bc9c-d563-7c81-e5a3",
+            "conditions": [
+              {
+                "childId": "1f10-86c5-2260-80a3",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
               }
             ]
           }
@@ -9503,7 +9463,11 @@
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
             "infoLinks": [
               {"name": "Swiftstride", "id": "a7b0-7a9e-8f78-2511", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-              {"name": "Hand Weapon", "id": "1767-ec93-128d-ac18", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "1767-ec93-128d-ac18", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Shield", "id": "f66c-75b3-2c30-b092", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
+              {"name": "Weapon Master", "id": "1364-43a5-491c-3a9e", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
+              {"name": "Lance", "id": "ab98-8c37-7513-9dad", "hidden": false, "targetId": "7732-8bec-981c-6371", "type": "profile"},
+              {"name": "Cavalry Pick", "id": "4c02-5ffc-8171-713f", "hidden": false, "targetId": "cecc-12e2-987a-9961", "type": "profile"}
             ],
             "profiles": [
               {
@@ -9532,7 +9496,7 @@
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "5", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -9547,7 +9511,7 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Weapon Master, Lance, Cavalry Pick", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Human, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -9614,110 +9578,8 @@
                       {"name": "Height", "$text": "2", "typeId": "7606-12ef-d609-88b4"},
                       {"name": "Type", "$text": "Human,\n\t\tMetal Armour", "typeId": "9b0f-0212-9927-48e3"},
                       {"name": "Base", "$text": "25×50", "typeId": "a8c6-520e-1327-a8bc"},
-                      {"name": "Rarity", "$text": "Extraordinary", "typeId": "117e-0987-cb97-4ccc"}
+                      {"name": "Rarity", "$text": "Rare", "typeId": "117e-0987-cb97-4ccc"}
                     ]
-                  }
-                ]
-              }
-            ],
-            "selectionEntryGroups": [
-              {
-                "name": "Weapons",
-                "id": "3c99-8973-7a36-ae5b",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 2,
-                "constraints": [
-                  {
-                    "id": "43c5-ed54-b1cd-4b53",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Cavalry Pick",
-                    "id": "007f-47b8-a3da-2e14",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "b7a9-d644-80ba-fb7f",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Cavalry Pick", "id": "472e-c6b6-9aea-2c67", "hidden": false, "targetId": "cecc-12e2-987a-9961", "type": "profile"}]
-                  },
-                  {
-                    "name": "Lance",
-                    "id": "eb7f-ba43-848c-b08e",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "da8e-76f1-d635-af19",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
-                    "infoLinks": [{"name": "Lance", "id": "4614-672d-89ad-8cfe", "hidden": false, "targetId": "7732-8bec-981c-6371", "type": "profile"}]
-                  }
-                ]
-              },
-              {
-                "name": "Options",
-                "id": "883b-f274-3bd4-69a8",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 3,
-                "selectionEntries": [
-                  {
-                    "name": "Shield",
-                    "id": "1d0e-faec-a669-366d",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "9ec7-492f-5663-e678",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 4}],
-                    "infoLinks": [{"name": "Shield", "id": "149d-a337-59c3-5269", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
                   }
                 ]
               }
@@ -10426,14 +10288,6 @@
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 16}],
             "infoLinks": [
-              {
-                "name": "Bodyguard",
-                "id": "23d2-9523-37d6-bd50",
-                "hidden": false,
-                "targetId": "1cd2-570c-ae3d-72ff",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Bodyguard (General, Marshal)"}]
-              },
               {"name": "Disciplined", "id": "2bed-392e-e88a-4d2b", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
               {"name": "Support Unit", "id": "d03d-1179-2f8a-79f1", "hidden": false, "targetId": "f605-33ca-b348-64ee", "type": "profile"},
               {"name": "Insignificant", "id": "ca44-7d52-7ee6-eabc", "hidden": false, "targetId": "f48c-19de-c165-c406", "type": "profile"},
@@ -10451,7 +10305,7 @@
                   {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Bodyguard (General, Marshal), Disciplined, Support Unit, Insignificant", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Disciplined, Support Unit, Insignificant", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -11830,7 +11684,14 @@
               {"name": "Feigned Flight", "id": "ccd4-8100-9782-e6dd", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
               {"name": "Light Troops", "id": "3f6b-8f67-11a7-bc73", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Swiftstride", "id": "f175-184c-dab4-7da9", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-              {"name": "Vanguard", "id": "0418-4676-3b80-9410", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"},
+              {
+                "name": "Vanguard",
+                "id": "0418-4676-3b80-9410",
+                "hidden": false,
+                "targetId": "f930-f7e6-2b9b-81d7",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Vanguard (3)"}]
+              },
               {"name": "Hit and Run", "id": "41a6-816d-ccde-ff8a", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"},
               {"name": "Hand Weapon", "id": "5b0f-87c7-0569-f413", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
@@ -11846,7 +11707,7 @@
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Feigned Flight, Light Troops, Swiftstride, Vanguard, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Feigned Flight, Light Troops, Swiftstride, Vanguard (3), Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -12066,7 +11927,7 @@
                 "id": "7704-ae70-2db4-5757",
                 "collective": true,
                 "hidden": false,
-                "sortIndex": 1,
+                "sortIndex": 2,
                 "type": "upgrade",
                 "associations": [{"name": "Musician", "id": "dcfc-0cc6-f732-f48b", "childId": "1b5b-6d24-17a6-b942", "childName": "Reiter", "max": 1, "min": 1, "scope": "parent"}],
                 "constraints": [
@@ -12084,6 +11945,56 @@
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
                 "infoLinks": [{"name": "Musician", "id": "b4f9-8ec2-a5a3-1962", "hidden": false, "targetId": "daca-7fcd-9a96-7af0", "type": "profile"}]
+              },
+              {
+                "name": "Standard Bearer",
+                "id": "7934-d007-6fd5-5577",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "associations": [{"name": "Standard Bearer", "id": "9363-c19b-f2e4-c5d7", "childId": "1b5b-6d24-17a6-b942", "childName": "Reiter", "max": 1, "min": 1, "scope": "parent"}],
+                "constraints": [
+                  {
+                    "id": "e7d4-73fa-4d2c-95c0",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "entryLinks": [
+                  {
+                    "name": "Banner Enchant",
+                    "id": "3851-27ac-d07a-78c9",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "5f0d-7e46-35d2-7071",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {
+                        "id": "db3f-b95b-1138-1810",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [{"name": "Standard Bearer", "id": "a927-7400-d6b8-4267", "hidden": false, "targetId": "6f1b-033a-b249-8280", "type": "profile"}]
               }
             ]
           }
@@ -12419,9 +12330,10 @@
                 ]
               },
               {
-                "name": "Cannon (4+)",
+                "name": "Imperial Cannon (4+)",
                 "id": "78ac-8e3d-8a21-e2e2",
                 "collective": true,
+                "comment": "alias: Cannon (4+)",
                 "hidden": false,
                 "sortIndex": 4,
                 "type": "model",
@@ -12709,14 +12621,6 @@
         "infoLinks": [
           {"name": "Fearless", "id": "71fc-82e5-635c-e76e", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {
-            "name": "Beacon of Courage",
-            "id": "4d72-cb79-d1f0-f8d6",
-            "hidden": false,
-            "targetId": "6bda-50de-6030-e083",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Beacon of Courage (6)"}]
-          },
-          {
             "name": "Random Movement",
             "id": "8814-47d9-058e-5747",
             "hidden": false,
@@ -12813,7 +12717,8 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Grind Attack (3D3)"}]
           },
           {"name": "Steam Cannon", "id": "0a45-9774-7c08-fbd4", "hidden": false, "targetId": "2156-c180-55b8-71b4", "type": "profile"},
-          {"name": "Innate Weapons", "id": "afe7-ad3b-fb73-4ae8", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "afe7-ad3b-fb73-4ae8", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Courageous", "id": "c6f3-a5f2-849e-e7db", "hidden": false, "targetId": "1920-25d1-8372-a182", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -12867,11 +12772,7 @@
               {"name": "Mar", "$text": "2D6", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {
-                "name": "Rules",
-                "$text": "Fearless, Beacon of Courage (6), Random Movement (2D6), Solitary, Steam Powered, Stubborn, Terror, Unstable",
-                "typeId": "e392-8a7b-7124-ec0d"
-              }
+              {"name": "Rules", "$text": "Courageous, Fearless, Random Movement (2D6), Solitary, Steam Powered, Stubborn, Terror, Unstable", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -13497,7 +13398,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Emperor Matthias Stables", "typeId": "2dd1-3702-e190-748c", "value": 1}],
         "infoLinks": [
           {"name": "Fly", "id": "24c7-4b7a-2712-f25f", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
           {"name": "Meeting of Minds", "id": "252b-3260-8310-854d", "hidden": false, "targetId": "9404-f245-4dca-d02f", "type": "profile"},
@@ -13520,7 +13421,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Stomp Attack (D6)"}]
           },
-          {"name": "Innate Weapons", "id": "00cc-687b-f608-427f", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "00cc-687b-f608-427f", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Lead the Charge", "id": "e0f8-e9f1-08e3-b4d5", "hidden": false, "targetId": "2489-9107-99a3-b873", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -13556,7 +13458,7 @@
               {"name": "Mar", "$text": "7", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Fly, Meeting of Minds, Solitary, Swiftstride, Terror", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Fly, Lead the Charge, Meeting of Minds, Solitary, Swiftstride, Terror", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -13633,13 +13535,12 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Emperor Matthias Stables", "typeId": "2dd1-3702-e190-748c", "value": 1}],
         "infoLinks": [
           {"name": "Fly", "id": "d024-a774-3bba-f085", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
           {"name": "Light Troops", "id": "a62d-6142-b3b8-e8c5", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {"name": "Solitary", "id": "b6a5-af9f-478c-318c", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
           {"name": "Swiftstride", "id": "32de-8cc0-59ea-da62", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-          {"name": "Trained Ferocity", "id": "9890-7764-a4b1-4959", "hidden": false, "targetId": "8dc1-25db-3115-a401", "type": "profile"},
           {
             "name": "Stomp Attack",
             "id": "ff54-2912-7636-971e",
@@ -13648,7 +13549,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Stomp Attack (D3)"}]
           },
-          {"name": "Innate Weapons", "id": "a74a-a7dd-ae2d-fde8", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "a74a-a7dd-ae2d-fde8", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Lead the Charge", "id": "a55c-6fc0-d2e2-617c", "hidden": false, "targetId": "2489-9107-99a3-b873", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -13684,7 +13586,7 @@
               {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Fly, Light Troops, Solitary, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Fly, Lead the Charge, Light Troops, Solitary, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -13714,7 +13616,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "3", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Trained Ferocity, Stomp Attack (D3)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Stomp Attack (D3)", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Beast, Mount", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -13850,9 +13752,10 @@
         ]
       },
       {
-        "name": "Pegasus",
+        "name": "Vetian Pegasus",
         "id": "6719-6f9e-1ac1-4be1",
         "collective": true,
+        "comment": "alias: Pegasus",
         "hidden": false,
         "type": "mount",
         "categoryLinks": [
@@ -13876,7 +13779,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Emperor Matthias Stables", "typeId": "2dd1-3702-e190-748c", "value": 1}],
         "infoLinks": [
           {"name": "Fly", "id": "e9db-b083-cae9-c4e2", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
           {"name": "Light Troops", "id": "d558-06e2-12ee-f843", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -13889,7 +13792,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Hard Target (1)"}]
           },
-          {"name": "Innate Weapons", "id": "93e0-ff1e-a12f-6282", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "93e0-ff1e-a12f-6282", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Lead the Charge", "id": "7105-758d-1923-9ddd", "hidden": false, "targetId": "2489-9107-99a3-b873", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -13916,7 +13820,7 @@
         ],
         "profiles": [
           {
-            "name": "Pegasus (Global)",
+            "name": "Vetian Pegasus (Global)",
             "id": "d3ec-ab60-e992-789c",
             "hidden": false,
             "typeId": "aa48-a922-168f-d5fe",
@@ -13926,11 +13830,11 @@
               {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Fly, Light Troops, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Fly, Lead the Charge, Light Troops, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
-            "name": "Pegasus (Defensive)",
+            "name": "Vetian Pegasus (Defensive)",
             "id": "390b-f717-0b59-aa07",
             "hidden": false,
             "typeId": "14a5-b185-3b44-763b",
@@ -13945,7 +13849,7 @@
             ]
           },
           {
-            "name": "Pegasus",
+            "name": "Vetian Pegasus",
             "id": "5c0f-269b-3977-bf0c",
             "hidden": false,
             "typeId": "462e-145c-42af-7edc",
@@ -13961,7 +13865,7 @@
             ]
           },
           {
-            "name": "Pegasus (Size)",
+            "name": "Vetian Pegasus (Size)",
             "id": "d50a-2e07-a634-f5ab",
             "hidden": false,
             "typeId": "bd4b-dd44-f5fb-829b",
@@ -13970,7 +13874,7 @@
               {"name": "Height", "$text": "3", "typeId": "7606-12ef-d609-88b4"},
               {"name": "Type", "$text": "Beast,\n\t\tMount", "typeId": "9b0f-0212-9927-48e3"},
               {"name": "Base", "$text": "40×40", "typeId": "a8c6-520e-1327-a8bc"},
-              {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
+              {"name": "Rarity", "$text": "Rare", "typeId": "117e-0987-cb97-4ccc"}
             ]
           }
         ]
@@ -14013,7 +13917,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Stomp Attack (1)"}]
           },
-          {"name": "Innate Weapons", "id": "a7df-e3cb-11f5-64ce", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "a7df-e3cb-11f5-64ce", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Lead the Charge", "id": "b369-52d9-1ac2-cc41", "hidden": false, "targetId": "2489-9107-99a3-b873", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -14050,7 +13955,7 @@
               {"name": "Mar", "$text": "7", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Lead the Charge, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -14103,7 +14008,7 @@
         "name": "Scroll of Conquest",
         "id": "bb9b-953a-840b-c24f",
         "collective": true,
-        "comment": "restriction: Knight Commander or Marshal only. Models on Horse or Young Griffon only.",
+        "comment": "restriction: Knight Commander or Marshal only. Models with Mount only.",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -14170,18 +14075,7 @@
             "value": true,
             "conditions": [
               {
-                "childId": "803d-dc17-8e9b-40a4",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atMost",
-                "value": 0
-              },
-              {
-                "childId": "39c3-864d-5bfe-5eb4",
+                "childId": "db21-6ca1-547b-551a",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -15423,7 +15317,7 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "cbd3-0180-9075-71e6", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "52c8-13a2-5192-c8b8",
             "collective": true,
             "hidden": false,
@@ -15503,7 +15397,7 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "dc18-7caa-7a9a-1a86", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "109e-e9d3-097d-8332",
             "collective": true,
             "hidden": false,

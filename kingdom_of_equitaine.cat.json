@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 504,
+    "revision": 505,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -884,6 +884,49 @@
             "type": "ceil",
             "value": -1,
             "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "The Fated Hour",
+        "id": "ef46-8f27-1336-9eec",
+        "comment": "Extraordinary",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "4a6a-a5af-3071-a5b6",
+            "comment": "Extraordinary",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of **The Fated Hour** (max {value}, **Extraordinary**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Extraordinary",
+            "field": "4a6a-a5af-3071-a5b6",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 5000
+              }
+            ]
           }
         ]
       }
@@ -2238,6 +2281,21 @@
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
+      },
+      {
+        "name": "The Fated Hour",
+        "id": "2dea-85e0-1edd-9db4",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The model gains Ambush (Field, Forest, Water Terrain), and all Ambush rolls made for the model’s unit are Maximized.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -2372,6 +2430,32 @@
               {"name": "Base", "$text": "20×20", "typeId": "a8c6-520e-1327-a8bc"},
               {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
             ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Breath of the Lady",
+            "id": "caf7-9eb9-4e06-640f",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "3ee4-0bdc-c8e9-4e91",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+            "infoLinks": [{"name": "Breath of the Lady", "id": "d6e3-5390-1db7-bd6d", "hidden": false, "targetId": "c179-c0e3-55d9-7f87", "type": "profile"}]
           }
         ],
         "selectionEntryGroups": [
@@ -4585,7 +4669,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
                 "infoLinks": [{"name": "Sainted", "id": "38e5-e59f-fcd8-c53a", "hidden": false, "targetId": "638a-a898-5715-2ccd", "type": "profile"}],
                 "modifiers": [
                   {
@@ -5553,7 +5637,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
                 "infoLinks": [{"name": "Sainted", "id": "b1a5-f997-de0c-f914", "hidden": false, "targetId": "638a-a898-5715-2ccd", "type": "profile"}]
               }
             ]
@@ -5871,27 +5955,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "5fef-2994-d25d-3fb6",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}]
               },
               {
                 "name": "Fey Steed",
@@ -9838,7 +9902,6 @@
               {"name": "Insignificant", "id": "27b9-5a97-c093-7c74", "hidden": false, "targetId": "f48c-19de-c165-c406", "type": "profile"},
               {"name": "Unruly", "id": "f2bd-8058-5f83-90c1", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
               {"name": "Commonfolk", "id": "09c0-95b0-2ae4-ac66", "hidden": false, "targetId": "0d5f-ab4a-755d-8518", "type": "profile"},
-              {"name": "Quick to Fire", "id": "a1ce-8b2e-9dbb-f573", "hidden": false, "targetId": "2345-dbae-7e58-bba2", "type": "profile"},
               {"name": "Stand and Shoot", "id": "f828-270e-6472-569e", "hidden": false, "targetId": "5c94-76ff-8f35-3e1a", "type": "profile"},
               {"name": "Paired Weapons", "id": "32ad-d11c-bd7a-9c17", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"},
               {"name": "Hand Weapon", "id": "95ca-20c9-1d8d-52e8", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
@@ -9885,7 +9948,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Quick to Fire, Stand and Shoot, Paired Weapons", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Stand and Shoot, Paired Weapons", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Human, Siege", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -9937,9 +10000,10 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Throwing Weapons (5+) and Vanguard",
+                    "name": "Crossbows (3+) and Vanguard",
                     "id": "9a78-d9f1-3b0d-8b13",
                     "collective": true,
+                    "comment": "alias: Throwing Weapons (5+) and Vanguard",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -9956,15 +10020,15 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 2}],
                     "infoLinks": [
                       {
-                        "name": "Throwing Weapons",
+                        "name": "Crossbow",
                         "id": "da56-cdf9-ef2e-34c3",
                         "hidden": false,
-                        "targetId": "38ae-71b8-126f-173c",
+                        "targetId": "246a-7075-2d15-6031",
                         "type": "profile",
-                        "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "5+"}]
+                        "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "3+"}]
                       },
                       {"name": "Vanguard", "id": "9406-63fe-00a1-8a52", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"}
                     ]
@@ -9989,149 +10053,18 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Hooded Men", "id": "d9ce-4097-24bd-f833", "hidden": false, "targetId": "bd19-100a-5601-658e", "type": "profile"}],
-                    "selectionEntryGroups": [
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 2}],
+                    "infoLinks": [
+                      {"name": "Hooded Men", "id": "d9ce-4097-24bd-f833", "hidden": false, "targetId": "bd19-100a-5601-658e", "type": "profile"},
                       {
-                        "name": "Ranged Weapons",
-                        "id": "22c2-0b07-01e8-4515",
-                        "collective": true,
-                        "defaultSelectionEntryId": "63e1-b742-b60c-337d",
+                        "name": "Longbow",
+                        "id": "114c-4521-7df7-51e4",
                         "hidden": false,
-                        "sortIndex": 1,
-                        "constraints": [
-                          {
-                            "id": "2e3e-fee3-ccc1-58ba",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "6438-f736-6bcb-f935",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "selectionEntries": [
-                          {
-                            "name": "Longbow (3+)",
-                            "id": "63e1-b742-b60c-337d",
-                            "collective": true,
-                            "comment": "restriction: Hooded Men only",
-                            "hidden": false,
-                            "sortIndex": 1,
-                            "type": "upgrade",
-                            "constraints": [
-                              {
-                                "id": "fece-4f32-7b0b-cf17",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": false,
-                                "percentValue": false,
-                                "scope": "parent",
-                                "shared": true,
-                                "type": "max",
-                                "value": 1
-                              }
-                            ],
-                            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 2}],
-                            "infoLinks": [
-                              {
-                                "name": "Longbow",
-                                "id": "ff3f-50a5-6497-2bcc",
-                                "hidden": false,
-                                "targetId": "aa67-fa9c-919e-74f1",
-                                "type": "profile",
-                                "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "3+"}]
-                              }
-                            ],
-                            "modifiers": [
-                              {
-                                "field": "hidden",
-                                "type": "set",
-                                "value": true,
-                                "conditions": [
-                                  {
-                                    "childId": "ca8a-857d-33bd-1ba2",
-                                    "field": "selections",
-                                    "includeChildForces": false,
-                                    "includeChildSelections": true,
-                                    "percentValue": false,
-                                    "scope": "root-entry-self",
-                                    "shared": true,
-                                    "type": "atMost",
-                                    "value": 0
-                                  }
-                                ]
-                              }
-                            ]
-                          },
-                          {
-                            "name": "Crossbow (4+)",
-                            "id": "4453-d733-f36f-78d5",
-                            "collective": true,
-                            "comment": "restriction: Hooded Men only",
-                            "hidden": false,
-                            "sortIndex": 2,
-                            "type": "upgrade",
-                            "constraints": [
-                              {
-                                "id": "12b0-bbe7-fda0-e6d6",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": false,
-                                "percentValue": false,
-                                "scope": "parent",
-                                "shared": true,
-                                "type": "max",
-                                "value": 1
-                              }
-                            ],
-                            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 2}],
-                            "infoLinks": [
-                              {
-                                "name": "Crossbow",
-                                "id": "4066-c484-8ee3-75e7",
-                                "hidden": false,
-                                "targetId": "246a-7075-2d15-6031",
-                                "type": "profile",
-                                "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
-                              }
-                            ],
-                            "modifiers": [
-                              {
-                                "field": "hidden",
-                                "type": "set",
-                                "value": true,
-                                "conditions": [
-                                  {
-                                    "childId": "ca8a-857d-33bd-1ba2",
-                                    "field": "selections",
-                                    "includeChildForces": false,
-                                    "includeChildSelections": true,
-                                    "percentValue": false,
-                                    "scope": "root-entry-self",
-                                    "shared": true,
-                                    "type": "atMost",
-                                    "value": 0
-                                  }
-                                ]
-                              }
-                            ]
-                          }
-                        ]
-                      }
+                        "targetId": "aa67-fa9c-919e-74f1",
+                        "type": "profile",
+                        "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "3+"}]
+                      },
+                      {"name": "Quick to Fire", "id": "c8b9-a42b-964b-6bf9", "hidden": false, "targetId": "2345-dbae-7e58-bba2", "type": "profile"}
                     ]
                   }
                 ]
@@ -10697,18 +10630,8 @@
               {"name": "Fearless", "id": "e832-4765-1c9f-3d3d", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Swiftstride", "id": "1b78-0233-e8c8-ac95", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Unstable", "id": "4668-f825-3158-33c0", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
-              {
-                "name": "First Strike",
-                "id": "5f6e-3353-21b7-d5c9",
-                "hidden": false,
-                "targetId": "ce0e-c1b2-a268-c6da",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "First Strike (Stubborn)"}]
-              },
               {"name": "Lance Formation", "id": "a271-0c3a-bed3-0d52", "hidden": false, "targetId": "5ded-8553-52eb-0ce6", "type": "profile"},
               {"name": "Clergy", "id": "5331-af0f-b620-93af", "hidden": false, "targetId": "8bf3-b61e-9778-7bb2", "type": "profile"},
-              {"name": "Shield", "id": "9c61-69be-d924-cbc3", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
-              {"name": "Hand-and-a-Half", "id": "0958-103d-0839-f4a5", "hidden": false, "targetId": "d3d1-d7f9-db9c-2445", "type": "profile"},
               {"name": "Great Weapon", "id": "5225-b00f-5d2b-0050", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"},
               {"name": "Hand Weapon", "id": "6afc-688e-dcea-a8cc", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
@@ -10724,7 +10647,7 @@
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Fearless, Swiftstride, Unstable, First Strike (Stubborn), Lance Formation", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Fearless, Swiftstride, Unstable, Lance Formation", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -10737,9 +10660,9 @@
                   {"name": "HP", "$text": "2", "typeId": "78b5-478f-5615-ac81"},
                   {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
-                  {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+                  {"name": "Arm", "$text": "5", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "6+", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Clergy, Shield", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Clergy", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -10754,7 +10677,7 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Hand-and-a-Half, Great Weapon", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Great Weapon", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Human, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -11133,7 +11056,8 @@
                 ]
               },
               {"name": "Lance", "id": "36e3-de84-15d6-369e", "hidden": false, "targetId": "7732-8bec-981c-6371", "type": "profile"},
-              {"name": "Hand Weapon", "id": "576d-ba0f-7c9b-6f0a", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "576d-ba0f-7c9b-6f0a", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Hit and Run", "id": "9416-2c9a-9716-542a", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"}
             ],
             "profiles": [
               {
@@ -11147,7 +11071,7 @@
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Swiftstride, Lance Formation", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Swiftstride, Lance Formation, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -12048,7 +11972,6 @@
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
             "infoLinks": [
               {"name": "Fly", "id": "9996-08bd-0b2e-6214", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
-              {"name": "Light Troops", "id": "cfda-a3d9-528a-d615", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Swiftstride", "id": "5853-6129-3888-2133", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Lance Formation", "id": "a120-d429-8e2d-ca35", "hidden": false, "targetId": "5ded-8553-52eb-0ce6", "type": "profile"},
               {"name": "Nobility", "id": "e816-91ac-a1c1-ea0b", "hidden": false, "targetId": "168c-cfcc-6676-1e41", "type": "profile"},
@@ -12097,7 +12020,7 @@
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Fly, Light Troops, Swiftstride, Lance Formation", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Fly, Swiftstride, Lance Formation", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -13426,9 +13349,10 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Bow (4+)",
+                    "name": "Cavalry Bow (4+)",
                     "id": "8c03-2336-be05-430d",
                     "collective": true,
+                    "comment": "alias: Bow (4+)",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -13448,10 +13372,10 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
                     "infoLinks": [
                       {
-                        "name": "Bow",
+                        "name": "Cavalry Bow",
                         "id": "4b03-ffee-fa00-7750",
                         "hidden": false,
-                        "targetId": "8f45-6b39-e272-aec1",
+                        "targetId": "9dcd-5d4a-3d24-8d0a",
                         "type": "profile",
                         "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
                       }
@@ -13641,14 +13565,6 @@
           {"name": "Supernal", "id": "0766-b3b4-2ffc-4f55", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Ghost Step", "id": "5a9e-fce6-3f58-c6e1", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
           {"name": "Fearless", "id": "51ae-bc58-a279-ca2d", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
-          {
-            "name": "Ambush",
-            "id": "f456-a884-5618-85ba",
-            "hidden": false,
-            "targetId": "3bc5-40b3-2dc8-4226",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Ambush (Forest, Water Terrain)"}]
-          },
           {"name": "Solitary", "id": "4a06-85e8-20c0-b4a9", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
           {"name": "Swiftstride", "id": "4c34-23c3-af2f-fdd4", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Shield", "id": "63fa-8f18-e8d7-1f78", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
@@ -13746,6 +13662,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "ef46-8f27-1336-9eec",
+            "conditions": [
+              {
+                "childId": "b001-de53-61da-7f6e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -13760,7 +13694,7 @@
               {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Supernal, Ghost Step, Fearless, Ambush (Forest, Water Terrain), Solitary, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Supernal, Ghost Step, Fearless, Solitary, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -13975,6 +13909,30 @@
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
                 "infoLinks": [{"name": "Champion of the Green Knight", "id": "ed6a-281a-7cc5-87bf", "hidden": false, "targetId": "6091-5190-5bab-562f", "type": "profile"}]
+              },
+              {
+                "name": "The Fated Hour",
+                "id": "b001-de53-61da-7f6e",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 4,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "6e49-5a6b-e7ae-01db",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "The Fated Hour", "id": "ed5e-c84f-2f80-7439", "hidden": false, "targetId": "2dea-85e0-1edd-9db4", "type": "profile"}]
               }
             ]
           }
@@ -14077,14 +14035,6 @@
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 26}],
             "infoLinks": [
-              {
-                "name": "Ambush",
-                "id": "af79-dc7c-11b5-fc1c",
-                "hidden": false,
-                "targetId": "3bc5-40b3-2dc8-4226",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Ambush (Forest, Water Terrain)"}]
-              },
               {"name": "Scout", "id": "9553-2dcd-fb4a-e4a1", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
               {"name": "Fearless", "id": "4dbe-fa32-be97-6861", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Ghost Step", "id": "432e-b82c-e9b3-509c", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
@@ -14100,7 +14050,7 @@
                 "hidden": false,
                 "targetId": "6f5d-59b4-374d-5686",
                 "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Afflict (-1 Ag)"}]
+                "modifiers": [{"field": "name", "type": "set", "value": "Afflict (-1 AP)"}]
               },
               {
                 "name": "Hard Target",
@@ -14110,14 +14060,7 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "Hard Target (1)"}]
               },
-              {
-                "name": "Distracting",
-                "id": "c01a-fb12-e3df-96c0",
-                "hidden": false,
-                "targetId": "cab6-5fc6-a5ff-b970",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-              },
+              {"name": "Distracting", "id": "c01a-fb12-e3df-96c0", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
               {"name": "Magical Attacks", "id": "72cb-29e9-8b44-b1ee", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
               {
                 "name": "Extra Support",
@@ -14143,7 +14086,7 @@
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
                   {
                     "name": "Rules",
-                    "$text": "Ambush (Forest, Water Terrain), Scout, Fearless, Ghost Step, Solitary, Supernal, Skirmisher, Light Troops, Unruly, Flickering Lights, Afflict (-1 Ag)",
+                    "$text": "Scout, Fearless, Ghost Step, Solitary, Supernal, Skirmisher, Light Troops, Unruly, Flickering Lights, Afflict (-1 AP)",
                     "typeId": "e392-8a7b-7124-ec0d"
                   }
                 ]
@@ -14160,7 +14103,7 @@
                   {"name": "Res", "$text": "2", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "5+", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Hard Target (1), Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Hard Target (1), Distracting", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -16137,6 +16080,59 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Bound Spells",
+            "id": "a8b3-8bf7-3fb4-f9b8",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "selectionEntries": [
+              {
+                "name": "Breath of the Lady (Bound)",
+                "id": "2e7a-e4db-72d1-7c29",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "7f75-3c61-cffa-11cf",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "af6a-b8c4-ad05-75e3",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [
+                  {
+                    "name": "Breath of the Lady",
+                    "id": "5aaa-269a-be1c-b555",
+                    "hidden": false,
+                    "targetId": "c179-c0e3-55d9-7f87",
+                    "type": "profile",
+                    "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}, {"field": "f86d-a5a6-1411-30e5", "type": "set", "value": "5"}]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -16855,24 +16851,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "7e71-a1ad-f469-cfca",
-            "type": "set",
-            "value": 0,
-            "conditions": [
-              {
-                "childId": "6400-569c-ec46-52af",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
           }
         ]
       },
@@ -16936,24 +16914,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "3145-b301-d13e-003d",
-            "type": "set",
-            "value": 0,
-            "conditions": [
-              {
-                "childId": "6400-569c-ec46-52af",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
           }
         ]
       },
@@ -16992,24 +16952,6 @@
             "conditions": [
               {
                 "childId": "31f0-3ad7-19b3-7be8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "9e31-4a09-bf0d-4008",
-            "type": "set",
-            "value": 0,
-            "conditions": [
-              {
-                "childId": "6400-569c-ec46-52af",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -17229,7 +17171,7 @@
         "name": "Castellan",
         "id": "6400-569c-ec46-52af",
         "collective": true,
-        "comment": "restriction: Folk Hero only; Cannot be taken by the General. Counts as two Heroic Traits.",
+        "comment": "restriction: Folk Hero only; Cannot be taken by the General.",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -17763,7 +17705,7 @@
         "hidden": false,
         "entryLinks": [
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "2c20-b4ad-87de-3a20",
             "collective": true,
             "hidden": false,
@@ -17844,7 +17786,7 @@
         "hidden": false,
         "entryLinks": [
           {
-            "name": "Hero's Heart",
+            "name": "Hero’s Heart",
             "id": "57ba-f203-a62a-5392",
             "collective": true,
             "hidden": false,
