@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 522,
+    "revision": 523,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1270,15 +1270,6 @@
         ]
       },
       {
-        "name": "Cutting Corners",
-        "id": "b424-76bb-fc3d-d8ac",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model selects one spell less than normal.", "typeId": "5e36-ea13-a37c-73d0"}]
-      },
-      {
         "name": "Darkstone Detonator",
         "id": "02eb-c475-653f-1664",
         "hidden": false,
@@ -1350,21 +1341,6 @@
             "name": "Attack Attributes",
             "$text": "Accurate, Area Attack (3x5), Artillery, Maniacal Enthusiasm (To-Hit Roll), Quick to Fire, Flaming Attacks<br>The model gains <b>Weakness (Flaming Attacks)</b>. <br> Only one model per unit may use a Deepfire Thrower in any one Shooting Phase. <br> Increase the Aim of the Deepfire Thrower by 1 for each other model in the unit armed with a Deepfire Thrower.",
             "typeId": "b775-3a93-d8ad-0967"
-          }
-        ]
-      },
-      {
-        "name": "Diseased",
-        "id": "cfd2-2d22-4a40-96eb",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "For each Standard Melee Attack allocated against a model with <b>Diseased</b> that rolls a to-hit roll of ‘1’, the attacking model’s Health Pool suffers a hit with <b>Toxic Attacks</b> at the end of the same Agility Step.",
-            "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
       },
@@ -1692,14 +1668,14 @@
           }
         ],
         "modifiers": [
-          {"affects": "self.profiles.Defensive", "field": "78b5-478f-5615-ac81", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
+          {"affects": "self.profiles.Defensive", "field": "78b5-478f-5615-ac81", "position": "1", "scope": "non-upgrade-entry-self", "type": "set", "value": 4},
           {
             "affects": "entries.recursive.profiles.Defensive",
             "field": "78b5-478f-5615-ac81",
             "position": "1",
             "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 1,
+            "type": "set",
+            "value": 4,
             "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           },
           {"affects": "self.profiles.Defensive", "field": "00fe-697b-eb17-c206", "position": "1", "scope": "non-upgrade-entry-self", "type": "ceil", "value": 0},
@@ -1824,7 +1800,7 @@
         ]
       },
       {
-        "name": "Scepter of the Usurper",
+        "name": "Sceptre of the Usurper",
         "id": "2c9c-a39d-5d67-45e4",
         "hidden": false,
         "typeId": "9f1d-8cd5-aa75-60a8",
@@ -1833,7 +1809,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The bearer’s unit gains <b>Fearless</b>. <br>If the General is removed as a casualty, the bearer becomes the General. <br>If the slain General was a Ruinous Dictator, the bearer also <b>sets</b> their Discipline to <b>9</b>. Duration: Permanent.",
+            "$text": "The bearer’s unit gains <b>Fearless</b>. <br> If the General is removed as a casualty, the bearer becomes the General. <br> If the slain General was a Ruinous Dictator, the bearer also <b>sets</b> their Discipline to 9, with Duration: Permanent.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -1954,7 +1930,7 @@
         ]
       },
       {
-        "name": "Storm Rocket",
+        "name": "Storm Rockets",
         "id": "c27f-79eb-0280-545a",
         "hidden": false,
         "typeId": "1c2a-3d58-9c7c-a174",
@@ -1963,7 +1939,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "Aim 3+, Range 24\", Str 5, AP 2, <b>Flaming Attacks</b> and <b>Maniacal Enthusiasm (To-Hit Roll)</b>.<br>If the weapon hits, it causes D6 hits instead of 1.",
+            "$text": "Aim 3+, Range 24\", Str 5, AP 2, <b>Flaming Attacks</b> and <b>Maniacal Enthusiasm (To-Hit Roll)</b>. <br> If the weapon hits, it causes D6 hits instead of 1.",
             "typeId": "0817-5783-f763-200f"
           }
         ]
@@ -2021,15 +1997,6 @@
         "typeName": "Artefact",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "5679-0040-2585-071a"}],
         "characteristics": [{"name": "Artefact", "$text": "The bearer’s unit gains <b>Unstable</b>.", "typeId": "d5ea-130f-c160-2568"}]
-      },
-      {
-        "name": "Tracking Telescope",
-        "id": "e84f-0a43-e02a-65a7",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model gains +1 to hit towards targets with <b>Hard Target</b> that are at Long Range.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Tunnel Digger",
@@ -2226,6 +2193,54 @@
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
+      },
+      {
+        "name": "Power Overflowing",
+        "id": "b9c2-426d-3d58-0889",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [{"name": "Rule", "$text": "When this model Miscasts, double any hits caused by Witchfire.", "typeId": "5e36-ea13-a37c-73d0"}]
+      },
+      {
+        "name": "Pestilent Cauldron",
+        "id": "5de2-8cb6-d6b0-4c1d",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "During each friendly Shooting Phase, all enemy units within 12\" of the Pestilent Pulpit suffer D3+1 hits with <b>Toxic Attacks</b>. If it is Engaged in Combat, distribute those hits following the rules for Callous.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Shock and Awe",
+        "id": "d68d-9ce4-638f-2180",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "Units hit by this weapon suffer −1\" Charge Speed and −1\" Mobility, both to a minimum of 3\", with Duration: One Turn.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Triumphal Platform",
+        "id": "2ede-e52f-0620-77ce",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [{"name": "Rule", "$text": "Rank-and-File models in the Triumphal Platform’s unit gain <b>Fight in Extra Rank</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       }
     ],
     "sharedSelectionEntries": [
@@ -2561,6 +2576,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Iovanis' Thunder",
+                "id": "f352-7477-4a73-160b",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "8fae-d8b8-2c7f-36f1",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Iovanis' Thunder", "id": "6259-ec7a-fc26-17eb", "hidden": false, "targetId": "b716-d783-8610-a63c", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -5737,7 +5778,6 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 200}],
         "infoLinks": [
           {"name": "Callous", "id": "3f84-cb51-fc33-207b", "hidden": false, "targetId": "1d38-5305-6c8a-ef2e", "type": "profile"},
-          {"name": "Cutting Corners", "id": "daa6-72b8-2dd8-9d54", "hidden": false, "targetId": "b424-76bb-fc3d-d8ac", "type": "profile"},
           {"name": "Hand Weapon", "id": "a80f-155f-8b2b-8b7d", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
         ],
         "modifiers": [
@@ -5792,7 +5832,7 @@
               {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "5", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Callous, Cutting Corners", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Callous", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -5981,6 +6021,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Iovanis' Thunder",
+                "id": "c5a8-15db-4549-0d2c",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "742a-4785-c112-665f",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Iovanis' Thunder", "id": "f3ec-c578-db2e-3bce", "hidden": false, "targetId": "b716-d783-8610-a63c", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -6040,9 +6106,10 @@
                     "infoLinks": [{"name": "Wizard Adept", "id": "25d4-836c-d35a-a55a", "hidden": false, "targetId": "fb1d-b46b-62d7-7427", "type": "profile"}]
                   },
                   {
-                    "name": "Wizard Master",
+                    "name": "Wizard Master, and Power Overflowing",
                     "id": "47a8-9e1d-6cc9-39c2",
                     "collective": true,
+                    "comment": "alias: Wizard Master",
                     "hidden": false,
                     "sortIndex": 2,
                     "type": "upgrade",
@@ -6061,7 +6128,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
-                    "infoLinks": [{"name": "Wizard Master", "id": "7877-1179-a77f-a540", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
+                    "infoLinks": [
+                      {"name": "Wizard Master", "id": "7877-1179-a77f-a540", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"},
+                      {"name": "Power Overflowing", "id": "239a-ee67-7322-1635", "hidden": false, "targetId": "b9c2-426d-3d58-0889", "type": "profile"}
+                    ]
                   }
                 ]
               },
@@ -7018,14 +7088,7 @@
           {"name": "Attached", "id": "6a54-1c85-b44f-9395", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {"name": "Hidden", "id": "7fb9-bec9-d553-1a4c", "hidden": false, "targetId": "f72f-05e5-b3d1-9bfe", "type": "profile"},
           {"name": "Light Troops", "id": "d01f-ac97-c4c5-ab6c", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
-          {
-            "name": "Distracting",
-            "id": "a9c8-a612-633a-0fa0",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "a9c8-a612-633a-0fa0", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {"name": "Divine Attacks", "id": "181e-74ad-5cbc-5839", "hidden": false, "targetId": "4190-7f10-95b9-f8ef", "type": "profile"},
           {
             "name": "Multiple Wounds",
@@ -7114,7 +7177,7 @@
               {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Distracting", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -7872,7 +7935,8 @@
               {"name": "Gladius", "id": "3286-5328-1253-ef16", "hidden": false, "targetId": "7f7f-f17a-3455-250d", "type": "profile"},
               {"name": "Weapon Master", "id": "a62e-9460-f06a-4e3c", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
               {"name": "Halberd", "id": "2fe5-0b8d-582b-ac89", "hidden": false, "targetId": "42b4-4d10-2466-39ce", "type": "profile"},
-              {"name": "Hand Weapon", "id": "3602-7896-171a-70fd", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "3602-7896-171a-70fd", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "3d63-4230-9a5c-eafa", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -7916,7 +7980,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Cohort Coordination, Gladius, Weapon Master, Halberd", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Cohort Coordination, Gladius, Weapon Master, Fight in Extra Rank, Halberd", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vermin, Legionary, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -8384,7 +8448,8 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Regeneration (5+)"}]
               },
               {"name": "Zeal", "id": "05d6-c203-6925-9d2d", "hidden": false, "targetId": "52da-dfae-d897-2b2f", "type": "profile"},
-              {"name": "Hand Weapon", "id": "0343-6b3f-9ba6-f9c1", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "0343-6b3f-9ba6-f9c1", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "4955-27e4-a20c-1cb9", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -8428,7 +8493,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Zeal", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Zeal, Fight in Extra Rank", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Cult Of Errahman, Vermin", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -8720,7 +8785,8 @@
               {"name": "Life is Cheap", "id": "4000-367b-5c17-5f67", "hidden": false, "targetId": "3be6-4acd-3397-eca3", "type": "profile"},
               {"name": "Shield", "id": "9b76-4ad7-a210-8ae9", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
               {"name": "Cohort Coordination", "id": "4ff4-d740-89c1-a99b", "hidden": false, "targetId": "fa76-3037-045a-8208", "type": "profile"},
-              {"name": "Hand Weapon", "id": "4e13-637a-f1d2-09f4", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "4e13-637a-f1d2-09f4", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "a9ac-609c-9849-e3c2", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -8764,7 +8830,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Cohort Coordination", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Cohort Coordination, Fight in Extra Rank", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vermin, Legionary, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -9031,7 +9097,8 @@
               {"name": "Cannon Fodder", "id": "97c9-95ae-4f27-298d", "hidden": false, "targetId": "091d-e1d8-91a1-8eba", "type": "profile"},
               {"name": "Unruly", "id": "f6c5-27d0-0625-ebf7", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
               {"name": "Exclusive", "id": "c6e5-9252-e5b3-3635", "hidden": false, "targetId": "a005-b547-c086-fbb3", "type": "profile"},
-              {"name": "Hand Weapon", "id": "10f6-95fd-b8ed-4a65", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "10f6-95fd-b8ed-4a65", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "342a-0434-1e8a-7ef4", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -9075,7 +9142,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Fight in Extra Rank", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vermin", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -9726,7 +9793,8 @@
                   }
                 ]
               },
-              {"name": "Innate Weapons", "id": "aeb0-bb02-8e78-fd6c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+              {"name": "Innate Weapons", "id": "aeb0-bb02-8e78-fd6c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "219a-af53-4747-ace2", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -9770,7 +9838,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Devastating Charge (1 At)", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Devastating Charge (1 At), Fight in Extra Rank", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Beast, Mutant", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -9932,7 +10000,8 @@
                 ]
               },
               {"name": "Flaming Attacks", "id": "0842-e42c-4d07-e320", "hidden": false, "targetId": "7367-617a-14c1-ac6b", "type": "profile"},
-              {"name": "Innate Weapons", "id": "c08f-0d7b-4b8d-f411", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+              {"name": "Innate Weapons", "id": "c08f-0d7b-4b8d-f411", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "ac90-f4a6-1745-949e", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -9976,7 +10045,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Devastating Charge (1 At), Flaming Attacks", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Devastating Charge (1 At), Flaming Attacks, Fight in Extra Rank", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Beast, Mutant", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -10118,14 +10187,7 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "Hard Target (1)"}]
               },
-              {
-                "name": "Distracting",
-                "id": "eb4b-9046-1e1c-9d57",
-                "hidden": false,
-                "targetId": "cab6-5fc6-a5ff-b970",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-              },
+              {"name": "Distracting", "id": "eb4b-9046-1e1c-9d57", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
               {
                 "name": "Extra Support",
                 "id": "00c9-b929-b1d4-6c05",
@@ -10167,7 +10229,7 @@
                   {"name": "Res", "$text": "2", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Hard Target (1), Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Hard Target (1), Distracting", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -10474,7 +10536,6 @@
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
             "infoLinks": [
               {"name": "Shield", "id": "a172-67de-482d-e154", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
-              {"name": "Cohort Coordination", "id": "f7f4-313d-df6d-e4bf", "hidden": false, "targetId": "fa76-3037-045a-8208", "type": "profile"},
               {"name": "Weapon Master", "id": "6862-bfde-d829-103c", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
               {"name": "Paired Weapons", "id": "24ee-5639-af02-4bcd", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"},
               {"name": "Halberd", "id": "0b07-c874-512e-b5d0", "hidden": false, "targetId": "42b4-4d10-2466-39ce", "type": "profile"},
@@ -10522,7 +10583,7 @@
                   {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Cohort Coordination, Weapon Master, Paired Weapons, Halberd", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Weapon Master, Paired Weapons, Halberd", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vermin, Mutant, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -10675,11 +10736,12 @@
             "hidden": false,
             "targetId": "f7bd-2fab-e04c-a2a2",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Grind Attack (D6+1, D6+1 St, 3 AP, Lightning Attacks, Unmodifiable)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Grind Attack (D6+1, D6+1 St, 3 AP, Lightning Attacks, Unmodifiable, Maniacal Enthusiasm (Number of Hits))"}]
           },
           {"name": "Darkstone Generator", "id": "6644-8504-b951-45aa", "hidden": false, "targetId": "0d80-b72b-9369-e31f", "type": "profile"},
           {"name": "Hand Weapon", "id": "66d8-c632-c588-19e5", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
-          {"name": "Innate Weapons", "id": "0234-a0cd-66ee-0766", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "0234-a0cd-66ee-0766", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Fearless", "id": "a18e-874e-a32b-c0b7", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -10733,7 +10795,7 @@
               {"name": "Mar", "$text": "6", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "6", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Light Troops, Callous, Solitary, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Light Troops, Callous, Solitary, Swiftstride, Fearless", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -10779,7 +10841,11 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Grind Attack (D6+1, D6+1 St, 3 AP, Lightning Attacks, Unmodifiable), Darkstone Generator", "typeId": "b4ba-0abc-3bab-171b"},
+              {
+                "name": "Rules",
+                "$text": "Grind Attack (D6+1, D6+1 St, 3 AP, Lightning Attacks, Unmodifiable, Maniacal Enthusiasm (Number of Hits)), Darkstone Generator",
+                "typeId": "b4ba-0abc-3bab-171b"
+              },
               {"name": "Tags", "$text": "Construct, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -11331,7 +11397,6 @@
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
             "infoLinks": [
               {"name": "Callous", "id": "6a31-3c69-9930-097b", "hidden": false, "targetId": "1d38-5305-6c8a-ef2e", "type": "profile"},
-              {"name": "Cohort Coordination", "id": "1251-60bf-307f-1551", "hidden": false, "targetId": "fa76-3037-045a-8208", "type": "profile"},
               {"name": "Hand Weapon", "id": "e42e-f7b2-fa64-2b33", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
             "profiles": [
@@ -11376,7 +11441,7 @@
                   {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Cohort Coordination", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vermin, Mutant, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -11832,7 +11897,8 @@
               {"name": "Callous", "id": "86d2-7ef5-c3da-153a", "hidden": false, "targetId": "1d38-5305-6c8a-ef2e", "type": "profile"},
               {"name": "Light Troops", "id": "0584-5196-d248-5386", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Unit of Artillery", "id": "9b88-d8e9-536c-641a", "hidden": false, "targetId": "b859-7941-dc72-5312", "type": "profile"},
-              {"name": "Hand Weapon", "id": "024e-20cd-8b03-bcb4", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "024e-20cd-8b03-bcb4", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Life is Cheap", "id": "be9f-93b2-fe39-3f0c", "hidden": false, "targetId": "3be6-4acd-3397-eca3", "type": "profile"}
             ],
             "profiles": [
               {
@@ -11846,7 +11912,7 @@
                   {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "5", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Callous, Light Troops, Unit of Artillery", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Callous, Light Troops, Unit of Artillery, Life is Cheap", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -12283,7 +12349,6 @@
           {"name": "Callous", "id": "7877-e819-84e2-221a", "hidden": false, "targetId": "1d38-5305-6c8a-ef2e", "type": "profile"},
           {"name": "Emplacement", "id": "fc98-deb2-b502-e4da", "hidden": false, "targetId": "10b4-e5a7-97a3-8ae3", "type": "profile"},
           {"name": "Solitary", "id": "2150-5870-3b92-564b", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
-          {"name": "Tracking Telescope", "id": "bd11-bb32-c49c-cdad", "hidden": false, "targetId": "e84f-0a43-e02a-65a7", "type": "profile"},
           {
             "name": "Maniacal Enthusiasm",
             "id": "35fb-1c15-2f93-5678",
@@ -12382,7 +12447,7 @@
               {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "6", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Callous, Emplacement, Solitary, Tracking Telescope", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Callous, Emplacement, Solitary", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -12492,7 +12557,8 @@
                     "targetId": "3078-9e91-0463-16be",
                     "type": "profile",
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "5+"}]
-                  }
+                  },
+                  {"name": "Shock and Awe", "id": "ad01-e035-39f7-c8e1", "hidden": false, "targetId": "d68d-9ce4-638f-2180", "type": "profile"}
                 ]
               },
               {
@@ -13117,7 +13183,8 @@
               }
             ]
           },
-          {"name": "Innate Weapons", "id": "9041-1996-1670-f70e", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "9041-1996-1670-f70e", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Fearless", "id": "40f8-eabc-96f3-0f3a", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -13171,7 +13238,7 @@
               {"name": "Mar", "$text": "3", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "6", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Solitary, Strider, Stubborn, Drill Down!, Terror, Tunnel Ambush", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Fearless, Solitary, Strider, Stubborn, Drill Down!, Terror, Tunnel Ambush", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -13248,7 +13315,10 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-        "infoLinks": [{"name": "Innate Weapons", "id": "6bd8-9811-d640-1ed3", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}],
+        "infoLinks": [
+          {"name": "Innate Weapons", "id": "6bd8-9811-d640-1ed3", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Commanding Presence", "id": "38cd-bee2-50be-8527", "hidden": false, "targetId": "d374-5567-bff4-5ce0", "type": "profile"}
+        ],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -13284,7 +13354,7 @@
               {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Commanding Presence", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -13602,7 +13672,17 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Innate Weapons", "id": "774d-5ed1-6b30-2e22", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}],
+            "infoLinks": [
+              {"name": "Innate Weapons", "id": "774d-5ed1-6b30-2e22", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+              {
+                "name": "Impact Hits",
+                "id": "ec42-c958-c48c-f164",
+                "hidden": false,
+                "targetId": "dea2-4563-ee71-4004",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (D3+1)"}]
+              }
+            ],
             "profiles": [
               {
                 "name": "Chassis",
@@ -13615,8 +13695,8 @@
                   {"name": "Off", "$text": "", "typeId": "a8e8-7a43-565f-29b5"},
                   {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
-                  {"name": "Agi", "$text": "", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
+                  {"name": "Rules", "$text": "Impact Hits (D3+1)", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Mount, Construct", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -13735,7 +13815,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
-                "infoLinks": [{"name": "Pestilent Pulpit", "id": "d3b6-e072-4f45-3185", "hidden": false, "targetId": "9d06-3741-3879-783a", "type": "profile"}],
+                "infoLinks": [
+                  {"name": "Pestilent Pulpit", "id": "d3b6-e072-4f45-3185", "hidden": false, "targetId": "9d06-3741-3879-783a", "type": "profile"},
+                  {"name": "Pestilent Cauldron", "id": "50e5-c244-ed5c-b132", "hidden": false, "targetId": "5de2-8cb6-d6b0-4c1d", "type": "profile"}
+                ],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -13802,7 +13885,8 @@
           },
           {"name": "Attached", "id": "baf9-f874-ec71-60be", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {"name": "Terror", "id": "57d6-1543-1739-5526", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
-          {"name": "Hand Weapon", "id": "1dfe-f095-6358-a3a2", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "1dfe-f095-6358-a3a2", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Triumphal Platform", "id": "6eea-1ddd-3845-9707", "hidden": false, "targetId": "2ede-e52f-0620-77ce", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -13840,7 +13924,7 @@
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "War Platform, Exclusive (Blackfur Veterans, Bloodfur Praetorians, Vermin Brutes, Vermin Legionaries), Attached, Terror",
+                "$text": "War Platform, Exclusive (Blackfur Veterans, Bloodfur Praetorians, Vermin Brutes, Vermin Legionaries), Attached, Terror, Triumphal Platform",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -13960,7 +14044,6 @@
         "name": "Potion of Rat Form",
         "id": "600e-2ef7-1cd8-f9a6",
         "collective": true,
-        "comment": "restriction: Height 1 only",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -13990,48 +14073,7 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-        "infoLinks": [{"name": "Potion of Rat Form", "id": "f7e7-ac02-b85c-91f0", "hidden": false, "targetId": "50a9-88ef-227e-7bfd", "type": "profile"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "8ae7-fb8a-bebd-4980",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
-                      },
-                      {
-                        "childId": "8ae7-fb8a-bebd-4980",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Potion of Rat Form", "id": "f7e7-ac02-b85c-91f0", "hidden": false, "targetId": "50a9-88ef-227e-7bfd", "type": "profile"}]
       },
       {
         "name": "Favanite Powder",
@@ -14279,9 +14321,10 @@
         ]
       },
       {
-        "name": "Storm Rocket",
+        "name": "Storm Rockets",
         "id": "61bb-d9c0-13e4-5157",
         "collective": true,
+        "comment": "alias: Storm Rocket",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -14311,7 +14354,7 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
-        "infoLinks": [{"name": "Storm Rocket", "id": "f32c-12df-207e-a089", "hidden": false, "targetId": "c27f-79eb-0280-545a", "type": "profile"}]
+        "infoLinks": [{"name": "Storm Rockets", "id": "f32c-12df-207e-a089", "hidden": false, "targetId": "c27f-79eb-0280-545a", "type": "profile"}]
       },
       {
         "name": "Secrets of the Doom Blade",
@@ -14629,10 +14672,10 @@
         "infoLinks": [{"name": "Crown of Hubris", "id": "b890-9372-1d6c-c83f", "hidden": false, "targetId": "c2a0-9339-8538-4654", "type": "profile"}]
       },
       {
-        "name": "Scepter of the Usurper",
+        "name": "Sceptre of the Usurper",
         "id": "a015-549b-41c2-8fd1",
         "collective": true,
-        "comment": "restriction: Cannot be taken by the Battle Standard Bearer",
+        "comment": "alias: Scepter of the Usurper\nrestriction: Cannot be taken by the Battle Standard Bearer",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -14662,7 +14705,7 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-        "infoLinks": [{"name": "Scepter of the Usurper", "id": "9e83-0d50-1f6c-cfc9", "hidden": false, "targetId": "2c9c-a39d-5d67-45e4", "type": "profile"}],
+        "infoLinks": [{"name": "Sceptre of the Usurper", "id": "9e83-0d50-1f6c-cfc9", "hidden": false, "targetId": "2c9c-a39d-5d67-45e4", "type": "profile"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -15135,7 +15178,7 @@
             "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 30}]
           },
           {
-            "name": "Scepter of the Usurper",
+            "name": "Sceptre of the Usurper",
             "id": "ceec-94b8-9ad7-08dc",
             "collective": true,
             "hidden": false,
@@ -15375,7 +15418,7 @@
         "hidden": false,
         "entryLinks": [
           {
-            "name": "Storm Rocket",
+            "name": "Storm Rockets",
             "id": "ed49-e517-bce3-632f",
             "collective": true,
             "hidden": false,
@@ -15465,7 +15508,7 @@
             "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 30}]
           },
           {
-            "name": "Scepter of the Usurper",
+            "name": "Sceptre of the Usurper",
             "id": "b7ff-11f8-24f8-289e",
             "collective": true,
             "hidden": false,
