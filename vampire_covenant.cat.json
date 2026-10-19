@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 434,
+    "revision": 435,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -717,21 +717,6 @@
         ]
       },
       {
-        "name": "Arise!",
-        "id": "1396-438d-8be1-3987",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "Choose one of the following effects, for each target:[leftmargin=*]<br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> HP equal to its Rsr value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> HP equal to its Rsr value. Some models can only <b>Recover</b> 2 HP from this spell each Magic Phase: <br>&nbsp;&nbsp;&bull; Height 4--5 models with Solitary.<br>&nbsp;&nbsp;&bull; Characters and models with War Platform.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
-      },
-      {
         "name": "Ashes to Ashes",
         "id": "6187-75f2-88b4-b46d",
         "hidden": false,
@@ -757,21 +742,6 @@
           {
             "name": "Rule",
             "$text": "During its Shooting Phase, the model part can make a Shooting Attack that targets all enemy units within 12\" of the model (including those Engaged in Combat and outside Front Arc and/or Line of Sight). <br>This attack can be used even if the Altar is Engaged in Combat. <br>Each target suffers D6 hits with a Strength equal to the current Game Turn number, Armour Penetration 2, and <b>Unmodifiable</b>.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
-      },
-      {
-        "name": "Autonomous",
-        "id": "d208-c340-68e4-5928",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "Units entirely with <b>Autonomous</b> may perform March Moves as normal despite being <b>Undead</b>, even when outside the range of <b>Commanding Presence</b> of any friendly models.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1560,6 +1530,21 @@
           {"name": "AP", "$text": "1", "typeId": "bc90-9052-4ad9-d5f7"},
           {"name": "Attack Attributes", "$text": "March and Shoot, Unmodifiable, Magical Attacks, Hits Automatically", "typeId": "b775-3a93-d8ad-0967"}
         ]
+      },
+      {
+        "name": "fitting name, maybe just resurrection",
+        "id": "1568-8882-286a-4262",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "Unit profiles in this Army Book contain an additional Characteristic: Aegis (Aeg). <br> This gives units the rule <b>Aegis (X)</b>, where X is the Aeg value. <br> <i>Remember that the lack of an Aeg value does not prevent a unit from being affected by Aegis modifiers</i>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -1604,16 +1589,9 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Awaken (Zombies)"}]
           },
-          {"name": "Autonomous", "id": "62ae-fa36-961d-3252", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "62ae-fa36-961d-3252", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Fearless", "id": "620a-575d-1a1b-dd11", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
-          {
-            "name": "Vampiric",
-            "id": "61d6-0a4e-62da-26b8",
-            "hidden": false,
-            "targetId": "3215-0020-b93b-934f",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (6)"}]
-          },
+          {"name": "Vampiric", "id": "61d6-0a4e-62da-26b8", "hidden": false, "targetId": "3215-0020-b93b-934f", "type": "profile"},
           {"name": "Hand Weapon", "id": "6c30-0d74-0479-f306", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
         ],
         "modifiers": [
@@ -1734,7 +1712,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "7", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Vampiric (6)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Vampiric", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Vampire, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -1761,9 +1739,10 @@
             "sortIndex": 1,
             "selectionEntries": [
               {
-                "name": "General, Disciplined, and The Dead Arise",
+                "name": "General, Disciplined and The Dead Arise",
                 "id": "fca7-df4b-e31f-4793",
                 "collective": true,
+                "comment": "alias: General, Disciplined, and The Dead Arise",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -2004,29 +1983,6 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}]
-              },
-              {
-                "name": "Spectral Steed",
-                "id": "be29-eb0e-8a2e-4293",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 3,
-                "targetId": "af41-cdbe-e63f-3a98",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "cbf8-a764-b915-eaab",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}]
               },
               {
                 "name": "Monstrous Revenant",
@@ -3715,16 +3671,9 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Awaken (Zombies)"}]
           },
-          {"name": "Autonomous", "id": "c667-380c-267f-711b", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "c667-380c-267f-711b", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Fearless", "id": "458c-a323-bdaa-5c0f", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
-          {
-            "name": "Vampiric",
-            "id": "84ab-73b6-deaa-2fa1",
-            "hidden": false,
-            "targetId": "3215-0020-b93b-934f",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (6)"}]
-          },
+          {"name": "Vampiric", "id": "84ab-73b6-deaa-2fa1", "hidden": false, "targetId": "3215-0020-b93b-934f", "type": "profile"},
           {"name": "Hand Weapon", "id": "41d2-e4d6-2c10-6447", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
         ],
         "modifiers": [
@@ -3845,7 +3794,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Vampiric (6)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Vampiric", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Vampire, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -4164,30 +4113,6 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}]
-              },
-              {
-                "name": "Spectral Steed",
-                "id": "328a-3573-41a9-de2d",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 3,
-                "targetId": "af41-cdbe-e63f-3a98",
-                "type": "selectionEntry",
-                "categoryLinks": [{"name": "Mount", "id": "d227-86d0-de78-9895", "hidden": true, "primary": false, "targetId": "db21-6ca1-547b-551a"}],
-                "constraints": [
-                  {
-                    "id": "6790-f3f9-701f-b55e",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}]
               },
               {
                 "name": "Monstrous Revenant",
@@ -7126,7 +7051,6 @@
           {"name": "Disciplined", "id": "239e-c880-1d48-bb76", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
           {"name": "Fearless", "id": "983e-9a26-fe8c-5190", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Dying Blow", "id": "beea-fb55-7eba-5990", "hidden": false, "targetId": "2b5c-2b1c-dfe1-6489", "type": "profile"},
-          {"name": "Attached", "id": "40b3-f7be-468b-79ae", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {"name": "Shield", "id": "3bfc-8e95-09fe-4a59", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
           {"name": "Magical Attacks", "id": "08fd-f09d-26df-3467", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
           {"name": "Lethal Strike", "id": "7259-06d9-eeec-3b83", "hidden": false, "targetId": "b128-d5b9-a024-b424", "type": "profile"},
@@ -7192,7 +7116,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Undead, Unstable, Disciplined, Fearless, Dying Blow, Attached", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Undead, Unstable, Disciplined, Fearless, Dying Blow", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -7274,9 +7198,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Captain",
+                "name": "Captain and Attached",
                 "id": "0930-51d8-16eb-4017",
                 "collective": true,
+                "comment": "alias: Captain",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -7294,7 +7219,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [{"name": "Captain", "id": "53d5-fbce-1e98-9c47", "hidden": false, "targetId": "efcc-65b0-f437-50cf", "type": "profile"}]
+                "infoLinks": [
+                  {"name": "Captain", "id": "53d5-fbce-1e98-9c47", "hidden": false, "targetId": "efcc-65b0-f437-50cf", "type": "profile"},
+                  {"name": "Attached", "id": "ec89-4d64-2852-ceea", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
+                ]
               },
               {
                 "name": "General",
@@ -7929,7 +7857,6 @@
           {"name": "Undead", "id": "70e6-f9b4-9399-7c66", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "bfed-bd18-31cc-9856", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
           {"name": "Fly", "id": "abd0-ef87-5b8b-d206", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
-          {"name": "Horror", "id": "0da1-21a8-8dd9-db53", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
           {"name": "Light Troops", "id": "c01b-6017-69df-c37f", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {"name": "Fearless", "id": "4e2f-9af6-9a92-8b27", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Ghost Step", "id": "0ffc-75ad-9c9f-1774", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
@@ -7997,7 +7924,7 @@
               {"name": "Mar", "$text": "6", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "5", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Undead, Unstable, Fly, Horror, Light Troops, Fearless, Ghost Step", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Undead, Unstable, Fly, Light Troops, Fearless, Ghost Step", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -8046,39 +7973,6 @@
           }
         ],
         "selectionEntryGroups": [
-          {
-            "name": "Options",
-            "id": "837b-c7a6-23ba-dd32",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 1,
-            "selectionEntries": [
-              {
-                "name": "Sweeping Attack (1 hit)",
-                "id": "ca4b-f0fb-4aa8-4352",
-                "collective": true,
-                "comment": "alias: Sweeping Attack (1)",
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "a562-db99-3fdc-0ff6",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-                "infoLinks": [{"name": "Sweeping Attack", "id": "9d17-7254-dc99-e74c", "hidden": false, "targetId": "b6cc-6380-72e5-050f", "type": "profile"}]
-              }
-            ]
-          },
           {
             "name": "Weapon",
             "id": "99ff-0e4d-fa75-5a49",
@@ -8166,7 +8060,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 330}],
         "infoLinks": [
-          {"name": "Autonomous", "id": "966e-1b30-8a31-96b1", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "966e-1b30-8a31-96b1", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Fearless", "id": "aac1-3ffc-fcaf-aeca", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Undead", "id": "4a95-4b78-3c56-aed3", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "e98e-dd7b-137a-4d7c", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -8377,7 +8271,7 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Awaken (Skeletons, Zombies)"}]
           },
-          {"name": "Autonomous", "id": "c311-9b50-83ba-2fa1", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "c311-9b50-83ba-2fa1", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Fearless", "id": "443b-1a90-3813-df22", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Undead", "id": "bfad-babc-6713-bb72", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "6e06-e88b-8014-d984", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -8843,7 +8737,7 @@
                 "scope": "parent",
                 "shared": true,
                 "type": "max",
-                "value": 80
+                "value": 60
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
@@ -8853,7 +8747,15 @@
               {"name": "Ashes to Ashes", "id": "5581-3301-a55b-f042", "hidden": false, "targetId": "6187-75f2-88b4-b46d", "type": "profile"},
               {"name": "Fearless", "id": "9c99-7b80-6c56-c033", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Mindless", "id": "ddca-065a-6b02-63c6", "hidden": false, "targetId": "ca5c-aaa5-7080-b605", "type": "profile"},
-              {"name": "Hand Weapon", "id": "524a-2e5c-af34-c71f", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "524a-2e5c-af34-c71f", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {
+                "name": "Regeneration",
+                "id": "bab1-69f9-dadc-0ddd",
+                "hidden": false,
+                "targetId": "27da-1759-8c76-baa6",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Regeneration (6+)"}]
+              }
             ],
             "profiles": [
               {
@@ -8882,7 +8784,7 @@
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Regeneration (6+)", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -10055,14 +9957,7 @@
               {"name": "Light Troops", "id": "c6bc-991c-37b8-8f9e", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Solitary", "id": "0dcb-e8ce-e5bb-fa5e", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
               {"name": "Unruly", "id": "6ec6-078a-5803-5aac", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
-              {
-                "name": "Distracting",
-                "id": "8136-3808-0a6e-fc12",
-                "hidden": false,
-                "targetId": "cab6-5fc6-a5ff-b970",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-              },
+              {"name": "Distracting", "id": "8136-3808-0a6e-fc12", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
               {
                 "name": "Hard Target",
                 "id": "3de6-30ba-f8ea-1808",
@@ -10112,7 +10007,7 @@
                   {"name": "Res", "$text": "2", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Distracting (1), Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Distracting, Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -10351,6 +10246,17 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "c74a-1ad9-fa7f-b03e",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
                     "value": 1
                   }
                 ],
@@ -11097,7 +11003,7 @@
         "collective": true,
         "hidden": false,
         "type": "unit",
-        "categoryLinks": [{"name": "⟨Hgt:1⟩", "id": "3521-13bc-3443-6a50", "hidden": true, "primary": false, "targetId": "8ae7-fb8a-bebd-4980"}],
+        "categoryLinks": [{"name": "⟨Hgt:2⟩", "id": "3521-13bc-3443-6a50", "hidden": true, "primary": false, "targetId": "5c6c-cc9e-9ab6-e6bd"}],
         "constraints": [
           {
             "id": "57f4-73c1-f233-2c92",
@@ -11138,7 +11044,7 @@
           {
             "field": "category",
             "type": "remove",
-            "value": "8ae7-fb8a-bebd-4980",
+            "value": "5c6c-cc9e-9ab6-e6bd",
             "conditions": [
               {
                 "childId": "8f29-751f-db8c-5da5",
@@ -11266,7 +11172,7 @@
                 "typeId": "bd4b-dd44-f5fb-829b",
                 "typeName": "Size",
                 "characteristics": [
-                  {"name": "Height", "$text": "1", "typeId": "7606-12ef-d609-88b4"},
+                  {"name": "Height", "$text": "2", "typeId": "7606-12ef-d609-88b4"},
                   {"name": "Type", "$text": "Zombie,\n\t\tBeast", "typeId": "9b0f-0212-9927-48e3"},
                   {"name": "Base", "$text": "40×40", "typeId": "a8c6-520e-1327-a8bc"},
                   {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
@@ -11345,7 +11251,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (1)"}]
           },
-          {"name": "Hand Weapon", "id": "6e9e-2e74-2671-375d", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "6e9e-2e74-2671-375d", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Attached", "id": "a46c-afee-658d-e913", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -11398,10 +11305,10 @@
               {"name": "Adv", "$text": "0", "typeId": "0b36-bfc8-41dc-6db8"},
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
-              {"name": "Rsr", "$text": "D3", "typeId": "01ba-a347-5794-7730"},
+              {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Awaken (Skeletons, Zombies), War Platform, Necromantic Aura, No Rest for the Wicked, Undead, Unstable, Soul Tether, Light Troops, Exclusive (Zombies, Skeletons), Fearless",
+                "$text": "Awaken (Skeletons, Zombies), War Platform, Necromantic Aura, No Rest for the Wicked, Undead, Unstable, Soul Tether, Light Troops, Exclusive (Zombies, Skeletons), Fearless, Attached",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -11525,116 +11432,6 @@
         "selectionEntryGroups": [
           {
             "name": "Bound Spells",
-            "id": "5470-db23-806c-89cf",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 2,
-            "constraints": [
-              {
-                "id": "9c07-a2a2-5adc-1160",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "3a8f-bc58-15c8-1221",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Arise!",
-                "id": "57e9-9c33-e9c0-cbc5",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "ab6d-7e5d-79a8-7ce0",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [{"name": "Arise!", "id": "7cca-4636-49c3-ed02", "hidden": false, "targetId": "1396-438d-8be1-3987", "type": "profile"}],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Bound Spells",
-                    "id": "e4be-ac71-d042-3e5f",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "selectionEntries": [
-                      {
-                        "name": "Arise! (Bound)",
-                        "id": "1199-dc4a-c7ae-bd07",
-                        "collective": true,
-                        "hidden": false,
-                        "sortIndex": 1,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "bac3-4730-507b-2083",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "98c3-9b62-ddab-f595",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [
-                          {
-                            "name": "Arise!",
-                            "id": "1cfe-630e-262f-df44",
-                            "hidden": false,
-                            "targetId": "304d-84e6-dc7d-fe5a",
-                            "type": "profile",
-                            "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Bound Spells",
             "id": "50f7-0757-cda7-a6a2",
             "collective": true,
             "hidden": false,
@@ -11679,7 +11476,12 @@
                     "hidden": false,
                     "targetId": "304d-84e6-dc7d-fe5a",
                     "type": "profile",
-                    "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}, {"field": "f86d-a5a6-1411-30e5", "type": "set", "value": "5"}]
+                    "modifiers": [
+                      {"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"},
+                      {"field": "f86d-a5a6-1411-30e5", "type": "set", "value": "5"},
+                      {"field": "ba93-6e90-4696-c2b4", "type": "set", "value": "8\""},
+                      {"field": "74cf-1caa-f204-a191", "type": "append", "value": ", Aura"}
+                    ]
                   }
                 ]
               }
@@ -11718,9 +11520,8 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 300}],
         "infoLinks": [
-          {"name": "Horror", "id": "42b6-05e8-261c-e908", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
           {"name": "Attached", "id": "41ed-9a79-88a9-e194", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
-          {"name": "Autonomous", "id": "541a-1ef2-8ddb-8cee", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "541a-1ef2-8ddb-8cee", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Ghost Step", "id": "a3e0-97a9-3c3f-9999", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
           {"name": "War Platform", "id": "28f3-9729-4055-92e9", "hidden": false, "targetId": "f9e1-d88c-db1e-983d", "type": "profile"},
           {"name": "Unnatural Activity", "id": "0382-a771-15b2-8540", "hidden": false, "targetId": "4957-be6c-edac-d703", "type": "profile"},
@@ -11744,14 +11545,7 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Aegis (5+)"}]
           },
-          {
-            "name": "Vampiric",
-            "id": "7fdd-6745-0321-009a",
-            "hidden": false,
-            "targetId": "3215-0020-b93b-934f",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (6)"}]
-          },
+          {"name": "Vampiric", "id": "7fdd-6745-0321-009a", "hidden": false, "targetId": "3215-0020-b93b-934f", "type": "profile"},
           {
             "name": "Impact Hits",
             "id": "787a-c179-68ac-80d8",
@@ -11834,7 +11628,7 @@
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Horror, Attached, Autonomous, Ghost Step, War Platform, Unnatural Activity, Undead, Unstable, Exclusive (Zombies, Skeletons, Barrow Guard, Ghouls), Fearless, Light Troops",
+                "$text": "Attached, Autonomous, Ghost Step, War Platform, Unnatural Activity, Undead, Unstable, Exclusive (Zombies, Skeletons, Barrow Guard, Ghouls), Fearless, Light Troops",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -11866,7 +11660,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Vampiric (6)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Vampiric", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Vampire", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -11987,8 +11781,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 300}],
         "infoLinks": [
-          {"name": "Horror", "id": "8f1a-92df-a9c7-01c9", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
-          {"name": "Autonomous", "id": "ba1f-3e65-db5c-3830", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "ba1f-3e65-db5c-3830", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Ghost Step", "id": "d261-510c-7d43-6e6a", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
           {"name": "Terror", "id": "abfa-21af-2d82-4041", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
           {"name": "Swiftstride", "id": "2d06-c8cf-e49c-56b4", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -12023,7 +11816,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (D6)"}]
           },
-          {"name": "Hand Weapon", "id": "032a-00b9-3e3d-be3f", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "032a-00b9-3e3d-be3f", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Lash of Souls", "id": "c4f3-8df3-ce7e-18c7", "hidden": false, "targetId": "d7c6-1f98-6577-a684", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -12079,7 +11873,7 @@
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Horror, Autonomous, Ghost Step, Terror, Swiftstride, Undead, Unstable, Fearless, Ashes to Ashes, Solitary, Light Troops",
+                "$text": "Autonomous, Ghost Step, Terror, Swiftstride, Undead, Unstable, Fearless, Ashes to Ashes, Solitary, Light Troops, Lash of Souls",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -12100,17 +11894,17 @@
             ]
           },
           {
-            "name": "Dark Conductor",
+            "name": "Altar Master",
             "id": "b2eb-1eb2-f235-39e1",
             "hidden": false,
             "typeId": "462e-145c-42af-7edc",
             "typeName": "Offensive",
             "characteristics": [
-              {"name": "Att", "$text": "2", "typeId": "7e95-b3fb-a6d6-4cd9"},
+              {"name": "Att", "$text": "1", "typeId": "7e95-b3fb-a6d6-4cd9"},
               {"name": "Off", "$text": "3", "typeId": "a8e8-7a43-565f-29b5"},
-              {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
-              {"name": "AP", "$text": "4", "typeId": "5b66-2cef-4a23-a567"},
-              {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
+              {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
+              {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
+              {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
               {"name": "Rules", "$text": "First Strike (1 St, 1 AP), Aura of Undeath", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Spirit", "typeId": "6079-9ce5-90ed-8c32"}
             ]
@@ -12206,115 +12000,6 @@
         "selectionEntryGroups": [
           {
             "name": "Bound Spells",
-            "id": "62d3-62c7-cdde-8548",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 2,
-            "constraints": [
-              {
-                "id": "7a7c-6c3e-cd45-3b73",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "0c8d-c728-032d-b4e9",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Pentagram of Pain",
-                "id": "3086-0c4a-4ccc-bd33",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "9858-545f-bf2a-7f8c",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Bound Spells",
-                    "id": "76d1-b486-6a95-beab",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "selectionEntries": [
-                      {
-                        "name": "Pentagram of Pain (Bound)",
-                        "id": "0067-8467-7f5b-f8ca",
-                        "collective": true,
-                        "hidden": false,
-                        "sortIndex": 1,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "1459-9f5a-bf57-64eb",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "e00b-998b-abc8-dae1",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [
-                          {
-                            "name": "Pentagram of Pain",
-                            "id": "5b23-25be-715d-792b",
-                            "hidden": false,
-                            "targetId": "7d47-fb70-3cdd-a60d",
-                            "type": "profile",
-                            "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}, {"field": "f86d-a5a6-1411-30e5", "type": "set", "value": "5"}]
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Bound Spells",
             "id": "2aa5-6e31-2cad-392c",
             "collective": true,
             "hidden": false,
@@ -12397,8 +12082,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 310}],
         "infoLinks": [
-          {"name": "Horror", "id": "c919-0c59-ada4-dc83", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
-          {"name": "Autonomous", "id": "0710-61fa-dc19-0de2", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "0710-61fa-dc19-0de2", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Ghost Step", "id": "e998-f964-6f4d-241f", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
           {"name": "Swiftstride", "id": "8756-1d6b-659f-e968", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Unholy Conduit", "id": "1483-ba2f-9cd0-ca8f", "hidden": false, "targetId": "b764-f299-f7e1-8c21", "type": "profile"},
@@ -12421,7 +12105,7 @@
             "hidden": false,
             "targetId": "3215-0020-b93b-934f",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (3)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (Maximised)"}]
           },
           {
             "name": "Impact Hits",
@@ -12431,7 +12115,9 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (D6+1)"}]
           },
-          {"name": "Hand Weapon", "id": "e51d-4c72-9d1a-8837", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "e51d-4c72-9d1a-8837", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Stubborn", "id": "f724-3438-7da6-1cda", "hidden": false, "targetId": "3548-a07b-4078-aea4", "type": "profile"},
+          {"name": "Magical Attacks", "id": "a53e-d49e-f614-e71c", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -12487,7 +12173,7 @@
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Horror, Autonomous, Ghost Step, Swiftstride, Unholy Conduit, Undead, Unstable, Fearless, Solitary, Light Troops",
+                "$text": "Autonomous, Ghost Step, Swiftstride, Unholy Conduit, Undead, Unstable, Fearless, Solitary, Light Troops, Stubborn",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -12508,18 +12194,18 @@
             ]
           },
           {
-            "name": "Vampire Rider (2)",
+            "name": "Vampire Courtier",
             "id": "4efb-ff3d-6653-567a",
             "hidden": false,
             "typeId": "462e-145c-42af-7edc",
             "typeName": "Offensive",
             "characteristics": [
-              {"name": "Att", "$text": "2", "typeId": "7e95-b3fb-a6d6-4cd9"},
-              {"name": "Off", "$text": "5", "typeId": "a8e8-7a43-565f-29b5"},
+              {"name": "Att", "$text": "4", "typeId": "7e95-b3fb-a6d6-4cd9"},
+              {"name": "Off", "$text": "6", "typeId": "a8e8-7a43-565f-29b5"},
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
-              {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Vampiric (3)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
+              {"name": "Rules", "$text": "Vampiric (Maximised)", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Vampire, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -12537,6 +12223,22 @@
               {"name": "Agi", "$text": "", "typeId": "7a92-d09f-2671-cf10"},
               {"name": "Rules", "$text": "Impact Hits (D6+1)", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Construct", "typeId": "6079-9ce5-90ed-8c32"}
+            ]
+          },
+          {
+            "name": "Wraith Coachman",
+            "id": "de59-7420-9f46-94e2",
+            "hidden": false,
+            "typeId": "462e-145c-42af-7edc",
+            "typeName": "Offensive",
+            "characteristics": [
+              {"name": "Att", "$text": "2", "typeId": "7e95-b3fb-a6d6-4cd9"},
+              {"name": "Off", "$text": "3", "typeId": "a8e8-7a43-565f-29b5"},
+              {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
+              {"name": "AP", "$text": "4", "typeId": "5b66-2cef-4a23-a567"},
+              {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
+              {"name": "Rules", "$text": "Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Tags", "$text": "Spirit", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           }
         ],
@@ -12603,7 +12305,7 @@
                 "typeName": "Size",
                 "characteristics": [
                   {"name": "Height", "$text": "4", "typeId": "7606-12ef-d609-88b4"},
-                  {"name": "Type", "$text": "Vampire,\n\t\tMetal Armour", "typeId": "9b0f-0212-9927-48e3"},
+                  {"name": "Type", "$text": "Vampire, Metal Armour, Spirit", "typeId": "9b0f-0212-9927-48e3"},
                   {"name": "Base", "$text": "50×100", "typeId": "a8c6-520e-1327-a8bc"},
                   {"name": "Rarity", "$text": "Rare", "typeId": "117e-0987-cb97-4ccc"}
                 ]
@@ -12743,7 +12445,6 @@
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
             "infoLinks": [
-              {"name": "Horror", "id": "2915-270f-007e-8de5", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
               {"name": "Undead", "id": "80f3-00f7-496e-7a97", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "51c4-be99-a889-279f", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
               {"name": "Ashes to Ashes", "id": "104c-e706-62bd-df28", "hidden": false, "targetId": "6187-75f2-88b4-b46d", "type": "profile"},
@@ -12767,14 +12468,7 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Ghostly Form)"}]
               },
               {"name": "Ghostly Form", "id": "a595-b0b8-a652-7335", "hidden": false, "targetId": "7dd2-4780-ce52-6020", "type": "profile"},
-              {
-                "name": "Distracting",
-                "id": "34f6-336d-7fe4-ebf1",
-                "hidden": false,
-                "targetId": "cab6-5fc6-a5ff-b970",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-              },
+              {"name": "Distracting", "id": "34f6-336d-7fe4-ebf1", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
               {"name": "Magical Attacks", "id": "ba67-47cf-2013-e2bb", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
               {
                 "name": "Extra Support",
@@ -12800,7 +12494,7 @@
                   {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
                   {
                     "name": "Rules",
-                    "$text": "Horror, Undead, Unstable, Ashes to Ashes, Fearless, Light Troops, Ghost Step, Afflict (-2 Di, -1 Arm), Exclusive (Ghostly Form)",
+                    "$text": "Undead, Unstable, Ashes to Ashes, Fearless, Light Troops, Ghost Step, Afflict (-2 Di, -1 Arm), Exclusive (Ghostly Form)",
                     "typeId": "e392-8a7b-7124-ec0d"
                   }
                 ]
@@ -12817,7 +12511,7 @@
                   {"name": "Res", "$text": "2", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Ghostly Form, Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Ghostly Form, Distracting", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -12957,7 +12651,6 @@
               {"name": "Fly", "id": "3597-20ae-c21e-6e27", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
               {"name": "Fearless", "id": "d1d1-b405-e258-ab94", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Light Troops", "id": "f17e-08d0-d100-cc25", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
-              {"name": "Horror", "id": "be32-dd5f-f11a-03ee", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
               {
                 "name": "Exclusive",
                 "id": "afb9-31cb-d7da-15d8",
@@ -12968,23 +12661,15 @@
               },
               {"name": "Ghostly Form", "id": "52e5-7439-ef5b-95f6", "hidden": false, "targetId": "7dd2-4780-ce52-6020", "type": "profile"},
               {
-                "name": "First Strike",
-                "id": "f0d0-c6c8-ad27-ba2a",
-                "hidden": false,
-                "targetId": "ce0e-c1b2-a268-c6da",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "First Strike (1 St, 1 AP)"}]
-              },
-              {
                 "name": "Sweeping Attack",
                 "id": "67a6-9089-161a-10b0",
                 "hidden": false,
                 "targetId": "b6cc-6380-72e5-050f",
                 "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Sweeping Attack (1)"}]
+                "modifiers": [{"field": "name", "type": "set", "value": "Sweeping Attack (1 At, 5 St, 6 AP)"}]
               },
               {"name": "Magical Attacks", "id": "2d86-db26-503d-0634", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
-              {"name": "Hand Weapon", "id": "c92a-6a35-133b-05bf", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Great Weapon", "id": "c92a-6a35-133b-05bf", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"}
             ],
             "profiles": [
               {
@@ -13000,7 +12685,7 @@
                   {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
                   {
                     "name": "Rules",
-                    "$text": "Undead, Unstable, Ashes to Ashes, Ghost Step, Fly, Fearless, Light Troops, Horror, Exclusive (Ghostly Form)",
+                    "$text": "Undead, Unstable, Ashes to Ashes, Ghost Step, Fly, Fearless, Light Troops, Exclusive (Ghostly Form)",
                     "typeId": "e392-8a7b-7124-ec0d"
                   }
                 ]
@@ -13029,10 +12714,10 @@
                 "characteristics": [
                   {"name": "Att", "$text": "2", "typeId": "7e95-b3fb-a6d6-4cd9"},
                   {"name": "Off", "$text": "3", "typeId": "a8e8-7a43-565f-29b5"},
-                  {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
+                  {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "4", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "First Strike (1 St, 1 AP), Sweeping Attack (1), Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Sweeping Attack (1 At, 5 St, 6 AP), Magical Attacks, Great Weapon", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Spirit", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -13159,7 +12844,6 @@
               {"name": "Ghost Step", "id": "5568-1c68-525e-c017", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
               {"name": "Fearless", "id": "d8b7-54c8-89d3-c661", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Light Troops", "id": "d1da-4d15-efec-429e", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
-              {"name": "Horror", "id": "89c7-f194-fd28-da49", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
               {"name": "Swiftstride", "id": "c014-5d1b-15d5-5b5a", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {
                 "name": "Exclusive",
@@ -13170,16 +12854,8 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Ghostly Form)"}]
               },
               {"name": "Ghostly Form", "id": "035f-108e-3f02-e2c4", "hidden": false, "targetId": "7dd2-4780-ce52-6020", "type": "profile"},
-              {
-                "name": "First Strike",
-                "id": "580c-83f9-a453-671c",
-                "hidden": false,
-                "targetId": "ce0e-c1b2-a268-c6da",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "First Strike (1 St, 1 AP)"}]
-              },
               {"name": "Flaming Attacks", "id": "db98-669a-3494-6278", "hidden": false, "targetId": "7367-617a-14c1-ac6b", "type": "profile"},
-              {"name": "Hand Weapon", "id": "bc94-2c1e-dad5-cd45", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Great Weapon", "id": "bc94-2c1e-dad5-cd45", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"}
             ],
             "profiles": [
               {
@@ -13195,7 +12871,7 @@
                   {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
                   {
                     "name": "Rules",
-                    "$text": "Undead, Unstable, Ashes to Ashes, Ghost Step, Fearless, Light Troops, Horror, Swiftstride, Exclusive (Ghostly Form)",
+                    "$text": "Undead, Unstable, Ashes to Ashes, Ghost Step, Fearless, Light Troops, Swiftstride, Exclusive (Ghostly Form)",
                     "typeId": "e392-8a7b-7124-ec0d"
                   }
                 ]
@@ -13224,10 +12900,10 @@
                 "characteristics": [
                   {"name": "Att", "$text": "2", "typeId": "7e95-b3fb-a6d6-4cd9"},
                   {"name": "Off", "$text": "3", "typeId": "a8e8-7a43-565f-29b5"},
-                  {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
+                  {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "4", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "First Strike (1 St, 1 AP), Flaming Attacks, Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Flaming Attacks, Magical Attacks, Great Weapon", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Spirit", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -13767,18 +13443,11 @@
             "infoLinks": [
               {"name": "Undead", "id": "f589-1541-8281-d656", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "3840-b6b5-2794-2e4e", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
-              {"name": "Autonomous", "id": "f8cc-f9a5-2be9-b440", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+              {"name": "Autonomous", "id": "f8cc-f9a5-2be9-b440", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
               {"name": "Fearless", "id": "7f7c-00a0-0f8d-b27f", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Swiftstride", "id": "29e6-2ee1-0918-57fd", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Shield", "id": "325a-da49-09e4-875a", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
-              {
-                "name": "Vampiric",
-                "id": "651c-cbc4-d92e-460a",
-                "hidden": false,
-                "targetId": "3215-0020-b93b-934f",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (6)"}]
-              },
+              {"name": "Vampiric", "id": "651c-cbc4-d92e-460a", "hidden": false, "targetId": "3215-0020-b93b-934f", "type": "profile"},
               {
                 "name": "Devastating Charge",
                 "id": "8d37-e2f0-6436-60d8",
@@ -13821,7 +13490,7 @@
                 "characteristics": [
                   {"name": "Adv", "$text": "8", "typeId": "0b36-bfc8-41dc-6db8"},
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
-                  {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
+                  {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
                   {"name": "Rules", "$text": "Undead, Unstable, Autonomous, Fearless, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
@@ -13853,7 +13522,7 @@
                   {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Vampiric (6), Devastating Charge (1 At), Lance", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Vampiric, Devastating Charge (1 At), Lance", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vampire, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -13902,7 +13571,7 @@
                     "typeName": "Offensive",
                     "characteristics": [
                       {"name": "Att", "$text": "1", "typeId": "7e95-b3fb-a6d6-4cd9"},
-                      {"name": "Off", "$text": "3", "typeId": "a8e8-7a43-565f-29b5"},
+                      {"name": "Off", "$text": "2", "typeId": "a8e8-7a43-565f-29b5"},
                       {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                       {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                       {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
@@ -14153,7 +13822,7 @@
                   {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
                   {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
-                  {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+                  {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
                   {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
                 ]
@@ -14299,7 +13968,7 @@
         "infoLinks": [
           {"name": "Undead", "id": "da39-14b0-efe7-9984", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "d77a-51ce-7f85-80de", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
-          {"name": "Autonomous", "id": "4e1a-354f-17bb-a118", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "4e1a-354f-17bb-a118", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Fearless", "id": "e5eb-c1e6-7bd6-6277", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Vanguard", "id": "7a1d-0f74-666a-62fd", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"},
           {"name": "Swiftstride", "id": "4c46-28b3-3c53-d64e", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -14312,7 +13981,7 @@
             "hidden": false,
             "targetId": "27da-1759-8c76-baa6",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Regeneration (4+)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Regeneration (5+)"}]
           },
           {
             "name": "First Strike",
@@ -14328,7 +13997,7 @@
             "hidden": false,
             "targetId": "3215-0020-b93b-934f",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (3)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (Maximised)"}]
           },
           {
             "name": "Stomp Attack",
@@ -14407,7 +14076,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Regeneration (4+)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Regeneration (5+)", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -14422,7 +14091,7 @@
               {"name": "Str", "$text": "6", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "3", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "First Strike (Hatred), Vampiric (3), Stomp Attack (1)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "First Strike (Hatred), Vampiric (Maximised), Stomp Attack (1)", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Beast", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -14545,19 +14214,12 @@
               {"name": "Light Troops", "id": "eae7-0b6c-721e-46e5", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Undead", "id": "57e2-772b-d090-ddb5", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "c3c6-8ddd-8fef-9505", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
-              {"name": "Autonomous", "id": "1236-07ef-5a49-0122", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+              {"name": "Autonomous", "id": "1236-07ef-5a49-0122", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
               {"name": "Fearless", "id": "5f55-38e9-0c01-8c2c", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Frenzy", "id": "e639-3eec-4c1c-288a", "hidden": false, "targetId": "3b14-58e5-3c19-fac2", "type": "profile"},
               {"name": "Swiftstride", "id": "d13a-4ff3-f9aa-6f49", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Unruly", "id": "be9f-2f23-e1f8-66f7", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
-              {
-                "name": "Vampiric",
-                "id": "f891-5b69-b2f1-bd99",
-                "hidden": false,
-                "targetId": "3215-0020-b93b-934f",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (6)"}]
-              },
+              {"name": "Vampiric", "id": "f891-5b69-b2f1-bd99", "hidden": false, "targetId": "3215-0020-b93b-934f", "type": "profile"},
               {"name": "Fury", "id": "0b4d-e2cb-0d6f-500c", "hidden": false, "targetId": "481c-0c06-eaa9-bad6", "type": "profile"},
               {"name": "Hand Weapon", "id": "3b11-f6de-cca5-c331", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
@@ -14572,7 +14234,7 @@
                   {"name": "Adv", "$text": "9", "typeId": "0b36-bfc8-41dc-6db8"},
                   {"name": "Mar", "$text": "9", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
-                  {"name": "Rsr", "$text": "D3", "typeId": "01ba-a347-5794-7730"},
+                  {"name": "Rsr", "$text": "D3+1", "typeId": "01ba-a347-5794-7730"},
                   {"name": "Rules", "$text": "Fly, Light Troops, Undead, Unstable, Autonomous, Fearless, Frenzy, Swiftstride, Unruly", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
@@ -14603,7 +14265,7 @@
                   {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Vampiric (6), Fury", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Vampiric, Fury", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vampire", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -14691,7 +14353,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (1)"}]
           },
-          {"name": "Innate Weapons", "id": "85b5-356b-85b2-70c5", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "85b5-356b-85b2-70c5", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Attached", "id": "5049-02c5-3e4d-b890", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -14730,7 +14393,7 @@
               {"name": "Rsr", "$text": "C", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Awaken (Skeletons, Zombies), War Platform, Necromantic Aura, Light Troops, No Rest for the Wicked, Soul Tether, Exclusive (Zombies, Skeletons)",
+                "$text": "Attached, Awaken (Skeletons, Zombies), War Platform, Necromantic Aura, Light Troops, No Rest for the Wicked, Soul Tether, Exclusive (Zombies, Skeletons)",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -14799,116 +14462,6 @@
         "selectionEntryGroups": [
           {
             "name": "Bound Spells",
-            "id": "6950-99a5-a7c1-d613",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 1,
-            "constraints": [
-              {
-                "id": "1b45-ef49-f57f-b69d",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "8940-96d1-92c1-2d99",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Arise!",
-                "id": "57e9-b6e1-3c3c-15d9",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "d54b-cb9c-b78e-8be4",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [{"name": "Arise!", "id": "1fe8-80c7-eabb-cc34", "hidden": false, "targetId": "1396-438d-8be1-3987", "type": "profile"}],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Bound Spells",
-                    "id": "0137-dd7c-549f-989b",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "selectionEntries": [
-                      {
-                        "name": "Arise! (Bound)",
-                        "id": "15f6-c39d-a053-8322",
-                        "collective": true,
-                        "hidden": false,
-                        "sortIndex": 1,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "e112-f231-d9f0-dd72",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "20f0-0283-9051-fac6",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [
-                          {
-                            "name": "Arise!",
-                            "id": "9732-4076-f9e2-c5bd",
-                            "hidden": false,
-                            "targetId": "304d-84e6-dc7d-fe5a",
-                            "type": "profile",
-                            "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Bound Spells",
             "id": "d78c-1163-084a-eb8d",
             "collective": true,
             "hidden": false,
@@ -14953,7 +14506,12 @@
                     "hidden": false,
                     "targetId": "304d-84e6-dc7d-fe5a",
                     "type": "profile",
-                    "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}, {"field": "f86d-a5a6-1411-30e5", "type": "set", "value": "5"}]
+                    "modifiers": [
+                      {"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"},
+                      {"field": "f86d-a5a6-1411-30e5", "type": "set", "value": "5"},
+                      {"field": "ba93-6e90-4696-c2b4", "type": "set", "value": "8\""},
+                      {"field": "74cf-1caa-f204-a191", "type": "append", "value": ", Aura"}
+                    ]
                   }
                 ]
               }
@@ -14995,7 +14553,7 @@
         "infoLinks": [
           {"name": "Horror", "id": "b425-c9f0-38cb-8cb7", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
           {"name": "Attached", "id": "c6fa-ac3d-2094-c9a9", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
-          {"name": "Autonomous", "id": "63c5-493c-c459-e6e8", "hidden": false, "targetId": "d208-c340-68e4-5928", "type": "profile"},
+          {"name": "Autonomous", "id": "63c5-493c-c459-e6e8", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Ghost Step", "id": "ac19-ddf4-97ab-b8eb", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
           {"name": "War Platform", "id": "fc94-dd14-58b5-9637", "hidden": false, "targetId": "f9e1-d88c-db1e-983d", "type": "profile"},
           {"name": "Unnatural Activity", "id": "7ed7-5bd1-f382-1bc7", "hidden": false, "targetId": "4957-be6c-edac-d703", "type": "profile"},
@@ -15016,14 +14574,7 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Aegis (5+)"}]
           },
-          {
-            "name": "Vampiric",
-            "id": "36ff-00f2-a7e4-20f1",
-            "hidden": false,
-            "targetId": "3215-0020-b93b-934f",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Vampiric (6)"}]
-          },
+          {"name": "Vampiric", "id": "36ff-00f2-a7e4-20f1", "hidden": false, "targetId": "3215-0020-b93b-934f", "type": "profile"},
           {
             "name": "Impact Hits",
             "id": "39aa-5a5c-3050-37f5",
@@ -15120,7 +14671,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Vampiric (6)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Vampiric", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Vampire", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -15531,144 +15082,6 @@
         ]
       },
       {
-        "name": "Spectral Steed",
-        "id": "af41-cdbe-e63f-3a98",
-        "collective": true,
-        "hidden": false,
-        "type": "mount",
-        "categoryLinks": [
-          {"name": "Mount", "id": "d106-6943-8575-50fe", "hidden": true, "primary": false, "targetId": "31a4-1a73-082e-1ba9"},
-          {"name": "Mount", "id": "0370-4b51-942f-8bbc", "hidden": true, "primary": false, "targetId": "db21-6ca1-547b-551a"},
-          {"name": "⟨Hgt:2⟩", "id": "7bad-cafb-b0e7-0ccb", "hidden": true, "primary": false, "targetId": "5c6c-cc9e-9ab6-e6bd"},
-          {"name": "⟨mount⟩", "id": "9ca2-13ae-f08a-997c", "hidden": true, "primary": false, "targetId": "8f29-751f-db8c-5da5"}
-        ],
-        "constraints": [
-          {
-            "id": "a7e9-e599-2c17-5af7",
-            "comment": "Common",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Common**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
-          }
-        ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-        "infoLinks": [
-          {"name": "Ghost Step", "id": "26c2-8de9-c5d8-8c58", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
-          {"name": "Fly", "id": "749a-5a07-77a6-7aa2", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
-          {"name": "Light Troops", "id": "a257-fe46-1e89-89cc", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
-          {"name": "Swiftstride", "id": "7039-ae69-bf2a-fa00", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-          {"name": "Magical Attacks", "id": "a94b-1e8f-af58-3cd6", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
-          {"name": "Innate Weapons", "id": "6d6c-a63a-1667-8ee7", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
-        ],
-        "modifiers": [
-          {
-            "comment": "Common",
-            "field": "a7e9-e599-2c17-5af7",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1000
-              }
-            ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "c5a9-8fdc-519a-ce2f",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {"affects": "self.profiles.Defensive", "comment": "mount: Arm C+1", "field": "00fe-697b-eb17-c206", "scope": "parent", "type": "increment", "value": 1}
-        ],
-        "profiles": [
-          {
-            "name": "Spectral Steed (Global)",
-            "id": "d812-9381-c4d5-6c2d",
-            "hidden": false,
-            "typeId": "aa48-a922-168f-d5fe",
-            "typeName": "Global",
-            "characteristics": [
-              {"name": "Adv", "$text": "8", "typeId": "0b36-bfc8-41dc-6db8"},
-              {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
-              {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
-              {"name": "Rsr", "$text": "C", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Ghost Step, Fly, Light Troops, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
-            ]
-          },
-          {
-            "name": "Spectral Steed (Defensive)",
-            "id": "5092-d712-3484-c110",
-            "hidden": false,
-            "typeId": "14a5-b185-3b44-763b",
-            "typeName": "Defensive",
-            "characteristics": [
-              {"name": "HP", "$text": "C", "typeId": "78b5-478f-5615-ac81"},
-              {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
-              {"name": "Res", "$text": "C", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "C", "typeId": "00fe-697b-eb17-c206"},
-              {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
-            ]
-          },
-          {
-            "name": "Spectral Steed",
-            "id": "aa16-59cb-f2c8-eb81",
-            "hidden": false,
-            "typeId": "462e-145c-42af-7edc",
-            "typeName": "Offensive",
-            "characteristics": [
-              {"name": "Att", "$text": "1", "typeId": "7e95-b3fb-a6d6-4cd9"},
-              {"name": "Off", "$text": "2", "typeId": "a8e8-7a43-565f-29b5"},
-              {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
-              {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
-              {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
-              {"name": "Tags", "$text": "Spirit, Mount", "typeId": "6079-9ce5-90ed-8c32"}
-            ]
-          },
-          {
-            "name": "Spectral Steed (Size)",
-            "id": "874c-098e-21d3-de85",
-            "hidden": false,
-            "typeId": "bd4b-dd44-f5fb-829b",
-            "typeName": "Size",
-            "characteristics": [
-              {"name": "Height", "$text": "2", "typeId": "7606-12ef-d609-88b4"},
-              {"name": "Type", "$text": "Spirit,\n\t\tMount", "typeId": "9b0f-0212-9927-48e3"},
-              {"name": "Base", "$text": "25×50", "typeId": "a8c6-520e-1327-a8bc"},
-              {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
-            ]
-          }
-        ]
-      },
-      {
         "name": "Shrieking Horror",
         "id": "a3e0-3ea9-898c-8322",
         "collective": true,
@@ -15845,14 +15258,7 @@
           {"name": "Swiftstride", "id": "4124-6876-8a09-fe21", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Terror", "id": "12b1-2687-9014-765d", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
           {"name": "Solitary", "id": "5a17-ab04-9474-7340", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
-          {
-            "name": "Distracting",
-            "id": "663a-5066-b97e-25f3",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "663a-5066-b97e-25f3", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {
             "name": "Breath Attack",
             "id": "9420-c0d1-4ba3-6796",
@@ -15869,7 +15275,15 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Stomp Attack (D6)"}]
           },
-          {"name": "Innate Weapons", "id": "cf46-f104-9e8e-d18c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "cf46-f104-9e8e-d18c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {
+            "name": "Regeneration",
+            "id": "798d-257e-d9fc-70bd",
+            "hidden": false,
+            "targetId": "27da-1759-8c76-baa6",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Regeneration (6+)"}]
+          }
         ],
         "modifiers": [
           {
@@ -15938,7 +15352,7 @@
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Distracting, Regeneration (6+)", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -16009,14 +15423,7 @@
           {"name": "Swiftstride", "id": "30d2-7ca2-5e9f-8ad8", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Terror", "id": "b459-6cf5-efe8-40d8", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
           {"name": "Solitary", "id": "d52a-5794-7359-1b34", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
-          {
-            "name": "Distracting",
-            "id": "7d7a-355d-4ffc-6a2a",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "7d7a-355d-4ffc-6a2a", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {
             "name": "Breath Attack",
             "id": "1047-6d55-bb82-c790",
@@ -16033,7 +15440,15 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Stomp Attack (D6)"}]
           },
-          {"name": "Innate Weapons", "id": "78c4-c417-dcc3-d285", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "78c4-c417-dcc3-d285", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {
+            "name": "Regeneration",
+            "id": "02e6-5b27-7960-7d94",
+            "hidden": false,
+            "targetId": "27da-1759-8c76-baa6",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Regeneration (6+)"}]
+          }
         ],
         "modifiers": [
           {
@@ -16102,7 +15517,7 @@
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Distracting, Regeneration (6+)", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -16605,8 +16020,8 @@
                     "modifiers": [
                       {"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"},
                       {"field": "f86d-a5a6-1411-30e5", "type": "set", "value": "5"},
-                      {"field": "ba93-6e90-4696-c2b4", "type": "set", "value": "12\""},
-                      {"field": "74cf-1caa-f204-a191", "type": "append", "value": ", Augment, Aura"}
+                      {"field": "ba93-6e90-4696-c2b4", "type": "set", "value": "8\""},
+                      {"field": "74cf-1caa-f204-a191", "type": "append", "value": ", Aura"}
                     ]
                   }
                 ]
@@ -16777,7 +16192,7 @@
         "name": "Eternity Gem",
         "id": "1762-d446-6def-32ab",
         "collective": true,
-        "comment": "restriction: Height 1-3 only. Vampire Counts and Courtiers on Monstrous Revenant or.",
+        "comment": "restriction: Height 1-4 only.",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -16897,39 +16312,35 @@
                         "value": 0
                       }
                     ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "b2ef-7b34-2347-daab",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "b2ef-7b34-2347-daab",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
                   }
                 ]
-              }
-            ],
-            "conditions": [
-              {
-                "childId": "e1ca-1645-d989-14e1",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "2722-c79b-f893-b573",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atMost",
-                "value": 0
               }
             ]
           }
@@ -18380,7 +17791,6 @@
         "name": "Flying Horror",
         "id": "2516-299b-c02d-1b67",
         "collective": true,
-        "comment": "restriction: Cannot be taken with Mount.",
         "hidden": false,
         "type": "upgrade",
         "categoryLinks": [{"name": "Blood Powers", "id": "a08c-4d4a-9d86-6ab5", "hidden": true, "primary": false, "targetId": "6451-e6dc-ca95-135d"}],
@@ -18398,27 +17808,7 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-        "infoLinks": [{"name": "Flying Horror", "id": "d9b9-7778-87c1-e2b1", "hidden": false, "targetId": "c4da-d27a-dd77-23cc", "type": "profile"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "db21-6ca1-547b-551a",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Flying Horror", "id": "d9b9-7778-87c1-e2b1", "hidden": false, "targetId": "c4da-d27a-dd77-23cc", "type": "profile"}]
       },
       {
         "name": "Unbreakable Will",
