@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 470,
+    "revision": 471,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2712,7 +2712,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "can cast as a Bound Spell. Each time it attempts to cast , you can freely choose which version to cast.",
+            "$text": "The model can cast <i>Guile and Fury</i> (Hereditary Spell) as a Bound Spell (4+). <br>Each time it attempts to cast <i>Guile and Fury</i>, you can freely choose which version to cast.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2863,6 +2863,36 @@
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
         "characteristics": [{"name": "Rule", "$text": "<b>Frenzy</b>, <b>Impact Hits (D6)</b>, and <b>Unruly</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+      },
+      {
+        "name": "Big Brother",
+        "id": "4f22-2af3-ad99-abce",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The model’s HP are <b>set</b> to 8, its base size is changed to 75×100 mm, and the roll for the number of hits it does with its <b>Stomp Attack</b> is <b>Maximised</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Herd",
+        "id": "bc47-488b-880f-8b55",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "Unit gains Exclusive (Pet Monster). <br>As long as a Pet Monster is joined to a unit with Herd, it counts as being of the same Height as its unit for the purpose of allocating Ranged Attacks and Special Attacks.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -2903,7 +2933,7 @@
             "hidden": false,
             "targetId": "a005-b547-c086-fbb3",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Goblin, Troll)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Goblin, Troll, Beast)"}]
           },
           {"name": "Disciplined", "id": "1fc1-59ae-9d9c-3480", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
           {"name": "Feigned Flight", "id": "c051-97af-8b0b-c238", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
@@ -3070,7 +3100,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Goblin Cunning, Exclusive (Goblin, Troll), Disciplined, Feigned Flight, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Goblin Cunning, Exclusive (Goblin, Troll, Beast), Disciplined, Feigned Flight, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -3786,6 +3816,7 @@
                     "name": "Bow (4+)",
                     "id": "f402-8f38-3939-a704",
                     "collective": true,
+                    "comment": "restriction: Cannot be taken with Beastie.",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -3811,6 +3842,80 @@
                         "targetId": "8f45-6b39-e272-aec1",
                         "type": "profile",
                         "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "f996-d5f3-9a24-fe3f",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cavalry Bow (4+)",
+                    "id": "bb54-c350-1548-fda7",
+                    "collective": true,
+                    "comment": "restriction: Models on Beastie only.",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "c526-a419-718a-6168",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}, {"name": "Archer Broods", "typeId": "2668-8f5d-45bd-a0ae", "value": 1}],
+                    "infoLinks": [
+                      {
+                        "name": "Cavalry Bow",
+                        "id": "f903-5456-6f44-83fd",
+                        "hidden": false,
+                        "targetId": "9dcd-5d4a-3d24-8d0a",
+                        "type": "profile",
+                        "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "f996-d5f3-9a24-fe3f",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
                       }
                     ]
                   }
@@ -4152,7 +4257,7 @@
             "hidden": false,
             "targetId": "a005-b547-c086-fbb3",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Goblin, Troll)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Goblin, Troll, Beast)"}]
           },
           {"name": "Feigned Flight", "id": "d30f-bac0-f8e2-4990", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
           {"name": "Hit and Run", "id": "b56a-70fc-58ed-32b3", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"},
@@ -4318,7 +4423,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Goblin Cunning, Exclusive (Goblin, Troll), Feigned Flight, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Goblin Cunning, Exclusive (Goblin, Troll, Beast), Feigned Flight, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -4669,6 +4774,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Guile and Fury",
+                "id": "0daa-2b29-7afc-d1fd",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "4947-2122-a92c-fb46",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Guile and Fury", "id": "b895-fdaf-483a-799d", "hidden": false, "targetId": "6133-272a-1a31-1ce6", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -5535,14 +5666,7 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Goblin)"}]
           },
           {"name": "Unprofessional Courtesy", "id": "3241-76aa-3bec-2136", "hidden": false, "targetId": "44f7-1aff-51c7-e55c", "type": "profile"},
-          {
-            "name": "Distracting",
-            "id": "c80b-7888-4eb0-f141",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "c80b-7888-4eb0-f141", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {"name": "Paired Weapons", "id": "18e5-ea61-7969-56b8", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"},
           {"name": "Hand Weapon", "id": "fba0-8d0f-a0ff-de5e", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
         ],
@@ -5779,7 +5903,7 @@
               {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Distracting", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -7059,6 +7183,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Guile and Fury",
+                "id": "717a-78a8-7e79-0b0d",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9826-22d6-4714-c70b",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Guile and Fury", "id": "cc32-5cfc-8814-2d94", "hidden": false, "targetId": "6133-272a-1a31-1ce6", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -8820,7 +8970,8 @@
           {"name": "Stubborn", "id": "36c4-ad4e-8b3b-221f", "hidden": false, "targetId": "3548-a07b-4078-aea4", "type": "profile"},
           {"name": "Shield", "id": "2195-22e9-5c5e-37b4", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
           {"name": "Weapon Master", "id": "3699-83aa-d114-85ac", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
-          {"name": "Hand Weapon", "id": "f9cd-f011-a83b-9c8e", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "f9cd-f011-a83b-9c8e", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Courageous", "id": "1041-7ec3-4723-f2a2", "hidden": false, "targetId": "1920-25d1-8372-a182", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -8982,7 +9133,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Unruly, Fearless, Solitary, Stubborn", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Unruly, Fearless, Solitary, Stubborn, Courageous", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -12460,7 +12611,8 @@
               {"name": "Goblin Cunning", "id": "7f9c-a995-704f-f15e", "hidden": false, "targetId": "5f5e-89e2-e106-ef59", "type": "profile"},
               {"name": "Feigned Flight", "id": "3512-a625-387b-0541", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
               {"name": "Hit and Run", "id": "ae3c-203b-086e-464a", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"},
-              {"name": "Hand Weapon", "id": "4df5-a665-1093-7ebe", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "4df5-a665-1093-7ebe", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "b217-b707-40bc-a9aa", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -12474,7 +12626,7 @@
                   {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "6", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Goblin Cunning, Feigned Flight, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Goblin Cunning, Feigned Flight, Hit and Run, Fight in Extra Rank", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -13231,9 +13383,10 @@
                     ]
                   },
                   {
-                    "name": "Bow (4+) and Spies",
+                    "name": "Cavalry Bow (4+) and Spies",
                     "id": "e831-7de2-fda7-ae3b",
                     "collective": true,
+                    "comment": "alias: Bow (4+) and Spies",
                     "hidden": false,
                     "sortIndex": 2,
                     "type": "upgrade",
@@ -13254,10 +13407,10 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}, {"name": "Archer Broods", "typeId": "2668-8f5d-45bd-a0ae", "value": 1}],
                     "infoLinks": [
                       {
-                        "name": "Bow",
+                        "name": "Cavalry Bow",
                         "id": "3446-2bab-433b-c368",
                         "hidden": false,
-                        "targetId": "8f45-6b39-e272-aec1",
+                        "targetId": "9dcd-5d4a-3d24-8d0a",
                         "type": "profile",
                         "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
                       },
@@ -14784,7 +14937,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "8", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "3", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
@@ -14954,7 +15107,7 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
-                "infoLinks": [{"name": "Big Brother", "id": "a246-b949-4e0d-a49a", "hidden": false, "targetId": "f207-5e9d-fd90-66e0", "type": "profile"}]
+                "infoLinks": [{"name": "Big Brother", "id": "a246-b949-4e0d-a49a", "hidden": false, "targetId": "4f22-2af3-ad99-abce", "type": "profile"}]
               }
             ]
           }
@@ -15077,7 +15230,6 @@
             "infoLinks": [
               {"name": "Fearless", "id": "8cdb-8678-e9dc-0365", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Swiftstride", "id": "1860-381c-0322-d469", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-              {"name": "Solitary", "id": "47c6-72a6-3444-bb94", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
               {"name": "Insignificant", "id": "3b3d-051d-3c58-f608", "hidden": false, "targetId": "f48c-19de-c165-c406", "type": "profile"},
               {"name": "Unruly", "id": "d3cc-adbe-53ff-a617", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
               {"name": "Fight in Extra Rank", "id": "e545-8330-98b7-b428", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"},
@@ -15187,7 +15339,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "5", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Fearless, Swiftstride, Solitary, Insignificant, Unruly, Fight in Extra Rank", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Fearless, Swiftstride, Insignificant, Unruly, Fight in Extra Rank", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -15290,7 +15442,8 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Herd", "id": "0419-8a1d-947c-b4be", "hidden": false, "targetId": "bc47-488b-880f-8b55", "type": "profile"}]
               },
               {
                 "name": "Dashers",
@@ -15619,6 +15772,7 @@
             "name": "Options",
             "id": "878f-ae73-7aec-28ff",
             "collective": true,
+            "defaultSelectionEntryId": "1123-8cef-b59c-98df",
             "hidden": false,
             "sortIndex": 1,
             "constraints": [
@@ -15631,6 +15785,17 @@
                 "scope": "parent",
                 "shared": true,
                 "type": "max",
+                "value": 1
+              },
+              {
+                "id": "65ab-6ee1-19a2-81cd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
                 "value": 1
               }
             ],
@@ -16091,7 +16256,6 @@
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}, {"name": "Archer Broods", "typeId": "2668-8f5d-45bd-a0ae", "value": 3}],
             "infoLinks": [
               {"name": "Goblin Cunning", "id": "e10d-c07c-41a4-ca0d", "hidden": false, "targetId": "5f5e-89e2-e106-ef59", "type": "profile"},
-              {"name": "Light Troops", "id": "6939-1e7d-f22a-6d22", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Hit and Run", "id": "4681-cac0-f199-8a34", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"},
               {"name": "Swiftstride", "id": "d63a-7703-6d9f-fa72", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {
@@ -16127,11 +16291,7 @@
                   {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "6", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {
-                    "name": "Rules",
-                    "$text": "Goblin Cunning, Light Troops, Hit and Run, Swiftstride, Exclusive (Beastie Chariot), Feigned Flight",
-                    "typeId": "e392-8a7b-7124-ec0d"
-                  }
+                  {"name": "Rules", "$text": "Goblin Cunning, Hit and Run, Swiftstride, Exclusive (Beastie Chariot), Feigned Flight", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -16245,6 +16405,151 @@
                       {"name": "Type", "$text": "Goblin,\n\t\tLight Armour", "typeId": "9b0f-0212-9927-48e3"},
                       {"name": "Base", "$text": "50×100", "typeId": "a8c6-520e-1327-a8bc"},
                       {"name": "Rarity", "$text": "Rare", "typeId": "117e-0987-cb97-4ccc"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Options",
+            "id": "cee7-c8de-fcfd-7234",
+            "collective": true,
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "sortIndex": 1,
+            "constraints": [
+              {
+                "id": "deaf-58a9-be46-6f3c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "a2cf-b5f9-f0d3-7278",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Light Troops",
+                "id": "6a9f-4fa5-575e-6ea7",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "271a-6383-4d12-47b1",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "infoLinks": [{"name": "Light Troops", "id": "b0ff-3352-becd-7a11", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}]
+              },
+              {
+                "name": "Musician and Standard Bearer",
+                "id": "1477-6cb7-1945-cc6d",
+                "collective": true,
+                "comment": "restriction: Only if the unit has at least 3 models",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "associations": [
+                  {
+                    "name": "Musician and Standard Bearer",
+                    "id": "bc7d-1125-6f18-6c19",
+                    "childId": "7bf2-c5a6-8fbb-0056",
+                    "childName": "Goblin Chariot",
+                    "max": 1,
+                    "min": 1,
+                    "scope": "parent"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "5f3a-2f52-0caf-82c2",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "entryLinks": [
+                  {
+                    "name": "Banner Enchant",
+                    "id": "4edf-301b-6212-924c",
+                    "collapsible": true,
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "7954-4e4a-73cf-ff42",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {
+                        "id": "dc56-ecc7-4e92-f062",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "infoLinks": [
+                  {"name": "Musician", "id": "1b88-b8b9-15c7-726c", "hidden": false, "targetId": "daca-7fcd-9a96-7af0", "type": "profile"},
+                  {"name": "Standard Bearer", "id": "ba3d-d839-a2f6-1289", "hidden": false, "targetId": "6f1b-033a-b249-8280", "type": "profile"}
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "7bf2-c5a6-8fbb-0056",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 3
+                      }
                     ]
                   }
                 ]
@@ -17042,7 +17347,7 @@
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Fearless, Unstable, Stubborn, Terror, Mindless, Green Tide, Symbol Of The Warborn Alliance, Solitary",
+                "$text": "Fearless, Unstable, Stubborn, Terror, Mindless, Green Tide, Symbol of the Warborn Alliance, Solitary",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -17267,14 +17572,7 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "Hard Target (1)"}]
               },
-              {
-                "name": "Distracting",
-                "id": "ee91-8f7e-d71f-6cfd",
-                "hidden": false,
-                "targetId": "cab6-5fc6-a5ff-b970",
-                "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-              },
+              {"name": "Distracting", "id": "ee91-8f7e-d71f-6cfd", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
               {
                 "name": "Extra Support",
                 "id": "bfe6-3200-58f9-8efa",
@@ -17312,7 +17610,7 @@
                   {"name": "Res", "$text": "2", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Hard Target (1), Distracting (1)", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Hard Target (1), Distracting", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -17396,33 +17694,12 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Afflict (-3 Df)"}]
           },
           {
-            "name": "Devastating Charge",
+            "name": "Impact Hits",
             "id": "2422-b994-094c-fa54",
             "hidden": false,
-            "targetId": "e052-9518-2b65-26d1",
+            "targetId": "dea2-4563-ee71-4004",
             "type": "profile",
-            "modifiers": [
-              {"field": "name", "type": "set", "value": "Devastating Charge (10 Ag)"},
-              {
-                "affects": "self.profiles.75c6-a57d-eadc-faff",
-                "comment": "<conditional> Charging (Devastating Charge)",
-                "field": "7a92-d09f-2671-cf10",
-                "position": "1",
-                "scope": "non-upgrade-entry-self",
-                "type": "increment",
-                "value": 10
-              },
-              {
-                "affects": "entries.recursive.profiles.75c6-a57d-eadc-faff",
-                "comment": "<conditional> Charging (Devastating Charge)",
-                "field": "7a92-d09f-2671-cf10",
-                "position": "1",
-                "scope": "non-upgrade-entry-self",
-                "type": "increment",
-                "value": 10,
-                "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
-              }
-            ]
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (2D6)"}]
           },
           {
             "name": "Grind Attack",
@@ -17533,7 +17810,7 @@
               {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "3", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Devastating Charge (10 Ag), Grind Attack (2D6)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Impact Hits (2D6), Grind Attack (2D6)", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Construct", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -20510,7 +20787,8 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
         "infoLinks": [
           {"name": "Swiftstride", "id": "3394-0480-a3fb-747a", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-          {"name": "Innate Weapons", "id": "c869-3142-dc5f-475e", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "c869-3142-dc5f-475e", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Light Troops", "id": "3ba0-f756-9f64-edad", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -20547,7 +20825,7 @@
               {"name": "Mar", "$text": "7", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Swiftstride, Light Troops", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {

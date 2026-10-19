@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 391,
+    "revision": 392,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1211,6 +1211,39 @@
             "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
+      },
+      {
+        "name": "Arandai Spear",
+        "id": "0d13-3476-3e60-3142",
+        "hidden": false,
+        "selectable": true,
+        "selectionGroup": "weapon",
+        "typeId": "8088-42c3-13e3-23c6",
+        "typeName": "Melee Weapon",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "b94a-3a7c-6990-1947"}],
+        "characteristics": [{"name": "Melee Weapon", "$text": "Spear, +1 AP.", "typeId": "0dd7-ba78-ca71-14df"}],
+        "modifiers": [
+          {"affects": "self.profiles.Offensive", "field": "7a92-d09f-2671-cf10", "position": 1, "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "field": "7a92-d09f-2671-cf10",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {"affects": "self.profiles.Offensive", "field": "5b66-2cef-4a23-a567", "position": 1, "scope": "non-upgrade-entry-self", "type": "increment", "value": 2},
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "field": "5b66-2cef-4a23-a567",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "increment",
+            "value": 2,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -2201,75 +2234,6 @@
                     "infoLinks": [{"name": "Hand Weapon", "id": "1c38-87e9-c69c-f4d9", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
                   },
                   {
-                    "name": "Light Lance",
-                    "id": "e6f6-3881-3d4f-9e17",
-                    "collective": true,
-                    "comment": "restriction: Models with Mount only.",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "1bad-d879-dea1-e93c",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "entryLinks": [
-                      {
-                        "name": "Light Lance Enchant",
-                        "id": "2a90-c5c6-9e5a-85e6",
-                        "collapsible": true,
-                        "collective": true,
-                        "hidden": false,
-                        "sortIndex": 1,
-                        "targetId": "37ee-cc7a-e3d0-a10e",
-                        "type": "selectionEntryGroup",
-                        "constraints": [
-                          {
-                            "id": "8385-3cd2-3619-2a53",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Light Lance", "id": "cb38-0054-223b-8af5", "hidden": false, "targetId": "78bf-1cd9-b47f-43d7", "type": "profile"}],
-                    "modifiers": [
-                      {
-                        "field": "hidden",
-                        "type": "set",
-                        "value": true,
-                        "conditions": [
-                          {
-                            "childId": "db21-6ca1-547b-551a",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": true,
-                            "percentValue": false,
-                            "scope": "root-entry-self",
-                            "shared": true,
-                            "type": "atMost",
-                            "value": 0
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
                     "name": "Paired Weapons",
                     "id": "9648-0442-b256-7229",
                     "collective": true,
@@ -2367,10 +2331,10 @@
                     "infoLinks": [{"name": "Halberd", "id": "0a8c-cee8-6d35-ba24", "hidden": false, "targetId": "42b4-4d10-2466-39ce", "type": "profile"}]
                   },
                   {
-                    "name": "Spear",
+                    "name": "Arandai Spear",
                     "id": "97c9-c98a-e4a0-d8ff",
                     "collective": true,
-                    "comment": "restriction: Cannot be taken with Mount.",
+                    "comment": "alias: Spear\nrestriction: Cannot be taken with Mount.",
                     "hidden": false,
                     "sortIndex": 5,
                     "type": "upgrade",
@@ -2387,7 +2351,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Spear Enchant",
@@ -2413,7 +2377,7 @@
                         ]
                       }
                     ],
-                    "infoLinks": [{"name": "Spear", "id": "bd4c-9d5f-9369-dffb", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"}],
+                    "infoLinks": [{"name": "Arandai Spear", "id": "bd4c-9d5f-9369-dffb", "hidden": false, "targetId": "0d13-3476-3e60-3142", "type": "profile"}],
                     "modifiers": [
                       {
                         "field": "hidden",
@@ -2555,152 +2519,6 @@
                     "infoLinks": [
                       {"name": "Great Weapon", "id": "7a92-dea4-cde3-98be", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"},
                       {"name": "Elven Finesse", "id": "20d5-21b3-b126-cbc1", "hidden": false, "targetId": "181c-f9d5-5d2c-ceb8", "type": "profile"}
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Options",
-            "id": "a547-9178-cca2-98f2",
-            "collective": true,
-            "defaultSelectionEntryId": "6d4d-c9b5-d9c3-5728",
-            "hidden": false,
-            "sortIndex": 5,
-            "constraints": [
-              {
-                "id": "757e-5225-8fc7-cff9",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "ebda-6c63-96b7-11d5",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "757e-5225-8fc7-cff9",
-                "type": "set",
-                "value": 0,
-                "conditions": [
-                  {
-                    "childId": "f51c-7c03-9e95-dde8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "root-entry-self",
-                    "shared": true,
-                    "type": "atMost",
-                    "value": 0
-                  }
-                ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Fae Miasma, Scout, Exclusive (Grey Watchers)",
-                "id": "6d4d-c9b5-d9c3-5728",
-                "collective": true,
-                "comment": "restriction: Must choose (one choice only) (Queen's Companion only)",
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "0d70-2aa7-30c5-50aa",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [
-                  {"name": "Fae Miasma", "id": "33ac-d99f-8f38-9f9c", "hidden": false, "targetId": "3709-5fc4-9b73-4e38", "type": "profile"},
-                  {"name": "Scout", "id": "3678-673b-2171-d4af", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
-                  {"name": "Exclusive", "id": "c8e3-1b60-d52b-120d", "hidden": false, "targetId": "a005-b547-c086-fbb3", "type": "profile"}
-                ],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "f51c-7c03-9e95-dde8",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Moonlight Arrows",
-                "id": "4d3d-6f3b-b04b-120e",
-                "collective": true,
-                "comment": "restriction: Must choose (one choice only) (Queen's Companion only)",
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "cc14-3794-693c-f5c3",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-                "infoLinks": [{"name": "Moonlight Arrows", "id": "6847-8684-9fc2-7e77", "hidden": false, "targetId": "7744-de8e-2eb8-84e2", "type": "profile"}],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "f51c-7c03-9e95-dde8",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
-                      }
                     ]
                   }
                 ]
@@ -3949,75 +3767,6 @@
                     "infoLinks": [{"name": "Hand Weapon", "id": "1940-e24d-8d4f-e325", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
                   },
                   {
-                    "name": "Light Lance",
-                    "id": "6884-91ef-7a41-3be5",
-                    "collective": true,
-                    "comment": "restriction: Models with Mount only.",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "d830-c775-e605-2128",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "entryLinks": [
-                      {
-                        "name": "Light Lance Enchant",
-                        "id": "2b83-cf4b-8ead-2f8a",
-                        "collapsible": true,
-                        "collective": true,
-                        "hidden": false,
-                        "sortIndex": 1,
-                        "targetId": "37ee-cc7a-e3d0-a10e",
-                        "type": "selectionEntryGroup",
-                        "constraints": [
-                          {
-                            "id": "cc71-2261-e7ed-8bba",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Light Lance", "id": "8046-89f3-4719-34c2", "hidden": false, "targetId": "78bf-1cd9-b47f-43d7", "type": "profile"}],
-                    "modifiers": [
-                      {
-                        "field": "hidden",
-                        "type": "set",
-                        "value": true,
-                        "conditions": [
-                          {
-                            "childId": "db21-6ca1-547b-551a",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": true,
-                            "percentValue": false,
-                            "scope": "root-entry-self",
-                            "shared": true,
-                            "type": "atMost",
-                            "value": 0
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
                     "name": "Paired Weapons",
                     "id": "d8ad-7c53-815e-3011",
                     "collective": true,
@@ -4066,10 +3815,10 @@
                     "infoLinks": [{"name": "Paired Weapons", "id": "69fe-4eb7-2172-e14f", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"}]
                   },
                   {
-                    "name": "Spear",
+                    "name": "Arandai Spear",
                     "id": "60c2-3c68-32cf-0759",
                     "collective": true,
-                    "comment": "restriction: Cannot be taken with Mount.",
+                    "comment": "alias: Spear\nrestriction: Cannot be taken with Mount.",
                     "hidden": false,
                     "sortIndex": 4,
                     "type": "upgrade",
@@ -4086,7 +3835,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Spear Enchant",
@@ -4112,7 +3861,7 @@
                         ]
                       }
                     ],
-                    "infoLinks": [{"name": "Spear", "id": "c832-aa70-95bc-46d2", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"}],
+                    "infoLinks": [{"name": "Arandai Spear", "id": "c832-aa70-95bc-46d2", "hidden": false, "targetId": "0d13-3476-3e60-3142", "type": "profile"}],
                     "modifiers": [
                       {
                         "field": "hidden",
@@ -4302,152 +4051,6 @@
                             "value": 0
                           }
                         ]
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Options",
-            "id": "74d6-8e7b-0114-d5ed",
-            "collective": true,
-            "defaultSelectionEntryId": "64b1-7a14-8f33-1438",
-            "hidden": false,
-            "sortIndex": 5,
-            "constraints": [
-              {
-                "id": "00e0-0cb9-dfd0-9322",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "ff80-06da-1af1-5346",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "00e0-0cb9-dfd0-9322",
-                "type": "set",
-                "value": 0,
-                "conditions": [
-                  {
-                    "childId": "f51c-7c03-9e95-dde8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "root-entry-self",
-                    "shared": true,
-                    "type": "atMost",
-                    "value": 0
-                  }
-                ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Fae Miasma, Scout, Exclusive (Grey Watchers)",
-                "id": "64b1-7a14-8f33-1438",
-                "collective": true,
-                "comment": "restriction: Must choose (one choice only) (Queen's Companion only)",
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "60d1-8e06-92f5-6aa0",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [
-                  {"name": "Fae Miasma", "id": "b1bc-36d4-310a-fe39", "hidden": false, "targetId": "3709-5fc4-9b73-4e38", "type": "profile"},
-                  {"name": "Scout", "id": "b6e2-8cc5-2fd8-cf76", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
-                  {"name": "Exclusive", "id": "dfe6-cfa2-8542-f1ca", "hidden": false, "targetId": "a005-b547-c086-fbb3", "type": "profile"}
-                ],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "f51c-7c03-9e95-dde8",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Moonlight Arrows",
-                "id": "e651-8b3a-34a7-d63c",
-                "collective": true,
-                "comment": "restriction: Must choose (one choice only) (Queen's Companion only)",
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "5b74-2825-9a80-f561",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-                "infoLinks": [{"name": "Moonlight Arrows", "id": "2ff4-b4d8-128c-21ca", "hidden": false, "targetId": "7744-de8e-2eb8-84e2", "type": "profile"}],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "f51c-7c03-9e95-dde8",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
                       }
                     ]
                   }
@@ -6915,7 +6518,7 @@
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                         "infoLinks": [
                           {
-                            "name": "Immortal's Bane",
+                            "name": "Immortal’s Bane",
                             "id": "4450-08a3-a995-b6dc",
                             "hidden": false,
                             "targetId": "b719-b39a-5948-994b",
@@ -7444,7 +7047,8 @@
         "type": "unit",
         "categoryLinks": [
           {"name": "Core Unit", "id": "d9aa-5d76-20ba-b947", "hidden": true, "primary": false, "targetId": "bc9c-d563-7c81-e5a3"},
-          {"name": "⟨Hgt:1⟩", "id": "22db-3f4f-6f3a-f49a", "hidden": true, "primary": false, "targetId": "8ae7-fb8a-bebd-4980"}
+          {"name": "⟨Hgt:1⟩", "id": "22db-3f4f-6f3a-f49a", "hidden": true, "primary": false, "targetId": "8ae7-fb8a-bebd-4980"},
+          {"name": "Metal Armour", "id": "8eaa-8abc-65e6-01be", "hidden": true, "primary": false, "targetId": "f98e-90de-1eac-f873"}
         ],
         "constraints": [
           {
@@ -7539,7 +7143,7 @@
               {"name": "Disciplined", "id": "63a6-9f6f-96e2-fa8f", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
               {"name": "Shield", "id": "cdc4-9b87-7cdd-5687", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
               {"name": "Fight in Extra Rank", "id": "ef63-322e-391d-be71", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"},
-              {"name": "Spear", "id": "beb3-90b7-c501-fcd4", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"},
+              {"name": "Arandai Spear", "id": "beb3-90b7-c501-fcd4", "hidden": false, "targetId": "0d13-3476-3e60-3142", "type": "profile"},
               {"name": "Hand Weapon", "id": "c766-ff62-cf8b-3557", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
             "profiles": [
@@ -7567,7 +7171,7 @@
                   {"name": "HP", "$text": "1", "typeId": "78b5-478f-5615-ac81"},
                   {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
-                  {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
+                  {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
                   {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
                 ]
@@ -7584,8 +7188,8 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Fight in Extra Rank, Spear", "typeId": "b4ba-0abc-3bab-171b"},
-                  {"name": "Tags", "$text": "Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
+                  {"name": "Rules", "$text": "Fight in Extra Rank, Arandai Spear", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Tags", "$text": "Elf, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
               {
@@ -7596,7 +7200,7 @@
                 "typeName": "Size",
                 "characteristics": [
                   {"name": "Height", "$text": "1", "typeId": "7606-12ef-d609-88b4"},
-                  {"name": "Type", "$text": "Elf,\n\t\tLight Armour", "typeId": "9b0f-0212-9927-48e3"},
+                  {"name": "Type", "$text": "Elf,\n\t\tMetal Armour", "typeId": "9b0f-0212-9927-48e3"},
                   {"name": "Base", "$text": "20×20", "typeId": "a8c6-520e-1327-a8bc"},
                   {"name": "Rarity", "$text": "Regular", "typeId": "117e-0987-cb97-4ccc"}
                 ]
@@ -8440,9 +8044,8 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Strider (Water Terrain)"}]
               },
               {"name": "Shield", "id": "021b-b7b4-4b75-f4f7", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
-              {"name": "Stand and Shoot", "id": "16cf-22fe-3481-e237", "hidden": false, "targetId": "5c94-76ff-8f35-3e1a", "type": "profile"},
-              {"name": "Resolute", "id": "17ab-a14c-9263-589a", "hidden": false, "targetId": "ec6f-d566-b8a1-a2b6", "type": "profile"},
-              {"name": "Spear", "id": "6f89-d0bd-cf1b-72ac", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"},
+              {"name": "Shoot in Extra Rank", "id": "16cf-22fe-3481-e237", "hidden": false, "targetId": "79f5-648b-27a9-1d1f", "type": "profile"},
+              {"name": "Arandai Spear", "id": "6f89-d0bd-cf1b-72ac", "hidden": false, "targetId": "0d13-3476-3e60-3142", "type": "profile"},
               {"name": "Bow", "id": "b881-32de-5d70-9d02", "hidden": false, "targetId": "8f45-6b39-e272-aec1", "type": "profile"},
               {"name": "Hand Weapon", "id": "0b8c-7603-c568-6ec9", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
@@ -8568,7 +8171,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Stand and Shoot, Resolute, Spear, Bow", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Shoot in Extra Rank, Arandai Spear, Bow", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -8780,7 +8383,8 @@
               {"name": "Vanguard", "id": "7353-712e-3d33-6501", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"},
               {"name": "Swiftstride", "id": "a607-6d4f-0433-62f8", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Light Lance", "id": "5eaa-7be8-5370-2421", "hidden": false, "targetId": "78bf-1cd9-b47f-43d7", "type": "profile"},
-              {"name": "Hand Weapon", "id": "0fc9-56f1-adbf-b283", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "0fc9-56f1-adbf-b283", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Rally and Shoot", "id": "73dd-fb51-bdab-f3db", "hidden": false, "targetId": "881a-5cd3-a27a-1e35", "type": "profile"}
             ],
             "profiles": [
               {
@@ -8794,7 +8398,7 @@
                   {"name": "Mar", "$text": "9", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Disciplined, Feigned Flight, Hit and Run, Light Troops, Vanguard, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Disciplined, Feigned Flight, Hit and Run, Light Troops, Vanguard, Swiftstride, Rally and Shoot", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -8906,9 +8510,10 @@
                 "sortIndex": 2,
                 "selectionEntries": [
                   {
-                    "name": "Bow (3+)",
+                    "name": "Cavalry Bow (3+)",
                     "id": "e19d-eab6-43d9-d447",
                     "collective": true,
+                    "comment": "alias: Bow (3+)",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -8925,106 +8530,15 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}, {"name": "Queen's Bows", "typeId": "523a-18cb-c3c4-6b72", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
                     "infoLinks": [
                       {
-                        "name": "Bow",
+                        "name": "Cavalry Bow",
                         "id": "e80f-6a30-ec1c-1f4d",
                         "hidden": false,
-                        "targetId": "8f45-6b39-e272-aec1",
+                        "targetId": "9dcd-5d4a-3d24-8d0a",
                         "type": "profile",
                         "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "3+"}]
-                      }
-                    ],
-                    "modifiers": [
-                      {
-                        "field": "523a-18cb-c3c4-6b72",
-                        "type": "set",
-                        "value": 0,
-                        "conditionGroups": [
-                          {
-                            "type": "or",
-                            "conditions": [
-                              {
-                                "childId": "6516-5db2-1139-52cf",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "f51c-7c03-9e95-dde8",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "a1f8-5c97-847d-750b",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "d090-cdfb-be0f-bb10",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "1c09-da20-f2d2-92f4",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "d94b-b412-210b-911f",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "cc6d-9788-341e-7f38",
-                                "field": "selections",
-                                "includeChildForces": false,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
                       }
                     ]
                   }
@@ -9495,7 +9009,7 @@
                 "hidden": false,
                 "targetId": "1cd2-570c-ae3d-72ff",
                 "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Bodyguard (General)"}]
+                "modifiers": [{"field": "name", "type": "set", "value": "Bodyguard (General, Royal Huntsmen)"}]
               },
               {"name": "Lion’s Fur", "id": "16c4-f0f3-dd29-5dee", "hidden": false, "targetId": "0c59-ab23-dd03-974d", "type": "profile"},
               {
@@ -9522,7 +9036,7 @@
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Disciplined, Strider (Forest), Valiant, Bodyguard (General)", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Disciplined, Strider (Forest), Valiant, Bodyguard (General, Royal Huntsmen)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -11641,7 +11155,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Breath Attack (4 St, 1 AP, Flaming Attacks)"}]
           },
-          {"name": "Hand Weapon", "id": "364c-786d-a3da-f79b", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "364c-786d-a3da-f79b", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Meeting of Minds", "id": "fa93-167b-6f57-1533", "hidden": false, "targetId": "cd6d-c464-4cef-d115", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -11697,7 +11212,7 @@
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Fly, Swiftstride, Solitary, Light Troops, Disciplined, Master of Spellcrafting, Wizard Conclave (2)",
+                "$text": "Fly, Swiftstride, Solitary, Light Troops, Disciplined, Master of Spellcrafting, Meeting of Minds, Wizard Conclave (2)",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -12278,7 +11793,7 @@
               {"name": "Disciplined", "id": "4482-c427-f7d4-ae32", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
               {"name": "Moonlight Arrows", "id": "9b70-ecdd-1c1a-db9a", "hidden": false, "targetId": "7744-de8e-2eb8-84e2", "type": "profile"},
               {"name": "Longbow", "id": "e007-e4f2-b90c-acc6", "hidden": false, "targetId": "aa67-fa9c-919e-74f1", "type": "profile"},
-              {"name": "Spear", "id": "54e0-36b5-9e64-8430", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"},
+              {"name": "Arandai Spear", "id": "54e0-36b5-9e64-8430", "hidden": false, "targetId": "0d13-3476-3e60-3142", "type": "profile"},
               {"name": "Hand Weapon", "id": "50f6-6050-586b-6b15", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
             "modifiers": [
@@ -12393,7 +11908,7 @@
                 "characteristics": [
                   {"name": "Adv", "$text": "5", "typeId": "0b36-bfc8-41dc-6db8"},
                   {"name": "Mar", "$text": "5", "typeId": "11fe-c01b-c45c-fcf8"},
-                  {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
+                  {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
                   {"name": "Rules", "$text": "Disciplined", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
@@ -12406,7 +11921,7 @@
                 "typeName": "Defensive",
                 "characteristics": [
                   {"name": "HP", "$text": "1", "typeId": "78b5-478f-5615-ac81"},
-                  {"name": "Def", "$text": "6", "typeId": "5db0-f74c-6a2c-a250"},
+                  {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
@@ -12421,11 +11936,11 @@
                 "typeName": "Offensive",
                 "characteristics": [
                   {"name": "Att", "$text": "1", "typeId": "7e95-b3fb-a6d6-4cd9"},
-                  {"name": "Off", "$text": "6", "typeId": "a8e8-7a43-565f-29b5"},
-                  {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
-                  {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
-                  {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Moonlight Arrows, Longbow, Spear", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Off", "$text": "5", "typeId": "a8e8-7a43-565f-29b5"},
+                  {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
+                  {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
+                  {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
+                  {"name": "Rules", "$text": "Moonlight Arrows, Longbow, Arandai Spear", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -15131,7 +14646,7 @@
         "name": "Sliver of the Blazing Dawn",
         "id": "2f6a-b124-6b81-0514",
         "collective": true,
-        "comment": "restriction: Enchantment: Spear.",
+        "comment": "restriction: Enchantment: Arandai Spear, Halberd. without Mount only.",
         "hidden": false,
         "type": "upgrade",
         "categoryLinks": [{"name": "Weapon Enchant", "id": "9e3c-84b8-ae03-3796", "hidden": true, "primary": false, "targetId": "c68b-884a-a0d7-b8b4"}],
@@ -15141,6 +14656,7 @@
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
+            "message": "{self}: without Mount only.",
             "percentValue": false,
             "scope": "parent",
             "shared": true,
@@ -15162,7 +14678,27 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
-        "infoLinks": [{"name": "Sliver of the Blazing Dawn", "id": "d021-8dad-3ad4-f561", "hidden": false, "targetId": "14f5-fd5d-d7cc-9334", "type": "profile"}]
+        "infoLinks": [{"name": "Sliver of the Blazing Dawn", "id": "d021-8dad-3ad4-f561", "hidden": false, "targetId": "14f5-fd5d-d7cc-9334", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "5d9f-ee1d-23e5-1004",
+            "type": "set",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "db21-6ca1-547b-551a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Cadaron's Heartwood",
@@ -15631,7 +15167,7 @@
         "name": "Master of Canreig Tower",
         "id": "db77-4d4b-f764-301c",
         "collective": true,
-        "comment": "restriction: Models on Elven Horse or Giant Eagle, or without Mount. Models without Longbow only.",
+        "comment": "restriction: Models on Elven Horse or Giant Eagle, or without Mount. Models without Longbow only. Cannot be taken by the Battle Standard Bearer.",
         "hidden": false,
         "type": "upgrade",
         "categoryLinks": [{"name": "Wizard", "id": "567d-89d4-8a29-1ace", "hidden": true, "primary": false, "targetId": "6c7e-be70-e418-112c"}],
@@ -15641,7 +15177,7 @@
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": false,
-            "message": "{self}: Models on Elven Horse or Giant Eagle, or without Mount. Models without Longbow only.",
+            "message": "{self}: Models on Elven Horse or Giant Eagle, or without Mount. Models without Longbow only. Cannot be taken by the Battle Standard Bearer.",
             "percentValue": false,
             "scope": "parent",
             "shared": true,
@@ -15732,6 +15268,24 @@
             "conditions": [
               {
                 "childId": "d140-5c01-481c-3d3b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "d868-bd17-2030-8afd",
+            "type": "set",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "7227-7a7f-4b51-86d7",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -15961,44 +15515,11 @@
             "shared": true,
             "type": "max",
             "value": 1
-          },
-          {
-            "id": "4ed6-9496-2593-08f9",
-            "comment": "Rare",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "infoLinks": [{"name": "High Warden of the Flame", "id": "235b-3751-06ec-84db", "hidden": false, "targetId": "cffd-3010-41cc-e414", "type": "profile"}],
         "modifiers": [
-          {
-            "comment": "Rare",
-            "field": "4ed6-9496-2593-08f9",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 2500
-              }
-            ]
-          },
           {
             "field": "2b20-9639-b951-62b5",
             "type": "set",
@@ -16507,7 +16028,10 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}, {"name": "Queen's Bows", "typeId": "523a-18cb-c3c4-6b72", "value": 5}],
-        "infoLinks": [{"name": "Queen’s Companion", "id": "d43c-8655-d899-046d", "hidden": false, "targetId": "62dc-557c-dffb-8dd1", "type": "profile"}],
+        "infoLinks": [
+          {"name": "Queen’s Companion", "id": "d43c-8655-d899-046d", "hidden": false, "targetId": "62dc-557c-dffb-8dd1", "type": "profile"},
+          {"name": "Moonlight Arrows", "id": "571f-b54d-f0fa-ea3c", "hidden": false, "targetId": "7744-de8e-2eb8-84e2", "type": "profile"}
+        ],
         "modifiers": [
           {
             "comment": "Rare",
@@ -16880,77 +16404,6 @@
         ]
       },
       {
-        "name": "Light Lance Enchant",
-        "id": "37ee-cc7a-e3d0-a10e",
-        "collective": true,
-        "defaultSelectionEntryId": "none",
-        "hidden": false,
-        "entryLinks": [
-          {
-            "name": "Touch of Greatness",
-            "id": "0880-8149-247e-ce4c",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 1,
-            "targetId": "7cfc-3b95-6969-929b",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "d58d-8849-6b82-edd5", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
-          },
-          {
-            "name": "Vorpal Binding",
-            "id": "2a77-8125-b3f0-fce5",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 2,
-            "targetId": "dc43-9d4c-3ef7-5c8c",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "3a46-ae7a-8b85-c934", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
-          },
-          {
-            "name": "King Slayer",
-            "id": "2214-4adc-a764-6652",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 3,
-            "targetId": "d9bd-9ee6-564b-e050",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "fbdc-0ee7-5f72-dad8", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
-          },
-          {
-            "name": "Eldritch Inscriptions",
-            "id": "d279-c667-a38c-44af",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 4,
-            "targetId": "10dd-d1ae-8ba1-bb32",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "219f-120e-9950-f8f6", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 30}]
-          },
-          {
-            "name": "Supernatural Dexterity",
-            "id": "27db-8425-3d54-e98e",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 5,
-            "targetId": "971e-65ca-9600-76d6",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "2423-2083-f23c-2e38", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 30}]
-          },
-          {
-            "name": "Giant Slayer",
-            "id": "5114-9482-ecc8-b3b4",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 6,
-            "targetId": "ec30-2e97-7e13-f776",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "30b3-f997-1cd3-0ac7", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
-          }
-        ]
-      },
-      {
         "name": "Paired Weapons Enchant",
         "id": "e45a-c102-4d9c-f7d1",
         "collective": true,
@@ -17033,7 +16486,7 @@
             "id": "956b-eb5a-4743-683c",
             "collective": true,
             "hidden": false,
-            "sortIndex": 1,
+            "sortIndex": 2,
             "targetId": "51fd-cfa4-1015-6f0c",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "0223-eeb2-3c0c-3545", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
@@ -17043,7 +16496,7 @@
             "id": "7edf-cccb-fd81-9b46",
             "collective": true,
             "hidden": false,
-            "sortIndex": 2,
+            "sortIndex": 3,
             "targetId": "7cfc-3b95-6969-929b",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "7e90-ce14-b28c-7e15", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
@@ -17053,7 +16506,7 @@
             "id": "0d3e-93fd-6b8b-3f6c",
             "collective": true,
             "hidden": false,
-            "sortIndex": 3,
+            "sortIndex": 4,
             "targetId": "dc43-9d4c-3ef7-5c8c",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "a498-bdde-579b-a2e1", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
@@ -17063,7 +16516,7 @@
             "id": "adad-130b-8189-eb74",
             "collective": true,
             "hidden": false,
-            "sortIndex": 4,
+            "sortIndex": 5,
             "targetId": "d9bd-9ee6-564b-e050",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "bf0c-5193-43f3-1f53", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
@@ -17073,7 +16526,7 @@
             "id": "d9a1-0165-711d-da1b",
             "collective": true,
             "hidden": false,
-            "sortIndex": 5,
+            "sortIndex": 6,
             "targetId": "10dd-d1ae-8ba1-bb32",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "ff1e-c31b-b431-8640", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
@@ -17084,7 +16537,7 @@
             "id": "d30c-79bc-d2dd-4606",
             "collective": true,
             "hidden": false,
-            "sortIndex": 6,
+            "sortIndex": 7,
             "targetId": "971e-65ca-9600-76d6",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "5c09-1fce-2b8e-154c", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
@@ -17095,10 +16548,21 @@
             "id": "1c37-6047-385d-f4f3",
             "collective": true,
             "hidden": false,
-            "sortIndex": 7,
+            "sortIndex": 8,
             "targetId": "ec30-2e97-7e13-f776",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "b7a5-1c30-1b52-8014", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Sliver of the Blazing Dawn",
+            "id": "d801-0c7f-09c7-1e02",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "2f6a-b124-6b81-0514",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "034a-058f-9637-fc13", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       },
