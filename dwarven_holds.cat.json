@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 370,
+    "revision": 371,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -23,66 +23,17 @@
       {"name": "Grudges", "id": "b7c7-c55e-91e9-0dd0", "comment": "[indicator] grudge", "hidden": true},
       {
         "name": "Vanguard",
-        "id": "5135-ae12-6a34-234e",
-        "comment": "srar:core_vanguard",
-        "hidden": true,
-        "constraints": [
-          {
-            "id": "5fa9-708b-bab5-15af",
-            "comment": "Extraordinary",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of **Vanguard** (max {value}, **Extraordinary**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
-          }
-        ],
-        "modifiers": [
-          {
-            "comment": "Extraordinary",
-            "field": "5fa9-708b-bab5-15af",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 5000
-              }
-            ]
-          },
-          {
-            "field": "5fa9-708b-bab5-15af",
-            "type": "ceil",
-            "value": -1,
-            "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
-          }
-        ]
-      },
-      {
-        "name": "Vanguard",
         "id": "1a25-80e7-703f-cb29",
-        "comment": "Extraordinary",
+        "comment": "Rare",
         "hidden": true,
         "constraints": [
           {
             "id": "97b8-87cb-7140-ddc3",
-            "comment": "Extraordinary",
+            "comment": "Rare",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of **Vanguard** (max {value}, **Extraordinary**)",
+            "message": "{roster} has {difference} too many selections of **Vanguard** (max {value}, **Rare**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -92,7 +43,7 @@
         ],
         "modifiers": [
           {
-            "comment": "Extraordinary",
+            "comment": "Rare",
             "field": "97b8-87cb-7140-ddc3",
             "type": "increment",
             "value": 1,
@@ -107,61 +58,12 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 5000
+                "value": 2500
               }
             ]
           },
           {
             "field": "97b8-87cb-7140-ddc3",
-            "type": "ceil",
-            "value": -1,
-            "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
-          }
-        ]
-      },
-      {
-        "name": "Vanguard",
-        "id": "5b9c-5391-c26c-5c1c",
-        "comment": "Extraordinary",
-        "hidden": true,
-        "constraints": [
-          {
-            "id": "e098-731b-4ae0-c021",
-            "comment": "Extraordinary",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of **Vanguard** (max {value}, **Extraordinary**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
-          }
-        ],
-        "modifiers": [
-          {
-            "comment": "Extraordinary",
-            "field": "e098-731b-4ae0-c021",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 5000
-              }
-            ]
-          },
-          {
-            "field": "e098-731b-4ae0-c021",
             "type": "ceil",
             "value": -1,
             "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
@@ -931,15 +833,6 @@
         ]
       },
       {
-        "name": "Flaming Shot",
-        "id": "e403-6dd4-0dcd-1e11",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model’s Shooting Attacks become <b>Flaming Attacks</b> and <b>Magical Attacks</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
-      },
-      {
         "name": "Forge Gun",
         "id": "78f3-9485-8c61-0f62",
         "hidden": false,
@@ -1100,15 +993,6 @@
         ]
       },
       {
-        "name": "Rune Crafted",
-        "id": "ecef-06c3-9c88-d69b",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model’s Shooting Weapon gains <b>Magical Attacks</b> and the effects within brackets.", "typeId": "5e36-ea13-a37c-73d0"}]
-      },
-      {
         "name": "Rune of Anger",
         "id": "3d8b-c0a0-01b6-5156",
         "hidden": false,
@@ -1238,21 +1122,6 @@
             "name": "Artefact",
             "$text": "One use only. Can be activated during Combat Choices. The bearer gains <b>Stubborn</b>. Duration: Round of Combat.",
             "typeId": "d5ea-130f-c160-2568"
-          }
-        ]
-      },
-      {
-        "name": "Rune of Craftsmanship",
-        "id": "2800-169b-c500-7ddc",
-        "hidden": false,
-        "typeId": "1c2a-3d58-9c7c-a174",
-        "typeName": "Weapon Enchant",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [
-          {
-            "name": "Weapon Enchant",
-            "$text": "The weapon follows the rules for Great Weapon instead of its original Weapon Rules. <br>This does not prevent it from being engraved with additional Runic Weapon Enchantments.",
-            "typeId": "0817-5783-f763-200f"
           }
         ]
       },
@@ -2297,21 +2166,6 @@
         ]
       },
       {
-        "name": "Runic Standard of the Hold",
-        "id": "3a11-0288-7006-2b6a",
-        "hidden": false,
-        "typeId": "0523-afab-1be6-7475",
-        "typeName": "Banner Enchant",
-        "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0cc3-6f83-1d19-ca00"}],
-        "characteristics": [
-          {
-            "name": "Banner Enchant",
-            "$text": "All models in the bearer’s unit benefit from <b>Resolute</b>.<br> If the unit contains a model that already has <b>Resolute</b> from another source, the unit is considered to have two additional Proper Ranks instead of one.",
-            "typeId": "230e-af1c-f984-b6df"
-          }
-        ]
-      },
-      {
         "name": "Runic Standard of Wisdom",
         "id": "85f8-466d-37b1-2059",
         "hidden": false,
@@ -2410,6 +2264,159 @@
           {"name": "AP", "$text": "3", "typeId": "bc90-9052-4ad9-d5f7"},
           {"name": "Attack Attributes", "$text": "Multiple Wounds (D3), Flaming Attacks", "typeId": "b775-3a93-d8ad-0967"}
         ]
+      },
+      {
+        "name": "Hold!",
+        "id": "10e2-58a9-bbcd-a1f9",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "During the First Round of Combat if Charged a model part with Hold! and either a Great Weapon and/or Paired Weapons, can choose to use a Shield and Hand Weapon. <br>In the following round the model part must select to use either its Great Weapon or Paired Weapons.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Wall of Steel",
+        "id": "025c-7130-a526-b152",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "When a model with Wall of Steel successfully makes an Aegis Save against a Melee Attack. The model with Wall of Steel immediately inflicts 1 hit against with the bearers Str and AP, and <b>Automatic Hits</b> against the Health Pool of the model that caused the wound, before any casualties are removed.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Name to be decided",
+        "id": "0cdb-c64f-0509-621b",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "Model parts in a unit containing a War Throne benefit from <b>Zeal (against units containing a Grudge Marker)</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Holdstone",
+        "id": "bb9f-11bf-88d6-6a5d",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "One Use Only. Activation: Combat Choices, Duration: End of Combat, or end of the Agility Step where the bearer is removed as a casualty. <br> Enemy units do not gain any Combat Score bonus for Facings, and can never be Surrounded.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Runic Artillery Enchantments",
+        "id": "dd6a-ca0e-3965-1de4",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "All Runic Artillery Enchantments are Extraordinary for each Field Artillery option. <i>For example, only one Cannon can take the Rune of Accuracy, but a Catapult could take a second one.</i>",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Rune of Fire",
+        "id": "299d-f7fb-b30d-74f2",
+        "hidden": false,
+        "typeId": "83b2-3f78-7de5-bc03",
+        "typeName": "Abilities",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "When choosing a target, a Field Artillery engraved with this rune can choose to gain <b>Flaming Attacks</b> with Duration: One Phase.",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
+      },
+      {
+        "name": "Rune of Maiming",
+        "id": "6631-a8ad-ff20-964d",
+        "hidden": false,
+        "typeId": "83b2-3f78-7de5-bc03",
+        "typeName": "Abilities",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
+        "characteristics": [{"name": "Abilities", "$text": "A Field Artillery engraved with this rune gains +1 to-wound and -1 AP.", "typeId": "5480-0139-15c8-4fe4"}]
+      },
+      {
+        "name": "Rune of Accuracy",
+        "id": "9a56-1e6c-cc11-27b9",
+        "hidden": false,
+        "typeId": "83b2-3f78-7de5-bc03",
+        "typeName": "Abilities",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "A Field Artillery engraved with this rune gains <b>Accurate</b>, and its Range is reduced by Range 6\". If its Range is Range 36\" or more, it's reduced by an additional Range 6\".",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
+      },
+      {
+        "name": "Rune of Relocation",
+        "id": "b5e0-e9b9-a6a1-c5d1",
+        "hidden": false,
+        "typeId": "83b2-3f78-7de5-bc03",
+        "typeName": "Abilities",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "9e9b-736e-1741-8c56"}],
+        "characteristics": [{"name": "Abilities", "$text": "<b>Vanguard (6\" Mob)</b>", "typeId": "5480-0139-15c8-4fe4"}]
+      },
+      {
+        "name": "Rune of Invisibility",
+        "id": "928a-0375-ccda-b975",
+        "hidden": false,
+        "typeId": "83b2-3f78-7de5-bc03",
+        "typeName": "Abilities",
+        "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "9e9b-736e-1741-8c56"}],
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "A Field Artillery engraved with this rune gains <b>Hard Target (2)</b> and <b>Magic Resistance (3)</b> until the first time it performs a Shooting Attack.",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
+      },
+      {
+        "name": "Rune of Chain Lightning",
+        "id": "41c7-4aa8-1b62-8f22",
+        "hidden": false,
+        "typeId": "83b2-3f78-7de5-bc03",
+        "typeName": "Abilities",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "When hitting a target one or more times, all <b>Unengaged</b> units within Range D6+2\", including the target, suffer 2 Hits with Str 4, AP 1 and <b>Lightning Attacks</b>.",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -2451,7 +2458,6 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Ancient Grudge (1)"}]
           },
-          {"name": "Shield", "id": "8648-0221-d9d1-c10a", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
           {
             "name": "Devastating Charge",
             "id": "74e2-5ad4-fc3b-3fbd",
@@ -2569,7 +2575,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -2844,9 +2850,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Shield Wall",
+                "name": "Shield and Shield Wall",
                 "id": "ef79-8e70-1e6e-d5ec",
                 "collective": true,
+                "comment": "alias: Shield Wall",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -2864,7 +2871,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
-                "infoLinks": [{"name": "Shield Wall", "id": "5945-6735-f78e-f690", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
+                "infoLinks": [
+                  {"name": "Shield Wall", "id": "5945-6735-f78e-f690", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
+                  {"name": "Shield", "id": "a263-9f54-d936-f36b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -3346,7 +3356,6 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "infoLinks": [
           {"name": "Disciplined", "id": "bed8-3244-f83d-efa9", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
-          {"name": "Shield", "id": "b1e6-1aa1-5b4a-6d1e", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
           {
             "name": "Devastating Charge",
             "id": "dd1b-640f-8156-4885",
@@ -3464,7 +3473,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -3882,9 +3891,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Shield Wall",
+                "name": "Shield and Shield Wall",
                 "id": "26d9-48d7-6607-ddb5",
                 "collective": true,
+                "comment": "alias: Shield Wall",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -3902,7 +3912,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
-                "infoLinks": [{"name": "Shield Wall", "id": "2b85-c408-4e1f-1ed6", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
+                "infoLinks": [
+                  {"name": "Shield Wall", "id": "2b85-c408-4e1f-1ed6", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
+                  {"name": "Shield", "id": "df2d-ca23-634b-9a4b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -4639,7 +4652,6 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Magic Resistance (1)"}]
           },
           {"name": "Rune Craft Mastery", "id": "3cc7-8050-5916-65d5", "hidden": false, "targetId": "4042-e89b-efab-a561", "type": "profile"},
-          {"name": "Shield", "id": "1e23-0ee6-2880-dc85", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
           {
             "name": "Devastating Charge",
             "id": "287f-fac5-cff5-d401",
@@ -4757,7 +4769,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -4939,9 +4951,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Shield Wall",
+                "name": "Shield and Shield Wall",
                 "id": "c94d-57ba-5fbf-0e72",
                 "collective": true,
+                "comment": "alias: Shield Wall",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -4959,7 +4972,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
-                "infoLinks": [{"name": "Shield Wall", "id": "ce74-76c5-61d3-1083", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
+                "infoLinks": [
+                  {"name": "Shield Wall", "id": "ce74-76c5-61d3-1083", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
+                  {"name": "Shield", "id": "0fa8-75e4-f43c-af9f", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -5356,7 +5372,6 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Engineer (Field Artillery)"}]
           },
           {"name": "Entrench", "id": "fe48-dda8-32d2-1462", "hidden": false, "targetId": "f88a-8a11-5bfc-b5e2", "type": "profile"},
-          {"name": "Shield", "id": "0f0f-37d9-d706-5520", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
           {
             "name": "Devastating Charge",
             "id": "20ac-95b4-e053-d1ba",
@@ -5474,7 +5489,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -5655,9 +5670,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Shield Wall",
+                "name": "Shield and Shield Wall",
                 "id": "7639-8030-f98d-8537",
                 "collective": true,
+                "comment": "alias: Shield Wall",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -5675,7 +5691,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-                "infoLinks": [{"name": "Shield Wall", "id": "bd3c-61b1-1d7f-7a26", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
+                "infoLinks": [
+                  {"name": "Shield Wall", "id": "bd3c-61b1-1d7f-7a26", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
+                  {"name": "Shield", "id": "aa63-faa9-54fd-b0aa", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
+                ]
               }
             ],
             "selectionEntryGroups": [
@@ -6847,24 +6866,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "5135-ae12-6a34-234e",
-            "conditions": [
-              {
-                "childId": "cf28-273e-eed7-9876",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
           }
         ],
         "selectionEntries": [
@@ -6950,7 +6951,9 @@
                   }
                 ]
               },
-              {"name": "Hand Weapon", "id": "ab5f-5395-8600-da68", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "ab5f-5395-8600-da68", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Shield Wall", "id": "43b0-d004-9e15-24f9", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
+              {"name": "Hold!", "id": "5926-adb1-7e48-9958", "hidden": false, "targetId": "10e2-58a9-bbcd-a1f9", "type": "profile"}
             ],
             "profiles": [
               {
@@ -6979,7 +6982,7 @@
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Shield, Shield Wall", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -6994,7 +6997,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Devastating Charge (1 St, 1 AP)", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Devastating Charge (1 St, 1 AP), Hold!", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Dwarf, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -7142,29 +7145,6 @@
                         "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "5+"}]
                       }
                     ]
-                  },
-                  {
-                    "name": "Shield Wall",
-                    "id": "c7b4-f1d1-2742-9b8e",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "3922-2d2d-6f5c-dd8c",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
-                    "infoLinks": [{"name": "Shield Wall", "id": "20f2-e98e-19db-466e", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
                   },
                   {
                     "name": "Vanguard",
@@ -7345,42 +7325,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "5b9c-5391-c26c-5c1c",
-            "conditions": [
-              {
-                "childId": "debf-559c-fd2f-2c1a",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "5135-ae12-6a34-234e",
-            "conditions": [
-              {
-                "childId": "debf-559c-fd2f-2c1a",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
           }
         ],
         "selectionEntries": [
@@ -7415,7 +7359,7 @@
                 "value": 30
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
             "infoLinks": [
               {"name": "Fearless", "id": "16ec-0452-a745-6d49", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {
@@ -7475,7 +7419,8 @@
                   }
                 ]
               },
-              {"name": "Hand Weapon", "id": "be29-ba9e-6e4c-98a1", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "be29-ba9e-6e4c-98a1", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Shield Wall", "id": "386d-a8ea-992e-e694", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}
             ],
             "profiles": [
               {
@@ -7504,7 +7449,7 @@
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Shield, Shield Wall", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -7590,53 +7535,6 @@
                 "hidden": false,
                 "sortIndex": 2,
                 "selectionEntries": [
-                  {
-                    "name": "Shield Wall",
-                    "id": "2b03-4919-032d-3094",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "97bf-a8c6-fd0c-c579",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
-                    "infoLinks": [{"name": "Shield Wall", "id": "3dc0-c77d-cdb6-3a65", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
-                  },
-                  {
-                    "name": "Vanguard",
-                    "id": "debf-559c-fd2f-2c1a",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "categoryLinks": [{"name": "Vanguard", "id": "6e7e-ab20-fd28-7946", "hidden": true, "primary": false, "targetId": "ad1c-4d45-a6a3-a974"}],
-                    "constraints": [
-                      {
-                        "id": "a6f0-a1b5-80d0-2954",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
-                    "infoLinks": [{"name": "Vanguard", "id": "354a-4eaf-a71d-30db", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"}]
-                  },
                   {
                     "name": "Throwing Weapons (5+)",
                     "id": "bf8a-8f8f-c8f1-e0a9",
@@ -7858,7 +7756,7 @@
                 "value": 20
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 12}],
             "infoLinks": [
               {"name": "Shield", "id": "e84d-f8ef-5bb9-ad0b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
               {
@@ -7909,7 +7807,8 @@
                   }
                 ]
               },
-              {"name": "Hand Weapon", "id": "ca31-7931-8247-b837", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "ca31-7931-8247-b837", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Shield Wall", "id": "cbf4-b27f-0ff2-4754", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}
             ],
             "profiles": [
               {
@@ -7938,7 +7837,7 @@
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Shield, Shield Wall", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -7972,38 +7871,6 @@
               }
             ],
             "selectionEntryGroups": [
-              {
-                "name": "Options",
-                "id": "9628-2ec4-218c-7bef",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 1,
-                "selectionEntries": [
-                  {
-                    "name": "Shield Wall",
-                    "id": "346e-6d3f-6651-9491",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "8170-6b4c-02a4-956f",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
-                    "infoLinks": [{"name": "Shield Wall", "id": "b673-8420-1f7b-dabc", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
-                  }
-                ]
-              },
               {
                 "name": "Ranged Weapons",
                 "id": "434b-3b09-2c02-9947",
@@ -8335,7 +8202,6 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Bodyguard (General, King, Thane)"}]
               },
               {"name": "Disciplined", "id": "448c-1523-e305-b8b7", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
-              {"name": "Resolute", "id": "19af-32f5-1d05-361c", "hidden": false, "targetId": "ec6f-d566-b8a1-a2b6", "type": "profile"},
               {"name": "Shield", "id": "b97f-a948-166d-506b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
               {
                 "name": "Aegis",
@@ -8393,7 +8259,8 @@
                   }
                 ]
               },
-              {"name": "Hand Weapon", "id": "61fe-e8ad-4058-9587", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "61fe-e8ad-4058-9587", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Wall of Steel", "id": "363f-b1fa-98b8-1df8", "hidden": false, "targetId": "025c-7130-a526-b152", "type": "profile"}
             ],
             "profiles": [
               {
@@ -8407,7 +8274,7 @@
                   {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Bodyguard (General, King, Thane), Disciplined, Resolute", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Bodyguard (General, King, Thane), Disciplined", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -8422,7 +8289,11 @@
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Shield, Aegis (5+, against Melee Attacks from models Engaged in their Front Facing)", "typeId": "d032-8573-dd82-d2a7"}
+                  {
+                    "name": "Rules",
+                    "$text": "Shield, Wall of Steel, Aegis (5+, against Melee Attacks from models Engaged in their Front Facing)",
+                    "typeId": "d032-8573-dd82-d2a7"
+                  }
                 ]
               },
               {
@@ -9345,7 +9216,8 @@
                   }
                 ]
               },
-              {"name": "Hand Weapon", "id": "d31b-2a0a-2d32-4acd", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "d31b-2a0a-2d32-4acd", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Shield Wall", "id": "1bb0-4e7d-795b-1d3d", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}
             ],
             "profiles": [
               {
@@ -9374,7 +9246,7 @@
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Shield, Shield Wall", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -9485,29 +9357,6 @@
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
                     "infoLinks": [{"name": "Paired Weapons", "id": "4585-ea2e-4d8f-8a81", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"}]
-                  },
-                  {
-                    "name": "Shield Wall",
-                    "id": "13e9-1e84-f2c9-f595",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 3,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "0cee-4e66-93f3-3e08",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
-                    "infoLinks": [{"name": "Shield Wall", "id": "a9c7-b93e-c9c7-c842", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
                   },
                   {
                     "name": "Pistol (4+)",
@@ -10060,14 +9909,7 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Aegis (6+)"}]
           },
-          {
-            "name": "Distracting",
-            "id": "17ed-ea17-05d1-76cf",
-            "hidden": false,
-            "targetId": "cab6-5fc6-a5ff-b970",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Distracting (1)"}]
-          },
+          {"name": "Distracting", "id": "17ed-ea17-05d1-76cf", "hidden": false, "targetId": "cab6-5fc6-a5ff-b970", "type": "profile"},
           {
             "name": "Hard Target",
             "id": "5864-7c7b-4707-eebd",
@@ -10140,7 +9982,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Unstable, Stubborn, Fearless, Light Troops, Solitary, Vanguard, Resistance (Melee)", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Unstable, Stubborn, Fearless, Light Troops, Solitary, Vanguard", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -10155,7 +9997,7 @@
               {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Aegis (6+), Distracting (1), Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Aegis (6+), Distracting, Resistance (Melee), Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -10733,7 +10575,7 @@
                 "value": 20
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 9}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
             "infoLinks": [
               {"name": "Scout", "id": "0e47-d0f0-b240-aa36", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
               {"name": "Vanguard", "id": "47eb-119f-b920-a5f8", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"},
@@ -10796,7 +10638,8 @@
                 ]
               },
               {"name": "Quick to Fire", "id": "d57a-4fae-6658-8b66", "hidden": false, "targetId": "2345-dbae-7e58-bba2", "type": "profile"},
-              {"name": "Hand Weapon", "id": "ae74-d7e1-3fa1-cdb0", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "ae74-d7e1-3fa1-cdb0", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Shield Wall", "id": "6c99-0ed3-c1a9-dd9f", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}
             ],
             "modifiers": [
               {
@@ -10845,7 +10688,7 @@
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "2", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Shield, Shield Wall", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -10886,29 +10729,6 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "selectionEntries": [
-                  {
-                    "name": "Shield Wall",
-                    "id": "e126-376e-cefd-6ac0",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "4acb-e75e-0ade-1fba",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
-                    "infoLinks": [{"name": "Shield Wall", "id": "8b4a-4845-68c1-c281", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}]
-                  },
                   {
                     "name": "Crag Warden",
                     "id": "8169-d6b6-9172-8307",
@@ -12084,55 +11904,6 @@
                     "type": "profile",
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
                   }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Flaming Shot",
-                    "id": "d8fd-1eae-1d79-0a5a",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "7d9f-2713-b856-f2ed",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "infoLinks": [{"name": "Flaming Shot", "id": "ccc9-1e81-fa7b-3528", "hidden": false, "targetId": "e403-6dd4-0dcd-1e11", "type": "profile"}]
-                  },
-                  {
-                    "name": "Rune Crafted (+1 to hit against Fly)",
-                    "id": "51bf-d5f2-6af2-8d99",
-                    "collective": true,
-                    "comment": "alias: Rune Crafted",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "2fc0-30c6-c027-e802",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
-                    "infoLinks": [{"name": "Rune Crafted", "id": "ffa1-0e47-17b7-75f8", "hidden": false, "targetId": "ecef-06c3-9c88-d69b", "type": "profile"}]
-                  }
                 ]
               },
               {
@@ -12164,55 +11935,6 @@
                     "targetId": "9ba5-21ca-a5ab-d60b",
                     "type": "profile",
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Flaming Shot",
-                    "id": "819c-6447-0169-1dc7",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "d2f9-72f5-0905-c456",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "infoLinks": [{"name": "Flaming Shot", "id": "74ea-01e4-9fe3-7ff3", "hidden": false, "targetId": "e403-6dd4-0dcd-1e11", "type": "profile"}]
-                  },
-                  {
-                    "name": "Rune Crafted (+1 Str, +2 AP)",
-                    "id": "47b3-c1bd-6ac6-3eba",
-                    "collective": true,
-                    "comment": "alias: Rune Crafted",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "0777-6019-063e-ffa9",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-                    "infoLinks": [{"name": "Rune Crafted", "id": "9f1c-4867-6ff3-5c65", "hidden": false, "targetId": "ecef-06c3-9c88-d69b", "type": "profile"}]
                   }
                 ]
               },
@@ -12246,55 +11968,6 @@
                     "type": "profile",
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "2+"}]
                   }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Flaming Shot",
-                    "id": "afc5-e385-029c-7149",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "44ac-a6b4-153c-7b8c",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "infoLinks": [{"name": "Flaming Shot", "id": "fba6-d493-8337-dbda", "hidden": false, "targetId": "e403-6dd4-0dcd-1e11", "type": "profile"}]
-                  },
-                  {
-                    "name": "Rune Crafted (+1 AP)",
-                    "id": "1a98-aa3a-b681-fa98",
-                    "collective": true,
-                    "comment": "alias: Rune Crafted",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "5bac-6867-be4e-babd",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
-                    "infoLinks": [{"name": "Rune Crafted", "id": "d6f2-4b3e-cd02-f1c5", "hidden": false, "targetId": "ecef-06c3-9c88-d69b", "type": "profile"}]
-                  }
                 ]
               },
               {
@@ -12326,55 +11999,6 @@
                     "targetId": "e9c1-d4bf-82ed-10fb",
                     "type": "profile",
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
-                  }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Flaming Shot",
-                    "id": "d650-198a-a901-5107",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "416a-9ace-25a7-ca29",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "infoLinks": [{"name": "Flaming Shot", "id": "b133-e986-7883-7f16", "hidden": false, "targetId": "e403-6dd4-0dcd-1e11", "type": "profile"}]
-                  },
-                  {
-                    "name": "Rune Crafted (+1 to wound)",
-                    "id": "82ad-f02f-68e2-fa15",
-                    "collective": true,
-                    "comment": "alias: Rune Crafted",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "91c0-37fe-057e-8c68",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
-                    "infoLinks": [{"name": "Rune Crafted", "id": "bb3c-5ba9-87db-fbd2", "hidden": false, "targetId": "ecef-06c3-9c88-d69b", "type": "profile"}]
                   }
                 ]
               },
@@ -12408,55 +12032,41 @@
                     "type": "profile",
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "4+"}]
                   }
-                ],
-                "selectionEntries": [
-                  {
-                    "name": "Rune Crafted (Direct Hit (Str 10, AP 4, Multiple Wounds (D3+2)) towards Height 5)",
-                    "id": "bb5e-8de4-2716-27a9",
-                    "collective": true,
-                    "comment": "alias: Rune Crafted",
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "02cc-16e3-5c8b-164a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}]
-                  },
-                  {
-                    "name": "Flaming Shot",
-                    "id": "5da6-8fea-3706-a397",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "a9e1-adbf-19b2-48d6",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "infoLinks": [{"name": "Flaming Shot", "id": "8863-00dc-d3ff-c26e", "hidden": false, "targetId": "e403-6dd4-0dcd-1e11", "type": "profile"}]
-                  }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Runic Artillery Items",
+            "id": "1032-7936-4dec-8ec1",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [
+              {
+                "id": "fd14-d61f-f6ea-592f",
+                "childId": "5432-a3ba-dba4-9098",
+                "field": "ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry",
+                "shared": true,
+                "type": "max",
+                "value": 99
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Artillery Runes",
+                "id": "b020-e68c-463b-f403",
+                "collapsible": true,
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "fd67-8bb1-6938-3707",
+                "type": "selectionEntryGroup"
               }
             ]
           }
@@ -12539,7 +12149,8 @@
               }
             ]
           },
-          {"name": "Innate Weapons", "id": "81cb-7de4-4754-8c12", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "81cb-7de4-4754-8c12", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Light Troops", "id": "5d55-d3e5-73e5-b897", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -12576,7 +12187,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Light Troops", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -12662,15 +12273,6 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Ancient Grudge (1)"}]
           },
-          {
-            "name": "Exclusive",
-            "id": "165a-8422-5dc7-91b5",
-            "hidden": false,
-            "targetId": "a005-b547-c086-fbb3",
-            "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Height (1))"}]
-          },
-          {"name": "Attached", "id": "1f6f-03df-da7c-94be", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {"name": "War Platform", "id": "15ec-01e3-5388-d775", "hidden": false, "targetId": "f9e1-d88c-db1e-983d", "type": "profile"},
           {
             "name": "Devastating Charge",
@@ -12720,7 +12322,8 @@
               }
             ]
           },
-          {"name": "Innate Weapons", "id": "cdaa-d56a-6464-8d11", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "cdaa-d56a-6464-8d11", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Name to be decided", "id": "598a-befb-1bd9-9d23", "hidden": false, "targetId": "0cdb-c64f-0509-621b", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -12757,7 +12360,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Ancient Grudge (1), Exclusive (Height (1)), Attached, War Platform", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Name to be decided, Ancient Grudge (1), War Platform", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -13222,52 +12825,6 @@
         "type": "upgrade",
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
         "infoLinks": [{"name": "Rune of Precision", "id": "b9ab-d67b-c601-79b5", "hidden": false, "targetId": "8a17-224b-b6e4-c981", "type": "profile"}]
-      },
-      {
-        "name": "Rune of Craftsmanship",
-        "id": "16e2-f38f-c70d-5354",
-        "collective": true,
-        "hidden": false,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "2411-ec46-ad8d-7b55",
-            "comment": "Uncommon",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
-          }
-        ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
-        "infoLinks": [{"name": "Rune of Craftsmanship", "id": "ce9c-2e31-bf7a-5000", "hidden": false, "targetId": "2800-169b-c500-7ddc", "type": "profile"}],
-        "modifiers": [
-          {
-            "comment": "Uncommon",
-            "field": "2411-ec46-ad8d-7b55",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1500
-              }
-            ]
-          }
-        ]
       },
       {
         "name": "Rune of Quickening",
@@ -14791,30 +14348,20 @@
         ]
       },
       {
-        "name": "Runic Standard of the Hold",
-        "id": "251f-cddd-0aaa-d85e",
+        "name": "Rune of Fire",
+        "id": "5481-8e3c-6c7f-7c58",
         "collective": true,
         "hidden": false,
+        "import": true,
         "type": "upgrade",
         "constraints": [
           {
-            "id": "4e94-d925-84eb-9c2b",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "percentValue": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "3b11-9a5a-3a87-1a37",
-            "comment": "Uncommon",
+            "id": "b8a2-3578-f850-b17f",
+            "comment": "Rare",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -14822,12 +14369,12 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
-        "infoLinks": [{"name": "Runic Standard of the Hold", "id": "0e1b-ec45-1440-1a92", "hidden": false, "targetId": "3a11-0288-7006-2b6a", "type": "profile"}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "infoLinks": [{"name": "Rune of Fire", "id": "6095-e4a8-35f9-a5ca", "hidden": false, "targetId": "299d-f7fb-b30d-74f2", "type": "profile"}],
         "modifiers": [
           {
-            "comment": "Uncommon",
-            "field": "3b11-9a5a-3a87-1a37",
+            "comment": "Rare",
+            "field": "b8a2-3578-f850-b17f",
             "type": "increment",
             "value": 1,
             "repeats": [
@@ -14841,7 +14388,261 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 1500
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rune of Maiming",
+        "id": "d414-4e7d-e6f0-cfe8",
+        "collective": true,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "1ece-20e3-69f5-fecd",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "infoLinks": [{"name": "Rune of Maiming", "id": "334c-bad2-1dcf-5935", "hidden": false, "targetId": "6631-a8ad-ff20-964d", "type": "profile"}],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "1ece-20e3-69f5-fecd",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rune of Accuracy",
+        "id": "09a7-920e-61da-89a9",
+        "collective": true,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2c78-041f-4c4d-f892",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "infoLinks": [{"name": "Rune of Accuracy", "id": "bcf8-e46f-8973-8a7f", "hidden": false, "targetId": "9a56-1e6c-cc11-27b9", "type": "profile"}],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "2c78-041f-4c4d-f892",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rune of Relocation",
+        "id": "5b3a-e0a2-de89-1792",
+        "collective": true,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "9d92-9263-c3b3-570d",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "infoLinks": [{"name": "Rune of Relocation", "id": "4831-5604-83e8-5dae", "hidden": false, "targetId": "b5e0-e9b9-a6a1-c5d1", "type": "profile"}],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "9d92-9263-c3b3-570d",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rune of Invisibility",
+        "id": "b560-0956-9106-7de4",
+        "collective": true,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "b709-64cb-bc15-7c9e",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "infoLinks": [{"name": "Rune of Invisibility", "id": "dd2c-42b1-901d-61a1", "hidden": false, "targetId": "928a-0375-ccda-b975", "type": "profile"}],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "b709-64cb-bc15-7c9e",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rune of Chain Lightning",
+        "id": "9bcf-f08d-3811-878d",
+        "collective": true,
+        "comment": "restriction: not for Organ Gun",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "82bd-4313-fddc-8372",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "infoLinks": [{"name": "Rune of Chain Lightning", "id": "4483-da8f-7f2c-4f08", "hidden": false, "targetId": "41c7-4aa8-1b62-8f22", "type": "profile"}],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "82bd-4313-fddc-8372",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "93c2-427e-4382-2e3e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
               }
             ]
           }
@@ -14984,16 +14785,6 @@
             "targetId": "49fb-8a89-c79e-f3fc",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "30cc-98da-2760-d48a", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
-          },
-          {
-            "name": "Rune of Craftsmanship",
-            "id": "cf0e-3896-c52c-8313",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 8,
-            "targetId": "16e2-f38f-c70d-5354",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "189f-4dd2-1978-8681", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
             "name": "Rune of Precision",
@@ -15174,16 +14965,6 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "6deb-83e8-9434-a696", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Runic Standard of the Hold",
-            "id": "903b-fe4e-b17b-df1c",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 2,
-            "targetId": "251f-cddd-0aaa-d85e",
-            "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "25f0-2678-7f6a-2cbf", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
-          },
-          {
             "name": "Runic Standard of Swiftness",
             "id": "564f-d1df-b37c-536d",
             "collective": true,
@@ -15272,6 +15053,81 @@
             "targetId": "a26d-ff4e-2a21-dd1a",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "64d5-3964-9e5b-cfd3", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          }
+        ]
+      },
+      {
+        "name": "Artillery Runes",
+        "id": "fd67-8bb1-6938-3707",
+        "collective": true,
+        "defaultSelectionEntryId": "none",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Rune of Fire",
+            "id": "aaca-47f2-c408-d2b1",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "5481-8e3c-6c7f-7c58",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "1648-4619-5ee2-787c", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Rune of Maiming",
+            "id": "0eeb-e57b-8cdc-31b7",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "d414-4e7d-e6f0-cfe8",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "aa46-ea7b-c4b6-a6ad", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Rune of Accuracy",
+            "id": "2b98-c195-62dd-ebf5",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "09a7-920e-61da-89a9",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "202c-acb9-7cc2-88f9", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Rune of Relocation",
+            "id": "196f-748f-40cb-5486",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "5b3a-e0a2-de89-1792",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "75c7-24fa-26ee-3484", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Rune of Invisibility",
+            "id": "c66e-8729-8615-ecbd",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 5,
+            "targetId": "b560-0956-9106-7de4",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "cd53-7f68-3a82-99ff", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Rune of Chain Lightning",
+            "id": "16b8-1c2b-8f57-7fc3",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "9bcf-f08d-3811-878d",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "a422-9125-9c73-97b0", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       }
