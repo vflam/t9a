@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 390,
+    "revision": 391,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -497,7 +497,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "Unless the bearer is <b>Shaken</b>, Dispelling Rolls made by the bearer’s army gain a +1 modifier; if the target of an enemy spell is within 18\" of the bearer, that modifier is increased to +2.",
+            "$text": "Unless the bearer is <b>Shaken</b>, Dispelling Rolls made by the bearer’s army against Learned Spells gain a +1 modifier; if the target of an enemy spell is within 18\" of the bearer, that modifier is increased to +2.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -527,7 +527,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "In each of the opponent’s Magic Phases, immediately after Excess Magic, the opponent must discard 1 Magic Dice.",
+            "$text": "Unless the bearer is <b>Shaken</b>, in each of the opponent’s Magic Phases, immediately after Excess Magic, the opponent must discard 1 Magic Dice.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -542,7 +542,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The first time in each Magic Phase that the bearer fails a Casting Roll for a Learned Spell cast with three Magic Dice, the bearer may reroll all Magic Dice.",
+            "$text": "The first time in each Magic Phase that the bearer fails a Casting Roll for a Learned Spell cast with three Magic Dice, the bearer <b>may</b> reroll all Magic Dice.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -629,7 +629,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "+1 Att, +1 Str. <br> During Combat Choices, gain either <b>Flaming Attacks</b> or <b>Lightning Attacks</b>, with Duration: Round of Combat.",
+            "$text": "+1 Att, +1 Str. <br>When Combat Choices, gain either <b>Flaming Attacks</b> or <b>Lightning Attacks</b>, with Duration: Round of Combat.",
             "typeId": "0817-5783-f763-200f"
           }
         ],
@@ -697,7 +697,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The target gains two Protection Tokens, which are removed when the spell ends. When a friendly unit within 18\" of the target suffers a wound, after Armour Saves have been taken, but before any Special Saves are taken, the target may discard a Protection Token and ignore the wound applying the following rules: [leftmargin=*] <br>&nbsp;&nbsp;&bull; Rank-and-File models of Height 1 ignore up to two wounds per token (provided they are suffered simultaneously). <br>&nbsp;&nbsp;&bull; Characters, and models of Height 4 or 5, can each only ignore a single wound per phase. <br>&nbsp;&nbsp;&bull; Wounds from attacks with <b>Multiple Wounds</b> are not ignored: they inflict one less wound instead.",
+            "$text": "The target gains two Protection Tokens with Duration: One Turn. Whenever a friendly Health Pool within 18\" suffers an unsaved wound before special saves, the Caster may discard one Protection Token to prevent:[leftmargin=*]<br>&nbsp;&nbsp;&bull; Two Health Point losses for Rank-and-File models with Height 1. <br>&nbsp;&nbsp;&bull; One Health Point loss otherwise.A Health Pool can only be affected twice per Phase. Characters and/or models with Height 4-5 can only be affected once per Phase. <br><i>Note, if the attack has Multiple Wounds, apply the multiplication before ignoring Health point losses.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -727,7 +727,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Resolute</b> and <b>Strider (Water Terrain)</b>. <br> If the models unit contains a model that already has <b>Resolute</b> from another source, the unit is considered to have two additional Proper Ranks instead of one. <br>The bearer also gains <b>Lightning Attacks</b> and, if using a Longbow, <b>Stand and Shoot</b>.",
+            "$text": "The model gains Strider (Water Terrain), Lightning Attacks and Longbow used by the model gains Stand and Shoot. <br>In addition, while Joined to Sea Guard, all Sea Guard Bows in the unit gain Stand and Shoot",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -757,7 +757,7 @@
         "characteristics": [
           {
             "name": "Armour Enchant",
-            "$text": "<b>Aegis (3+)</b>. <br>The wearer’s Armour is <b>set</b> to 1 and can <b>never</b> be improved beyond this. <br>If the wearer Miscasts and suffers <b>Witchfire</b>, the number of hits are halved (rounding fractions up) for the wearer and its unit.",
+            "$text": "<b>Aegis (3+)</b>. <br>The wearer’s Armour is <b>set</b> to 6+ and can <b>never</b> be improved beyond this. <br>If the wearer Miscasts and suffers <b>Witchfire</b>, the number of hits are halved (rounding fractions up) for the wearer and its unit.",
             "typeId": "ddfb-d964-d4d4-ca48"
           }
         ]
@@ -784,7 +784,13 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "The model gains <b>Aegis (4+)</b>, <b>Fearless</b>, and <b>Stubborn</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "The model gains <b>Aegis (4+)</b> and <b>Fearless</b>. <br>In addition, while Joined to Flame Wardens, the model gains Stubborn",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
       },
       {
         "name": "Honour",
@@ -796,7 +802,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model part's gains <b>Devastating Charge (+2 Att)</b>, and its unit’s Charge Range rolls gain <b>Maximised</b>.",
+            "$text": "The model part gains <b>Devastating Charge (+2 Att)</b>, and its unit’s Charge Range rolls gain <b>Maximised</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -877,7 +883,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "Can only be used with Longbows without Weapon Enchantments.<br>The attack gains <b>Flaming Attacks</b> and <b>Magical Attacks</b>, and its Strength is <b>set</b> to 4.",
+            "$text": "Can only be used with Longbows without Weapon Enchantments.<br> The attack gains <b>Flaming Attacks</b> and <b>Magical Attacks</b>, and its Strength is <b>set</b> to 4.",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -937,7 +943,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Flaming Attacks</b>, Metal Armour, and the model part’s Armour is <b>set</b> to 2. <br> The model replaces its available Paths of Magic with <i>Alchemy</i> and <i>Pyromancy</i>, and ignores the Missile, Damage spell Types for Learned Spells when targeting units that are Engaged in Combat with itself.",
+            "$text": "The model gains <b>Flaming Attacks</b>, Metal Armour, and the model part’s Armour is <b>set</b> to 5+. <br> The model replaces its available Paths of Magic with <i>Alchemy</i> and <i>Pyromancy</i>, and ignores the Missile, Damage spell Types for Learned Spells when targeting units that are Engaged in Combat with itself.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -952,7 +958,7 @@
         "characteristics": [
           {
             "name": "Armour Enchant",
-            "$text": "+3 Def, +3 Arm, and <b>Attached</b>. <br>The model’s Armour can <b>never</b> be improved beyond 5.",
+            "$text": "+3 Def, +3 Arm, and <b>Attached</b>. <br>The model’s Armour can <b>never</b> be improved beyond 2+.",
             "typeId": "ddfb-d964-d4d4-ca48"
           }
         ],
@@ -1011,7 +1017,13 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "The model’s Longbow Shots are <b>set</b> to 3, and the model’s unit gains <b>Accurate</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "The model’s Longbow Shots are <b>set</b> to 3, gain Moonlight Arrows. <br>In addition, while Joined to Queen’s Guard, all Queen’s Guard Longbows in the unit gain <b>Accurate</b>",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
       },
       {
         "name": "Rebirth",
@@ -1084,7 +1096,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "+1 Str, +2 AP. <br>Each successful to-hit roll with this weapon causes one additional hit <i>(usually this means it causes two hits instead of one)</i>. This additional hit is allocated towards the same target.",
+            "$text": "+1 Str, +1 AP. <br>Each successful to-hit roll with this weapon causes one additional hit <i>(usually this means it causes two hits instead of one)</i>. This additional hit is allocated towards the same target.",
             "typeId": "0817-5783-f763-200f"
           }
         ],
@@ -5016,7 +5028,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Cosmology",
@@ -5204,7 +5216,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Divination",
@@ -5391,7 +5403,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Pyromancy",
@@ -11697,7 +11709,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
@@ -13297,7 +13309,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
@@ -13681,7 +13693,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},

@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 403,
+    "revision": 404,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1628,7 +1628,7 @@
         "characteristics": [
           {
             "name": "Armour Enchant",
-            "$text": "The bearer’s Armour value is <b>set</b> to 6. <br>At the end of Agility Step 0, each enemy model in contact with the bearer’s model that could have allocated attacks towards it, but chose not to, suffers one hit with Str 4, AP 0, <b>Flaming Attacks</b>, <b>Magical Attacks</b>, and <b>Unmodifiable</b>.",
+            "$text": "The bearer’s Armour value is <b>set</b> to 1+. <br>At the end of Agility Step 0, each enemy model in contact with the bearer’s model that could have allocated attacks towards it, but chose not to, suffers one hit with Str 4, AP 0, <b>Flaming Attacks</b>, <b>Magical Attacks</b>, and <b>Unmodifiable</b>.",
             "typeId": "ddfb-d964-d4d4-ca48"
           }
         ],
@@ -1671,7 +1671,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The bearer’s model gains +1 HP and <b>First Strike (Grind Attack (X, Magical Attacks, Toxic Attacks))</b>. <br> X is equal to the number of models in contact with the bearer’s unit’s Front Facing.",
+            "$text": "The bearer gains +1 HP, Grind Attack (3, Toxic Attacks), and the following Shooting Weapon: <table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Breath of the Brass Bull</td><td>2</td><td>8\"</td><td>3</td><td>3</td><td>10</td><td>March and Shoot, Magical Attacks, Toxic Attacks</td></tr></table>",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -1772,7 +1772,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Shooting Attacks against the model’s unit are all resolved against the Infernal Bastion. <br>In addition, as long as the unit has at least one Proper Rank, apply the following to all models in the Infernal Bastion's unit when they are shooting or casting spells: <br>&nbsp;&nbsp;&bull; <b>May</b> draw Line of Sight as if they were Height 5, and from any point of the Infernal Bastion’s Front Facing. <br>&nbsp;&nbsp;&bull; <b>May</b> measure their range from the Infernal Bastion. <br>&nbsp;&nbsp;&bull; A maximum of 20 models can shoot from the unit. <br> They can shoot regardless of the rank they are positioned in.<br><i>*See Infernal Bastion Unit Entry.</i>",
+            "$text": "Shooting Attacks against the model’s unit are all resolved against the Infernal Bastion. <br>In addition, as long as the unit has at least one Proper Rank, apply the following to all models in the Infernal Bastion's unit when they are shooting or casting spells: <br>&nbsp;&nbsp;&bull; <b>May</b> draw Line of Sight as if they were Height 5, and from any point of the Infernal Bastion’s Front Facing. <br>&nbsp;&nbsp;&bull; <b>May</b> measure their range from the Infernal Bastion. <br>&nbsp;&nbsp;&bull; A maximum of 20 models can shoot from the unit. <br> They can shoot regardless of the rank they are positioned in.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1784,7 +1784,7 @@
         "typeId": "1c2a-3d58-9c7c-a174",
         "typeName": "Weapon Enchant",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [{"name": "Weapon Enchant", "$text": "<b>Flaming Attacks</b> and <b>Volcanic Embrace (D3+1)</b>.", "typeId": "0817-5783-f763-200f"}]
+        "characteristics": [{"name": "Weapon Enchant", "$text": "<b>Flaming Attacks</b> and <b>Volcanic Embrace (D3+1 hits)</b>.", "typeId": "0817-5783-f763-200f"}]
       },
       {
         "name": "Flames of Vengeance",
@@ -1793,7 +1793,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "<b>Breath Attack (Str 4, AP 0, Divine Attacks, Flaming Attacks, and Magical Attacks)</b>", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "<b>Breath Attack (Str 4, AP 1, Divine Attacks, Flaming Attacks, and Magical Attacks)</b>", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Flintlock Axe",
@@ -1907,7 +1907,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The bearer can cast <i>Flaming Swords</i> (Pyromancy) as a Bound Spell (4+). <br>In addition, if the bearer’s model is of Height 1, its Charge Speed is <b>set</b> to 4\", its Mobility is <b>set</b> to 6\", and it gains <b>Ghost Step</b>.",
+            "$text": "\\newlineIn addition, if the bearer’s model is of Height 1, its \\ChargeRate is \\textbf{set} to \\distance{4}, its \\Mobility is \\textbf{set} to \\distance{6}, and it gains \\textbf{\\ghoststep.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ],
@@ -1959,13 +1959,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "The Range of the model’s Shooting Weapon is doubled. <br>Enemy units hit by the weapon suffer −1\" Charge Speed and −1\" Mobility, both to a minimum of 3\", with Duration: One Turn.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
+        "characteristics": [{"name": "Rule", "$text": "The Range of the model’s Shooting Weapon is doubled.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Incendiary",
@@ -2078,7 +2072,7 @@
         "typeId": "5d4b-9a2e-1ee5-66f0",
         "typeName": "Armour Enchant",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "8c28-9fd1-372b-305b"}],
-        "characteristics": [{"name": "Armour Enchant", "$text": "<b>Aegis (+1, against Flaming Attacks, max. 3+)</b> and <b>Hand-and-a-Half</b>.", "typeId": "ddfb-d964-d4d4-ca48"}]
+        "characteristics": [{"name": "Armour Enchant", "$text": "<b>Aegis (5+)</b> and <b>Hand-and-a-Half</b>.", "typeId": "ddfb-d964-d4d4-ca48"}]
       },
       {
         "name": "Keys to the Citadel",
@@ -2090,7 +2084,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model <b>must</b> buy Weapon Enchantments for two of its mundane weapons. <br>The Points Cost of one of the Weapon Enchantments (the cheapest if applicable) is halved, rounding fractions up.",
+            "$text": "The model <b>may</b> buy Weapon Enchantments for two of its mundane weapons. <br>The Points Cost of one of the Weapon Enchantments (the cheapest if applicable) is halved, rounding fractions up.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2105,7 +2099,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "A single model part of the bearer’s model can reroll a single failed to-hit, to-wound, or Armour Save roll per Player Turn. <br>This cannot be used for <b>Crush Attacks</b>.",
+            "$text": "A single model part of the bearer’s model can reroll a single failed to-hit, to-wound, <b>and</b> Armour Save roll per Player Turn. <br>This cannot be used for <b>Crush Attacks</b>.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -2120,7 +2114,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The wearer gains <b>Aegis (5+, against Grind Attack, Impact Hits, Magical Attacks, Stomp Attack)</b>, <b>Hatred</b>, and <b>Terror</b>.",
+            "$text": "The wearer gains <b>Fearless</b>, <b>Hatred</b>, and <b>Terror</b>. <br>Melee Attacks against the wearer can <b>never</b> wound on better than 4+.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -2353,7 +2347,13 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The Chassis’s Strength is <b>set</b> to 6, and its Armour Penetration is <b>set</b> to 3.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The Chassis’s Strength is <b>set</b> to 6, its Armour Penetration is <b>set</b> to 3, and the model gains <b>Strider</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       },
       {
         "name": "Rocket Battery",
@@ -2396,7 +2396,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Apply the following to the model: <br>&nbsp;&nbsp;&bull; It gains <b>Impact Hits (1 hit)</b>, <b>Swiftstride</b>, Centauroid, and its Height is <b>set</b> to 2. <br>&nbsp;&nbsp;&bull; Its Charge Speed and Mobility are both <b>set</b> to 7\". <br>&nbsp;&nbsp;&bull; Its base size is changed to 25×50mm.",
+            "$text": "Apply the following to the model: <br>&nbsp;&nbsp;&bull; It gains <b>Impact Hits (1 hit)</b>, <b>Swiftstride</b>, Centauroid, and its Height is <b>set</b> to 2. <br>&nbsp;&nbsp;&bull; Its Charge Speed and Mobility are both <b>set</b> to 7\". <br>&nbsp;&nbsp;&bull; Its HP are <b>set</b> to 4. <br>&nbsp;&nbsp;&bull; Its base size is changed to 25×50mm.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -2476,7 +2476,11 @@
           {"name": "Shots", "$text": "1", "typeId": "1de3-fb36-4d10-cc37"},
           {"name": "Str", "$text": "5", "typeId": "5d01-af22-06d7-f739"},
           {"name": "AP", "$text": "2", "typeId": "bc90-9052-4ad9-d5f7"},
-          {"name": "Attack Attributes", "$text": "Area Attack (3×3), Artillery", "typeId": "b775-3a93-d8ad-0967"}
+          {
+            "name": "Attack Attributes",
+            "$text": "Area Attack (3×3), Artillery, Scatter, Direct Hit (Str 8, AP 5, Multiple Wounds (D3)), Groundbreaker",
+            "typeId": "b775-3a93-d8ad-0967"
+          }
         ]
       },
       {
@@ -2555,7 +2559,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The models Mobility is <b>set</b> to 7\" and it gains <b>Swiftstride</b> and <b>Volcanic Embrace (D3+1)</b>.",
+            "$text": "The models Mobility is <b>set</b> to 7\" and it gains <b>Swiftstride</b> and <b>Volcanic Embrace (2D3 hits)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -2579,7 +2583,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model gains <b>Volcanic Embrace (2)</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "The model gains <b>Volcanic Embrace (2 hits)</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       }
     ],
     "sharedSelectionEntries": [
@@ -4842,7 +4846,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Alchemy",
@@ -5009,7 +5013,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Pyromancy",
@@ -5176,7 +5180,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Occultism",
@@ -8020,7 +8024,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Pyromancy",
@@ -8187,7 +8191,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Witchcraft",
@@ -15566,10 +15570,10 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "8", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "1", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "8", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "6", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -16332,7 +16336,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "8", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "3", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},

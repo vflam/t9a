@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 452,
+    "revision": 453,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -961,7 +961,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The first time in each Magic Phase that the bearer fails a Casting Roll for a Learned Spell, it <b>may</b> reroll all Magic Dice for this Casting Roll, provided no other friendly Wizard has made a Casting Roll during this phase.",
+            "$text": "The first time in each Magic Phase that the bearer fails a Casting Roll for a Learned Spell cast with three or more Magic Dice, the bearer may reroll all Magic Dice.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -1076,7 +1076,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Exclusive (Caiman Elders)</b>. <br> The Caiman Mentor model part gains <b>Weapon Master</b>, and Great Weapon, Halberd, and Tooth and Claw. <br> While the Caiman Mentor model part is using a Melee Weapon without a Weapon Enchantment, add the following rules to the weapon, depending on the weapon used: <br>&nbsp;&nbsp;&bull; Great Weapon: +2 Att, +1 to wound. <br>&nbsp;&nbsp;&bull; Halberd: +2 Att, <b>Distracting (1)</b>. <br>&nbsp;&nbsp;&bull; Tooth and Claw: +3 Att.",
+            "$text": "The Caiman Mentor model part gains +1 Att, Great Weapon, Halberd and <b>Solitary</b>, <br> While the Caiman Mentor model part is using a Melee Weapon without a Weapon Enchantment, add the following rules to the weapon, depending on the weapon used: <br>&nbsp;&nbsp;&bull; Great Weapon: +2 Att, +1 to-wound. <br>&nbsp;&nbsp;&bull; Halberd: <b>Distracting</b>. <br>&nbsp;&nbsp;&bull; Tooth and Claw: +1 Att.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1121,7 +1121,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "One use only. Choose one of the effects below to apply, with Duration: End of Turn.<br>All models in the unit must choose and activate the same effect simultaneously. <br>&nbsp;&nbsp;&bull; May be activated during Combat Choices. <br>The model gains <b>Grind Attack (1, Str 2, AP 3, Unmodifiable)</b>; if it is in the second rank and not in contact with any enemy model, it can make its <b>Grind Attack</b> across models in the first rank directly in front of it. <br>&nbsp;&nbsp;&bull; May be activated in the Shooting Phase. The model gains the following Shooting Weapon: <table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Corrosive Spit</td><td>1</td><td>6\"</td><td>2</td><td>2</td><td>3</td><td>Accurate, March and Shoot</td></tr></table>",
+            "$text": "One use only. Select one of the effects below to apply, with Duration: End of Turn.<br>All models in the unit must select and activate the same effect simultaneously. <br>&nbsp;&nbsp;&bull; Can be activated during Combat Choices. <br>The model gains <b>Grind Attack (1, Str 2, AP 3, Unmodifiable)</b> if it is in the second rank and not in contact with any enemy model, it can make its <b>Grind Attack</b> across models in the first rank directly in front of it.<br>&nbsp;&nbsp;&bull; Can be activated in the Shooting Phase. The model gains the following Shooting Weapon: <table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Corrosive Spit</td><td>1</td><td>6\"</td><td>2</td><td>2</td><td>3</td><td>Accurate, March and Shoot</td></tr></table>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1175,7 +1175,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "Select either <i>Occultism</i> or <i>Pyromancy</i>: the model knows one additional spell from the selected Path, which <b>must</b> be selected from the Apprentice Spell and Adept Spells (#1--#4).",
+            "$text": "During Pre-game Selections, choose any Path not selected by the bearer from the 10 Paths in the Arcane Compendium. The bearer knows the Apprentice Spell of the chosen Path in addition to its other spells.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1274,7 +1274,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "Once per friendly Magic Phase, the model may choose a Learned Spell that was successfully cast by an enemy Wizard in the previous Magic Phase: the model knows the chosen spell, with Duration: One Phase. <br>Hereditary Spells cannot be chosen.",
+            "$text": "When casting a spell, at the start of Caster and target step, the bearer can select a Friendly model with Wizard or Carved Wisdom within 18\". For this spell casting, the chosen model is considered the Caster for the purpose of Spell Type restrictions (e.g. Range, Missile), but not for Miscast effects (the bearer will suffer the Miscast as usual).",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1351,7 +1351,7 @@
           {"name": "AP", "$text": "1", "typeId": "bc90-9052-4ad9-d5f7"},
           {
             "name": "Attack Attributes",
-            "$text": "+1 to hit towards Metal Armour, Shoot in Extra Rank<br>Bow, Range <b>set</b> to 18\", +1 to hit towards Metal Armour, AP <b>set</b> to 1.",
+            "$text": "+1 to hit towards Metal Armour, Shoot in Extra Rank, Quick to Fire<br>Bow, Range <b>set</b> to 18\", +1 to hit towards Metal Armour, AP <b>set</b> to 1.",
             "typeId": "b775-3a93-d8ad-0967"
           }
         ]
@@ -1491,13 +1491,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "The model gains <b>Resistance (Flaming Attacks)</b>, and the Weapon Beast model part gains <b>Breath Attack (Str 4, AP 0, Flaming Attacks)</b>. This Breath Attack does <b>not</b> have: One use only.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
+        "characteristics": [{"name": "Rule", "$text": "The model gains Born Predator and Spout Flames.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Serpent’s Nest Charm",
@@ -1539,7 +1533,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The Weapon Beast model part gains <b>First Strike (Hatred)</b> and the following Shooting Weapon: <table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Shoot Spikes</td><td>3</td><td>12\"</td><td>4</td><td>5</td><td>2</td><td>Stand and Shoot,Quick to Fire</td></tr></table>",
+            "$text": "The model gains Born Predator and the following Shooting Weapon: Hurl Spines (Aim: 3+, Range: 12\", Shots: 4, Str: 5, AP: 2, Attack Attributes: Quick to Fire, Stand and Shoot).",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1575,13 +1569,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [
-          {
-            "name": "Abilities",
-            "$text": "The model gains an additional model part:<br><table><thead><tr><th></th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th><th></th></tr></thead><tbody><tr><td>Suncatcher Crystal</td><td>2</td><td>3</td><td>6</td><td>3</td><td>2</td><td>Flaming Attacks</td></tr></tbody></table>",
-            "typeId": "5480-0139-15c8-4fe4"
-          }
-        ]
+        "characteristics": [{"name": "Abilities", "$text": "The model gains Grind Attack (2D3 hits, Str 5, AP 0, Flaming Attack, Magical Attack).", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Te Aupouri Smokestone",
@@ -1634,7 +1622,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model’s base size is changed to 60×100 mm, and it gains 6 additional Skink Riders. <br> The rule <b>Exclusive (Tegu Warriors)</b> is replaced with <b>Exclusive (Skink Warriors, Skink Hunters)</b>. <br> Model parts with Skink in the bearer’s unit benefit from <b>First Strike (Hatred)</b> and <b>Poison Attacks</b>.",
+            "$text": "The model’s base size is changed to 60×100 mm, it gains 6 additional Skink Riders, <b>Exclusive (Skink Warriors, Skink Hunters)</b> and <b>War Platform</b>. <br> Model parts with Skink in the bearer’s unit benefit from <b>Poison Attacks</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -2008,7 +1996,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Alchemy",
@@ -2175,7 +2163,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Druidism",
@@ -2342,7 +2330,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Divination",
@@ -2509,7 +2497,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Evocation",
@@ -4382,7 +4370,7 @@
               {"name": "Off", "$text": "4", "typeId": "a8e8-7a43-565f-29b5"},
               {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
-              {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
+              {"name": "Agi", "$text": "4", "typeId": "7a92-d09f-2671-cf10"},
               {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Skink, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
             ]
@@ -4630,7 +4618,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                         "selectionEntryGroups": [
                           {
                             "name": "Druidism Spells",
@@ -4890,7 +4878,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                         "selectionEntryGroups": [
                           {
                             "name": "Evocation Spells",
@@ -5150,7 +5138,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                         "selectionEntryGroups": [
                           {
                             "name": "Shamanism Spells",
@@ -6397,7 +6385,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                         "selectionEntryGroups": [
                           {
                             "name": "Druidism Spells",
@@ -6657,7 +6645,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                         "selectionEntryGroups": [
                           {
                             "name": "Evocation Spells",
@@ -6917,7 +6905,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                         "selectionEntryGroups": [
                           {
                             "name": "Shamanism Spells",
@@ -15588,7 +15576,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "3", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
@@ -15826,7 +15814,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "10", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "9", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "3", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
@@ -16036,7 +16024,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "3", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
@@ -16475,9 +16463,9 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
-              {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
+              {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
@@ -16755,7 +16743,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "3", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},

@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 503,
+    "revision": 504,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1364,7 +1364,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: One Phase. <br>The first time the model suffers an unsaved wound from an attack with <b>Multiple Wounds (X)</b>, it gains <b>Immune (Multiple Wounds)</b>.",
+            "$text": "One use only. <br>Can be activated when the model loses its last HP: Ignore all simultaneous wounds, and the model’s HP is set to 1.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -1436,7 +1436,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The Fey Rider model part gains a Bastard Sword. Place a Forest* underneath the model until the model is removed as a casualty. <br>This Forest always extends up to the edges of the model’s Unit Boundary <i>(and no further)</i>, even if the unit moves or changes its formation. <br> * You may place a marker next to the unit instead.",
+            "$text": "The Fey Rider model part gains a Bastard Sword. <br> Place a Forest* underneath the model until the model is removed as a casualty. <br>This Forest always extends up to the edges of the model’s Unit Boundary <i>(and no further)</i>, even if the unit moves or changes its formation. <br> * You may place a marker next to the unit instead.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1505,7 +1505,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Fly</b> and <b>Wizard Conclave (1)</b><br> The unit selects its spells from the following: Predator’s Instinct (Shamanism)",
+            "$text": "The model gains <b>Fly</b> and <b>Wizard Conclave (1)</b>. <br> In Combats Containing a Charging Courtier of the Dawn, all friendly model parts with Human or Fey Engaged in the same Combined Combat gain Zeal, with Duration: Round of Combat.<br> The unit selects its spells from the following: Predator’s Instinct (Shamanism), Breath of the Lady (Hereditary Spell)",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1520,7 +1520,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Wizard Conclave (2)</b>.<br> The unit selects its spells from the following: Fountain of Youth (Druidism), Stone Skin (Druidism), Mind Fog (Witchcraft), Shrouded Steps (Witchcraft),",
+            "$text": "The model gains <b>Wizard Conclave (2)</b>.<br> The unit selects its spells from the following: Fountain of Youth (Druidism), Stone Skin (Druidism), Fate’s Judgement (Divination), Breath of the Lady (Hereditary Spell)",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1629,9 +1629,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {"name": "Rule", "$text": "Friendly units entirely with Height 1 within 3\" of the model are considered to be in Soft Cover.", "typeId": "5e36-ea13-a37c-73d0"}
-        ]
+        "characteristics": [{"name": "Rule", "$text": "Enemy units within 12\" suffer −1 to hit with shooting attacks.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Forbearance",
@@ -1640,7 +1638,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "When <b>Using a Shield</b>, the model gains <b>Distracting (1)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "When <b>Using a Shield</b>, the model gains <b>Distracting</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Forest Guide",
@@ -1695,7 +1693,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Attached</b> and <b>Exclusive (Rank-and-File)</b>. <br>In addition, if Deployed in a unit where the Rank-and-File models have <b>Nobility</b>. Then all Rank-and-File model parts without mount gain a Bastard Sword and <b>Weapon Master</b>. Duration: Permanent.",
+            "$text": "The model gains <b>Attached</b> and <b>Exclusive (Rank-and-File)</b>. <br>In addition, if Deployed in a unit where the Rank-and-File models have <b>Nobility</b>, all Rank-and-File model parts without mount gain a Bastard Sword and <b>Weapon Master</b>, with Duration: Permanent.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1710,7 +1708,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model part's gains <b>Devastating Charge (+2 Att)</b>, and its unit’s Charge Range rolls gain <b>Maximised</b>.",
+            "$text": "The model part gains <b>Devastating Charge (+2 Att)</b>, and its unit’s Charge Range rolls gain <b>Maximised</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1722,7 +1720,13 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model gains <b>Hard Target (1)</b> and <b>Skirmisher</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The model gains a Longbow (3+), <b>Hard Target (1)</b>, <b>Quick to Fire</b>, and <b>Skirmisher</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       },
       {
         "name": "Justice",
@@ -1815,7 +1819,7 @@
         "typeId": "1c2a-3d58-9c7c-a174",
         "typeName": "Weapon Enchant",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [{"name": "Weapon Enchant", "$text": "+1 Str, +1 AP, and <b>Terror</b>.", "typeId": "0817-5783-f763-200f"}],
+        "characteristics": [{"name": "Weapon Enchant", "$text": "+1 Str, +1 AP, and First Strike (Hatred).", "typeId": "0817-5783-f763-200f"}],
         "modifiers": [
           {"affects": "self.profiles.Offensive", "field": "12ea-f281-a7e1-3e1f", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
           {
@@ -1885,7 +1889,7 @@
         "typeId": "0523-afab-1be6-7475",
         "typeName": "Banner Enchant",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0cc3-6f83-1d19-ca00"}],
-        "characteristics": [{"name": "Banner Enchant", "$text": "The bearer’s unit gains <b>Afflict (−1 Dis)</b> and <b>Horror</b>.", "typeId": "230e-af1c-f984-b6df"}]
+        "characteristics": [{"name": "Banner Enchant", "$text": "Enemy units in contact with the bearers unit cannot benefit from <b>Courageous</b>.", "typeId": "230e-af1c-f984-b6df"}]
       },
       {
         "name": "Orisons",
@@ -2130,11 +2134,11 @@
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "73df-ea60-2ff9-4990"}],
         "characteristics": [
           {"name": "Aim", "$text": "4+", "typeId": "ac5e-bed6-2a99-99d3"},
-          {"name": "Range", "$text": "48\"", "typeId": "62d1-7a86-4af8-4171"},
+          {"name": "Range", "$text": "60\"", "typeId": "62d1-7a86-4af8-4171"},
           {"name": "Shots", "$text": "1", "typeId": "1de3-fb36-4d10-cc37"},
           {"name": "Str", "$text": "7", "typeId": "5d01-af22-06d7-f739"},
           {"name": "AP", "$text": "3", "typeId": "bc90-9052-4ad9-d5f7"},
-          {"name": "Attack Attributes", "$text": "Artillery, Area Attack (2×2), Direct Hit (Multiple Wounds (2))", "typeId": "b775-3a93-d8ad-0967"}
+          {"name": "Attack Attributes", "$text": "Artillery, Area Attack (2×3), Direct Hit (Multiple Wounds (2))", "typeId": "b775-3a93-d8ad-0967"}
         ]
       },
       {
@@ -2824,7 +2828,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Divination",
@@ -2991,7 +2995,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Druidism",
@@ -3158,7 +3162,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Shamanism",
@@ -13770,7 +13774,7 @@
               {"name": "Def", "$text": "6", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
-              {"name": "Aeg", "$text": "4+", "typeId": "b65c-53d9-5645-341f"},
+              {"name": "Aeg", "$text": "5+", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "Shield", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
@@ -14651,7 +14655,7 @@
               {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
-              {"name": "Aeg", "$text": "4+", "typeId": "b65c-53d9-5645-341f"},
+              {"name": "Aeg", "$text": "5+", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
@@ -15173,7 +15177,7 @@
               }
             ]
           },
-          {"affects": "self.profiles.Defensive", "comment": "mount: Arm C+2", "field": "00fe-697b-eb17-c206", "scope": "parent", "type": "increment", "value": 2}
+          {"affects": "self.profiles.Defensive", "comment": "mount: Arm C+1", "field": "00fe-697b-eb17-c206", "scope": "parent", "type": "increment", "value": 1}
         ],
         "profiles": [
           {
@@ -15581,7 +15585,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},

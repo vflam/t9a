@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 377,
+    "revision": 378,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -689,7 +689,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Units within 8\" of one or more friendly models with <b>Aura of Power</b> benefit from +2 Def and +2 Off. <br> Model parts with Mount are not affected.<br><i>see Arcane Engine unit entry.</i>",
+            "$text": "Units within 8\" of one or more friendly models with <b>Aura of Power</b> benefit from +2 Def and +2 Off. <br> Only model parts with Human are affected.<br><i>see Arcane Engine unit entry.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -765,7 +765,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "A unit containing <b>Blessings</b> gains <b>First Strike (Hatred)</b>. Model parts with Mount are not affected. <br> The model can cast the following three Bound Spells (3+), with Type: Caster, and Duration: One Turn. ullorUllor’s Blessing The target’s unit gains <b>Aegis (5+, against Melee Attacks)</b>. sunnaSunna's Blessing The target’s unit gains <b>Flaming Attacks</b>.<br> Each enemy unit in contact with the target’s unit when the spell is cast, suffers D6 hits with Str 4, AP 0, <b>Flaming Attacks</b> and <b>Magical Attacks</b>. volundVolund’s Blessing The target’s unit gains <b>Zeal</b>.",
+            "$text": "Model parts with Human in a unit containing <b>Blessings</b> gain <b>First Strike (Hatred)</b>. <br> The model can cast the following three Bound Spells (3+), with Type: Caster, and Duration: One Turn. ullorUllor’s Blessing The target’s unit gains <b>Aegis (5+, against Melee Attacks)</b>. sunnaSunna's Blessing The target’s unit gains <b>Flaming Attacks</b>.<br> Each enemy unit in contact with the target’s unit when the spell is cast, suffers D6 hits with Str 4, AP 0, <b>Flaming Attacks</b> and <b>Magical Attacks</b>. volundVolund’s Blessing The target’s unit gains <b>Zeal</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -862,7 +862,7 @@
         "typeId": "9f1d-8cd5-aa75-60a8",
         "typeName": "Artefact",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "5679-0040-2585-071a"}],
-        "characteristics": [{"name": "Artefact", "$text": "The bearer can cast <i>Corruption of Tin</i> (Alchemy) as a Bound Spell (3+).", "typeId": "d5ea-130f-c160-2568"}]
+        "characteristics": [{"name": "Artefact", "$text": "The bearer can cast <i>Corruption of Tin</i> (Alchemy) as a Bound Spell (5+).", "typeId": "d5ea-130f-c160-2568"}]
       },
       {
         "name": "Fire on Impact!",
@@ -1012,7 +1012,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Friendly units within 8\" of the model gain <b>First Strike (Hatred)</b>. Model parts with Mount are not affected. <br> Bound Spells from <b>Blessings</b> cast by the rider have their Range <b>set</b> to 8\" and gain the Types: Augment and Aura. <br> The model can cast <i>Fate’s Judgement</i> (Divination) as a Bound Spell (4+).",
+            "$text": "Friendly model parts with Human in units within 8\" of the model gain <b>First Strike (Hatred)</b>. <br> Bound Spells from <b>Blessings</b> cast by the rider have their Casting Value increased by 3, their Range <b>set</b> to 8\", lose the Type: Caster and gain the Types: Augment and Aura. <br> The model can cast <i>Fate’s Judgement</i> (Divination) as a Bound Spell (4+).",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1079,7 +1079,7 @@
         "typeId": "5d4b-9a2e-1ee5-66f0",
         "typeName": "Armour Enchant",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "8c28-9fd1-372b-305b"}],
-        "characteristics": [{"name": "Armour Enchant", "$text": "+1 Dis; Armour is <b>set</b> to 6. <b>Fearless</b>.", "typeId": "ddfb-d964-d4d4-ca48"}],
+        "characteristics": [{"name": "Armour Enchant", "$text": "+1 Dis; Armour is <b>set</b> to 1+. <b>Fearless</b>.", "typeId": "ddfb-d964-d4d4-ca48"}],
         "modifiers": [
           {"affects": "self.profiles.Defensive", "field": "00fe-697b-eb17-c206", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 3},
           {
@@ -1284,7 +1284,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: End of Turn. <br>Units within 6\" of the bearer <b>must</b> reroll failed Charge Range rolls.",
+            "$text": "One use only. Duration: End of Turn. <br>The bearer's unit gains Lead the Charge. Other units without Lead the Charge gain Maximised Charge Range rolls when Charging the bearer's Charge target.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -1323,7 +1323,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The unit replaces <b>Parent Unit</b> and Metal Armour with <b>Support Unit</b> and Light Armour. Its Armour is <b>set</b> to 1.",
+            "$text": "The unit replaces <b>Parent Unit</b> and Metal Armour with <b>Support Unit</b> and Light Armour. <br> Its Armour is <b>set</b> to 6+.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -1387,7 +1387,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model’s rolls for <b>Random Movement</b> gain <b>Maximised</b>. <br>The model may choose not to move despite having <b>Random Movement</b>. <br> The model cannot choose to Pursue –– unless it is Charging, in which case it <b>must</b> Pursue <i>(including Overrun)</i>.",
+            "$text": "The model’s rolls for <b>Random Movement</b> gain <b>Maximised</b>. <br> The model may choose not to move despite having <b>Random Movement</b>. <br>The model cannot choose to Pursue, unless it is its First Round of Combat and it is Charging. In that case, it <b>must</b> Pursue <i>(including Overrun)</i>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1402,7 +1402,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "A unit containing a model with this rule is referred to as a <i>Support Unit</i>. <br><i>Support Units</i> within 8\" of a <i>Parent Unit</i> gain <b>Resolute</b>.<br> During the opponent’s Charge Phase, <i>Support Units</i> may perform one of the following actions: <br>&nbsp;&nbsp;&bull; <b>Supporting Fire:</b> the <i>Support Unit</i> may perform an out of sequence Shooting Attack towards an enemy unit that has successfully performed a Charge Move against a friendly <i>Parent Unit</i> within 8\". <br>Apply the normal rules for Shooting Attacks, ignoring the <i>Parent Unit</i> for Cover and Line of Sight purposes. <br>&nbsp;&nbsp;&bull; <b>Counter Charge:</b> after enemy units finish their Charge Moves, <i>Support Units</i> within 8\" of a successfully charged friendly <i>Parent Unit</i> may choose one enemy unit that has Charged the <i>Parent Unit</i> and declare a Charge, applying the normal rules for Charging <i>(Line of Sight, Front Arc, rolls for Charge Range, etc.)</i>.<br> A <i>Support Unit</i> that performs a Counter Charge is considered to have at most one Proper Rank for the purpose of inflicting <b>Surrounded</b>, with Duration: Round of Combat.",
+            "$text": "A unit containing a model with this rule is referred to as a <i>Support Unit</i>. <br><i>Support Units</i> benefit from <b>Fight in Extra Rank</b> if engaged in a combined combat containing another friendly <i>Parent Unit</i>.<br> During the opponent’s Charge Phase, <i>Support Units</i> may perform one of the following actions: <br>&nbsp;&nbsp;&bull; <b>Supporting Fire:</b> the <i>Support Unit</i> may perform an out of sequence Shooting Attack towards an enemy unit that has successfully performed a Charge Move against a friendly <i>Parent Unit</i> within 8\". <br>Apply the normal rules for Shooting Attacks, ignoring the <i>Parent Unit</i> for Cover and Line of Sight purposes. <br>&nbsp;&nbsp;&bull; <b>Counter Charge:</b> after enemy units finish their Charge Moves, <i>Support Units</i> within 8\" of a successfully charged friendly <i>Parent Unit</i> may choose one enemy unit that has Charged the <i>Parent Unit</i> and declare a Charge, applying the normal rules for Charging <i>(Line of Sight, Front Arc, rolls for Charge Range, etc.)</i>.<br> A <i>Support Unit</i> that performs a Counter Charge is considered to have at most one Proper Rank for the purpose of inflicting <b>Surrounded</b>, with Duration: Round of Combat.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1503,7 +1503,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the beginning of step 3.6 of the Battle Setup (Move Vanguarding Units), choose one friendly <i>Parent</i> or <i>Support Unit</i> within 8\" of a unit containing <b>Wilderness Guides</b>: the chosen unit gains <b>Vanguard (3\" Mob)</b>.",
+            "$text": "Start of Vanguard Units <i>(Battle Setup, 3.F)</i> select a single friendly <i>Parent</i> or <i>Support Unit</i> within 8\" of a unit containing <b>Wilderness Guides</b>: the selected unit gains <b>Vanguard (3\" Mob)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1518,7 +1518,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The bearer gains <b>Aegis (3+, against Flaming Attacks)</b>, <b>Aegis (5+)</b>, and <b>Distracting (1)</b>, and automatically fails all Regeneration Saves.",
+            "$text": "The bearer gains <b>Aegis (5+)</b>, <b>Distracting (1)</b>, and <b>Resistance (Flaming Attacks)</b>, and automatically fails all Regeneration Saves.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -4758,7 +4758,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Alchemy",
@@ -4925,7 +4925,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Cosmology",
@@ -5092,7 +5092,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Divination",
@@ -5259,7 +5259,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Pyromancy",
@@ -9307,11 +9307,11 @@
         "constraints": [
           {
             "id": "f96b-5e0f-fd04-7f3e",
-            "comment": "Extraordinary",
+            "comment": "Rare",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Extraordinary**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -9322,7 +9322,7 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
         "modifiers": [
           {
-            "comment": "Extraordinary",
+            "comment": "Rare",
             "field": "f96b-5e0f-fd04-7f3e",
             "type": "increment",
             "value": 1,
@@ -9350,7 +9350,7 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 5000
+                "value": 2500
               }
             ]
           },
@@ -12881,10 +12881,10 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "8", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "1", "typeId": "5db0-f74c-6a2c-a250"},
-              {"name": "Res", "$text": "8", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
+              {"name": "Arm", "$text": "6", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -13864,11 +13864,11 @@
         "constraints": [
           {
             "id": "1311-4f97-9ea0-490c",
-            "comment": "Common",
+            "comment": "Rare",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Common**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -13893,7 +13893,7 @@
         ],
         "modifiers": [
           {
-            "comment": "Common",
+            "comment": "Rare",
             "field": "1311-4f97-9ea0-490c",
             "type": "increment",
             "value": 1,
@@ -13908,7 +13908,7 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 1000
+                "value": 2500
               }
             ]
           },

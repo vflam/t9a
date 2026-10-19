@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 433,
+    "revision": 434,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -711,7 +711,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer selects a second Path of Magic: it knows one spell from this Path, in addition to its other spells, selected from the Apprentice Spell or Adept Spells (#1-#4), and is otherwise not allowed to choose spells from this Path. <br>Ignore this Path for the purpose of <b>Gates of the Netherworld</b>.",
+            "$text": "The bearer selects a second Path of Magic: it knows one spell from this Path, in addition to its other spells, selected from the Apprentice Spell or Adept Spells (#1-#4), and is otherwise not allowed to choose spells from this Path.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -726,7 +726,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Choose one of the following effects, for each target: [leftmargin=*] <br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> HP equal to its Rsr value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> HP equal to its Rsr value. The following models cannot <b>Recover</b> more than 2 HP from this spell each Magic Phase: <br>&nbsp;&nbsp;&bull; Height 4--5 models with Solitary. <br>&nbsp;&nbsp;&bull; Characters and models with War Platform.",
+            "$text": "Choose one of the following effects, for each target:[leftmargin=*]<br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> HP equal to its Rsr value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> HP equal to its Rsr value. Some models can only <b>Recover</b> 2 HP from this spell each Magic Phase: <br>&nbsp;&nbsp;&bull; Height 4--5 models with Solitary.<br>&nbsp;&nbsp;&bull; Characters and models with War Platform.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -863,7 +863,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "Melee Attacks made by Skeleton model parts without Mount, in the bearer’s unit gain +1 to-hit.",
+            "$text": "Melee Attacks made by Skeleton model parts without Mount in the bearer’s unit gain +1 to-hit.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -878,7 +878,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer cannot know the Hereditary Spell, or have it as a Bound Spell, in any way.<br>Each time the bearer successfully casts a Learned Spell, you <b>may</b> discard one Magic Dice to successfully cast <i>Arise!</i>, targeting only the bearer’s unit.",
+            "$text": "Can be used once per magic phase immediately after seeing the result of a Casting Roll 'Roll Dice' (5.A.3 Casting Spells) of a Learned Spell by the bearer: <br> The bearer loses 1 HP and may add one additional free Magic Dice to this Casting Roll. <br>The limit of five Magic Dice still applies.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -909,7 +909,7 @@
           {"name": "Aim", "$text": "Auto", "typeId": "ac5e-bed6-2a99-99d3"},
           {"name": "Range", "$text": "8\"", "typeId": "62d1-7a86-4af8-4171"},
           {"name": "Shots", "$text": "HP*", "typeId": "1de3-fb36-4d10-cc37"},
-          {"name": "Str", "$text": "9", "typeId": "5d01-af22-06d7-f739"},
+          {"name": "Str", "$text": "10", "typeId": "5d01-af22-06d7-f739"},
           {"name": "AP", "$text": "10", "typeId": "bc90-9052-4ad9-d5f7"},
           {
             "name": "Attack Attributes",
@@ -929,7 +929,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "When the model part allocates Attacks, it may choose to exchange all of its Standard Melee Attacks for a <b>Grind Attack (HP*, Str 9, AP 10, Magical Attacks, Psychic Attacks, Unmodifiable)</b><br> *The number of hits is equal to the model’s current number of HP<br><i>*See Shrieking Horror unit entry</i>",
+            "$text": "When the model part allocates Attacks in Melee, it can choose to exchange all of its Standard Melee Attacks for a<br> <b>Grind Attack (HP*, Str 10, AP 10, Magical Attacks, Psychic Attacks, and Unmodifiable)</b><br>*The number of hits is equal to the model’s current number of HP",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -956,7 +956,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "The bearer gains <b>Hatred</b>, and its <b>Vampiric</b> rolls gain <b>Maximised</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "The bearer gains <b>Hatred</b>, and its <b>Vampiric (Maximised)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Cursed Medallion",
@@ -1042,7 +1042,13 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "The model gains +2\" Cha, +2\" Mob, <b>Fly</b> and <b>Swiftstride</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "The model gains <b>Fly</b> and <b>Swiftstride</b>. <br>If without Mount it <b>sets</b> its Cha and Mob to 9\".",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
       },
       {
         "name": "Gates of the Netherworld",
@@ -1054,7 +1060,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Uncommon. <b>Must</b> include at least 1. <br>&nbsp;&nbsp;&bull; If the model has chosen <i>Evocation</i> as its Path of Magic : whenever the model successfully casts the Hereditary Spell, all targets of the spell are considered to have +1 Rsr. <br>&nbsp;&nbsp;&bull; If the model has chosen a different path than <i>Evocation</i> as its Path of Magic : the model knows the Apprentice Spell <i>(#1)</i> in <i>Evocation</i> in addition to its other spells.",
+            "$text": "Uncommon. <b>Must</b> include at least 1. Whenever the model successfully casts <i>Arise!</i>, after resolving the spell’s effect, select a friendly unit within 18\" of the Caster. A single Health Pool in the target raises 1 HP. <br>Height 4–5 Health Pools with Solitary can only be chosen once per Magic Phase.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1117,7 +1123,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer’s Armour is <b>set</b> to 1, it gains <b>Elven Finesse</b> and loses Metal Armour. Additionally, if the model is of Height 1--2, it gains <b>Distracting (1)</b>.",
+            "$text": "The bearer’s Armour is <b>set</b> to 6+, it gains <b>Elven Finesse</b> and loses Metal Armour. Additionally, if the model is of Height 1--4, it gains <b>Distracting</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ],
@@ -1141,7 +1147,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model can cast <i>Pentagram of Pain</i> (Occultism) as a Bound Spell (5+).", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "The model can cast <i> Pentagram of Pain</i> (Occultism) as a Bound Spell (3+).", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Legend of the Black King",
@@ -1174,7 +1180,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "If Height 1--4, the model gains <b>Regeneration (5+)</b>. <br>When the model casts <i>Arise!</i>, it may choose to <b>set</b> the spell’s Range to 6\" and give it the Type: Aura (this choice is declared when selecting targets).<br>In addition, the model has access to <i>Cosmology</i> in addition to its normal Paths.",
+            "$text": "If Height 1--4, the model gains <b>Regeneration (5+)</b>. <br>When the model casts <i>Arise!</i>, it may choose to <b>set</b> the spell’s Range to 8\" and give it the Type: Aura (this choice is declared when selecting targets).<br>In addition, the model has access to <i>Cosmology</i> in addition to its normal Paths.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1186,7 +1192,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model gains Necromantic Aura.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "The model gains <b>Necromantic Aura</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Mesmerising Gaze",
@@ -1195,13 +1201,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [
-          {
-            "name": "Abilities",
-            "$text": "The bearer gains <b>Afflict (−1 Att, −1 Off)</b>. <br>Only Character models are affected by this instance of <b>Afflict</b>.",
-            "typeId": "5480-0139-15c8-4fe4"
-          }
-        ]
+        "characteristics": [{"name": "Abilities", "$text": "The bearer gains <b>Afflict (−1 Agi)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Monster Hunter",
@@ -1231,7 +1231,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "All friendly units within 6\" of one or more models with <b>Necromantic Aura</b> reduce the number of HP losses caused by <b>Ashes to Ashes</b> and <b>Unstable</b> by 1.",
+            "$text": "All friendly units within 8\" of one or more models with <b>Necromantic Aura</b> reduce the number of HP losses caused by <b>Ashes to Ashes</b> and <b>Unstable</b> by 1.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1270,7 +1270,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Friendly Rank-and-File models in units within 6\" benefit from <b>Regeneration (6+)</b>. In addition:<br> <br>&nbsp;&nbsp;&bull; Ghasts benefit from <b>Regeneration (4+)</b>. <br>&nbsp;&nbsp;&bull; Models from Core also benefit from <b>First Strike (Regeneration (+1, max. 5+))</b>.<br><i>*See Cadaver Wagon unit entry.</i>",
+            "$text": "Friendly Rank-and-File models in units within 8\" gain <b>Regeneration (6+)</b>. In addition: <br>&nbsp;&nbsp;&bull; Ghasts gain <b>Regeneration (4+)</b>. <br>&nbsp;&nbsp;&bull; Zombies gain <b>Regeneration (5+)</b>. <br>&nbsp;&nbsp;&bull; Models from Core gain First Strike (<b>Regeneration (+1, max. 5+)</b>).",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1363,7 +1363,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "<b>Soul Tether:</b> The model selects of the following Spells. <br> <b>Arise!</b> always has the following changes: Range is <b>set</b> to 6\", and it gains Aura.",
+            "$text": "can cast as a Bound Spell. <br> Except its Range is <b>set</b> to 8\", and it gains the Type: Aura.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1387,7 +1387,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer’s Armour is <b>set</b> to 0, its HP are <b>set</b> to 4, it gains <b>First Strike (Hatred)</b> and loses Metal Armour. Additionally, if it is without Mount, it gains <b>Regeneration (4+)</b>.",
+            "$text": "The bearer’s Armour is <b>set</b> to 0, its HP are <b>set</b> to 4, it gains <b>First Strike (Hatred)</b> and loses Metal Armour. <br>If it is without Mount, it gains <b>Regeneration (4+)</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ],
@@ -1436,13 +1436,7 @@
         "typeId": "1c2a-3d58-9c7c-a174",
         "typeName": "Weapon Enchant",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [
-          {
-            "name": "Weapon Enchant",
-            "$text": "+1 Str, +1 AP, <b>Unholy Appetite</b> and <b>Vampiric (3+)</b>. <br>If the wielder’s model has Height 4 or 5 , the wielder gains <b>Vampiric (5+)</b> instead of <b>Vampiric (3+)</b>.",
-            "typeId": "0817-5783-f763-200f"
-          }
-        ],
+        "characteristics": [{"name": "Weapon Enchant", "$text": "+1 Str, +1 AP, <b>Unholy Appetite</b> and <b>Vampiric (Maximised)</b>.", "typeId": "0817-5783-f763-200f"}],
         "modifiers": [
           {"affects": "self.profiles.Offensive", "field": "12ea-f281-a7e1-3e1f", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
           {
@@ -1503,7 +1497,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "Friendly units within 6\" of the model benefit from <b>Autonomous</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "Friendly units within 8\" of the model benefit from <b>Autonomous</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Unnatural Activity",
@@ -1515,7 +1509,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Friendly units within 6\" of one or more models with <b>Unnatural Activity</b> benefit from +2 Off and +2 Agi.",
+            "$text": "Friendly units within 8\" of one or more models with <b>Unnatural Activity</b> benefit from +2 Off and +2 Agi.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1530,7 +1524,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "At the end of each Melee Phase, check and resolve the following effects for all models with <b>Vampiric</b>: <br>&nbsp;&nbsp;&bull; <b>Character (or Attachable Model)</b>: if at least one attack with <b>Vampiric</b> made by the Character (or Attachable Model) caused any HP loss against enemy units, the model with Vampiric can make a single <b>Vampiric</b> roll. <br> If successful, the model <b>Recovers</b> a single HP. <br>&nbsp;&nbsp;&bull; <b>Rank-and-File model</b>: if at least one attack with <b>Vampiric</b> made by a Rank-and-File model in the unit caused any HP loss against enemy units, the unit can make a single <b>Vampiric</b> roll. <br>If successful, the units Rank-and-File Health Pool <b>Raises</b> a single HP. A <b>Vampiric</b> roll is successful if the D6 scores X+, where X is the number stated within brackets. If a unit or Character has multiple model parts with this Attack Attribute that each caused a HP loss, use the best value.",
+            "$text": "At the end of each Melee Phase, check and resolve the following effects for all models with <b>Vampiric</b>: <br>&nbsp;&nbsp;&bull; <b>Character (or Attachable Model)</b>: if at least one attack with <b>Vampiric</b> made by the Character (or Attachable Model) caused any HP loss against enemy units, the model with Vampiric can make a single <b>Vampiric</b> roll. <br> If successful, the model <b>Recovers</b> a single HP. <br>&nbsp;&nbsp;&bull; <b>Rank-and-File model</b>: if at least one attack with <b>Vampiric</b> made by a Rank-and-File model in the unit caused any HP loss against enemy units, the unit can make a single <b>Vampiric</b> roll. <br>If successful, the unit’s Rank-and-File Health Pool <b>Raises</b> a single HP. A <b>Vampiric</b> roll is successful if the D6 scores 5+.",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -1545,7 +1539,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer gains <b>Awaken (Bat Swarms, Dire Wolves, Great Bats, Zombies)</b>, <b>Disciplined</b>, <b>Unholy Conduit</b>, and <b>Vampiric (4+)</b>.",
+            "$text": "The bearer gains <b>Awaken (Bat Swarms, Dire Wolves, Great Bats, Zombies)</b>, <b>Disciplined</b>, <b>Unholy Conduit</b>, and <b>Vampiric (Maximised)</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -2410,7 +2404,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Evocation",
@@ -2598,7 +2592,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Occultism",
@@ -4446,7 +4440,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Evocation",
@@ -4652,7 +4646,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                     "entryLinks": [
                       {
                         "name": "Occultism",
@@ -6396,7 +6390,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Evocation",
@@ -6563,7 +6557,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Alchemy",
@@ -6731,7 +6725,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Cosmology",
@@ -8030,7 +8024,7 @@
             "characteristics": [
               {"name": "Att", "$text": "1", "typeId": "7e95-b3fb-a6d6-4cd9"},
               {"name": "Off", "$text": "3", "typeId": "a8e8-7a43-565f-29b5"},
-              {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
+              {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "4", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
               {"name": "Rules", "$text": "Wail of Woe, Grind Attack (D3+1, 4 St, 1 AP, Magical Attacks, Unmodifiable)", "typeId": "b4ba-0abc-3bab-171b"},
@@ -11834,9 +11828,9 @@
             "typeId": "aa48-a922-168f-d5fe",
             "typeName": "Global",
             "characteristics": [
-              {"name": "Adv", "$text": "4", "typeId": "0b36-bfc8-41dc-6db8"},
+              {"name": "Adv", "$text": "0", "typeId": "0b36-bfc8-41dc-6db8"},
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
-              {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
+              {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
@@ -12489,7 +12483,7 @@
             "characteristics": [
               {"name": "Adv", "$text": "8", "typeId": "0b36-bfc8-41dc-6db8"},
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
-              {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
+              {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
@@ -14396,7 +14390,7 @@
             "characteristics": [
               {"name": "Adv", "$text": "8", "typeId": "0b36-bfc8-41dc-6db8"},
               {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
-              {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
+              {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {"name": "Rules", "$text": "Undead, Unstable, Autonomous, Fearless, Vanguard, Swiftstride, Solitary, Light Troops, Unruly", "typeId": "e392-8a7b-7124-ec0d"}
             ]
@@ -15327,7 +15321,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
@@ -15775,7 +15769,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "0", "typeId": "00fe-697b-eb17-c206"},
@@ -15939,7 +15933,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},

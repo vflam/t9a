@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 370,
+    "revision": 371,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -829,7 +829,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "-1. The bearer counts towards Entombed.<br> If taken by a Character, the bearer gains <b>Ambush (Open Terrain)</b>. <br> If taken by a Rank-and-File model, the bearer’s unit gains <b>Ambush (Open Terrain)</b>, and additional models cannot be added to the unit during Army List creation.",
+            "$text": "-1. The bearer counts towards Entombed. <br> If taken by a Character, the bearer gains <b>Ambush (Open Terrain)</b>. <br> If taken by a Rank-and-File model, the bearer’s unit gains <b>Ambush (Open Terrain)</b>, and additional models cannot be added to the unit during Army List creation.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -844,7 +844,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Unless the model has Height 5, or only has model parts with Beast and/or Statue, it gains +1 Arm, Metal Armour, and loses Light Armour (if it has it). <br> A model with Mount cannot benefit from this +1 Arm more than once.<br> If an army includes any model with <b>Barrow Legion</b>, then all models in the Army List <b>must</b> have <b>Barrow Legion</b>.",
+            "$text": "Models without <b>Ghastly Swarm</b> gain +1 Arm, Ghost Step, Metal Armour, and lose Light Armour (if it has it). <br> A model with Mount cannot benefit from this +1 Arm more than once. <br> If an army includes any model with <b>Barrow Legion</b>, then all models in the Army List <b>must</b> have <b>Barrow Legion</b>. <br> A Barrow Legion does not have access to: Shabti, Shabti Archers, Tomb Cataphracts, Battle Sphinx and Dread Sphinx.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -880,7 +880,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The bearer can cast a unique Bound Spell:<br><i>Unfinished Duty</i>: Casting Value (4+), Range 12\", Augment and Aura. Duration: Instant. <br>Choose one of the following effects for each target: [leftmargin=*] <br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> a number of HP equal to its Resurrected value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> a number of HP equal to its Resurrected value.",
+            "$text": "The bearer can cast a unique Bound Spell: <br> <i>Unfinished Duty</i>: Casting Value (4+), Range 12\", Augment and Aura. Duration: Instant. <br>Choose one of the following effects for each target: [leftmargin=*] <br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> a number of HP equal to its Resurrected value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> a number of HP equal to its Resurrected value.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -915,7 +915,7 @@
           {"name": "AP", "$text": "3", "typeId": "bc90-9052-4ad9-d5f7"},
           {
             "name": "Attack Attributes",
-            "$text": "Artillery, Area Attack (2×2), Direct Hit (Multiple Wounds (2)), If this weapon causes any HP loss, the target must immediately take a Panic Test.",
+            "$text": "Artillery, Area Attack (2X3), Direct Hit (Multiple Wounds (2)), If this weapon causes any HP loss, the target must immediately take a Panic Test., Flaming Attacks, Magical Attacks",
             "typeId": "b775-3a93-d8ad-0967"
           }
         ]
@@ -930,7 +930,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Terracotta Army</b>, and a Pharaoh <b>must</b> be the General. <br>Other units in the Army List <b>must</b> be upgraded with <b>Terracotta Army</b>.",
+            "$text": "The model gains <b>Terracotta Army</b>, and a Pharaoh <b>must</b> be the General. <br> Other units in the Army List <b>must</b> be upgraded with <b>Terracotta Army</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -957,7 +957,13 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "Spells cast by this unit gains +12\" Range.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "Spells cast by this unit gain +12\" Range. <br> It cannot cast spells during a player turn where it performed a Move Manoeuvre.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       },
       {
         "name": "Death is only the Beginning",
@@ -981,7 +987,7 @@
         "typeId": "9f1d-8cd5-aa75-60a8",
         "typeName": "Artefact",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "5679-0040-2585-071a"}],
-        "characteristics": [{"name": "Artefact", "$text": "<b>Aegis (5+)</b> and <b>Horror</b>.", "typeId": "d5ea-130f-c160-2568"}]
+        "characteristics": [{"name": "Artefact", "$text": "<b>Magic Resistance (2)</b> and <b>Terror</b>.", "typeId": "d5ea-130f-c160-2568"}]
       },
       {
         "name": "Deathless Noble",
@@ -1071,7 +1077,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model’s Resurrected value is <b>set</b> to 1, and it gains <b>Aegis (3+ against non-Magical Attacks)</b>, <b>Aegis (5+)</b>, <b>Ghost Step</b>, <b>Magical Attacks</b>, <b>Spirit</b>, and loses <b>Hard Target (1)</b> and <b>Skirmisher</b>.<br><i>Cannot be taken with <b>Ambush</b>.<br>Max. 4 models/unit, and Rare.</i>",
+            "$text": "The model’s Resurrected value is <b>set</b> to 1, and it gains <b>Aegis (3+ against non-Magical Attacks)</b>, <b>Aegis (5+)</b>, <b>Ghost Step</b>, <b>Magical Attacks</b>, <b>Spirit</b>, and loses <b>Hard Target (1)</b> and <b>Skirmisher</b>.<br><i>Cannot be taken with <b>Ambush</b>. <br> Max. 4 models/unit, and Rare.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1089,7 +1095,7 @@
           {"name": "Shots", "$text": "1", "typeId": "1de3-fb36-4d10-cc37"},
           {"name": "Str", "$text": "3", "typeId": "5d01-af22-06d7-f739"},
           {"name": "AP", "$text": "10", "typeId": "bc90-9052-4ad9-d5f7"},
-          {"name": "Attack Attributes", "$text": "Area Attack (1×5), Direct Hit (Str 6, Multiple Wounds (D3)), Aspis Arrows", "typeId": "b775-3a93-d8ad-0967"}
+          {"name": "Attack Attributes", "$text": "Area Attack (1x5), Direct Hit (Str 6, Multiple Wounds (D3)), Aspis Arrows", "typeId": "b775-3a93-d8ad-0967"}
         ]
       },
       {
@@ -1102,7 +1108,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "+1 Att, <b>Divine Attacks</b> and <b>Multiple Wounds (2, against Aegis (X+)*)</b>.<br> *<i>Note that the latter also applies towards models with Aegis Saves with conditional applications.</i>",
+            "$text": "+1 Att, <b>Divine Attacks</b> and <b>Multiple Wounds (2, against Aegis (X+)*)</b>. <br> *<i>Note that the latter also applies towards models with Aegis Saves with conditional applications.</i>",
             "typeId": "0817-5783-f763-200f"
           }
         ],
@@ -1181,13 +1187,7 @@
         "typeId": "9f1d-8cd5-aa75-60a8",
         "typeName": "Artefact",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "5679-0040-2585-071a"}],
-        "characteristics": [
-          {
-            "name": "Artefact",
-            "$text": "The wielder gains Hierophant. <br>In addition, the wielder can cast <i>Danse Macabre</i> (Evocation) as a Bound Spell (3+).",
-            "typeId": "d5ea-130f-c160-2568"
-          }
-        ]
+        "characteristics": [{"name": "Artefact", "$text": "The wielder gains Hierophant.", "typeId": "d5ea-130f-c160-2568"}]
       },
       {
         "name": "Legion Charioteers",
@@ -1208,7 +1208,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Barrow Legion</b>, and a Pharaoh <b>must</b> be the General.<br>Other units in the Army List <b>must</b> be upgraded with <b>Barrow Legion</b>.",
+            "$text": "The model gains <b>Barrow Legion</b>, and a Pharaoh <b>must</b> be the General. <br> Other units in the Army List <b>must</b> be upgraded with <b>Barrow Legion</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1284,7 +1284,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains Hierophant and <b>Wizard Apprentice</b> with access to <i>Cosmology</i>, <i>Divination</i>, and <i>Evocation</i>.",
+            "$text": "The model gains Death is only the Beginning and Hierophant. It's a <b>Wizard Conclave</b> (1) selecting from the following Spells: <br>&nbsp;&nbsp;&bull; <i>Ice and Fire</i> <i>(Cosmology)</i><br>&nbsp;&nbsp;&bull; <i>The Stars Align</i> <i>(Divination)</i><br>&nbsp;&nbsp;&bull; <i>Chorus of the Damned</i> <i>(Evocation)</i><br>&nbsp;&nbsp;&bull; <i>Scouring Sands</i> <i>(Hereditary Spell)</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -1342,7 +1342,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: Permanent.<br>During Pre-game Selections, choose a Field, Forest, or Water Terrain, that has not been placed during Pre-game selections: it ceases to be the Terrain Feature it used to be and loses its Terrain Rules. <br> It becomes a Desert Terrain Feature with <b>Dangerous Terrain (6+)</b> for all enemy units.",
+            "$text": "One use only. Duration: Permanent. <br> During Pre-game Selections, choose a Field, Forest, or Water Terrain, that has not been placed during Pre-game selections: it ceases to be the Terrain Feature it used to be and loses its Terrain Rules. <br> It becomes a Desert Terrain Feature with <b>Dangerous Terrain (6+)</b> for all enemy units.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -1366,7 +1366,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "If the Death Cult Hierarch’s chosen Path of Magic is: <br>&nbsp;&nbsp;&bull; Evocation: whenever the model casts a Spell of Type Augment or Universal on a friendly unit, you may activate <b>Death is only the Beginning</b> on any friendly unit within 18\" of the model instead of one of the units the spell was cast on. <br>&nbsp;&nbsp;&bull; Any other Path of Magic: the model knows <i>Whispers of the Veil</i> <i>(Evocation)</i> in addition to its other spells.",
+            "$text": "Whenever the model successfully casts a Spell of Type Augment or Universal on a friendly unit, you may activate <b>Death is only the Beginning</b> on any friendly unit within Range of the spell instead of one of the units the spell was cast on.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1378,7 +1378,7 @@
         "typeId": "5d4b-9a2e-1ee5-66f0",
         "typeName": "Armour Enchant",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "8c28-9fd1-372b-305b"}],
-        "characteristics": [{"name": "Armour Enchant", "$text": "<b>Distracting (1)</b>.", "typeId": "ddfb-d964-d4d4-ca48"}]
+        "characteristics": [{"name": "Armour Enchant", "$text": "<b>Distracting</b>.", "typeId": "ddfb-d964-d4d4-ca48"}]
       },
       {
         "name": "Terracotta Army",
@@ -1390,7 +1390,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Models without Statue have their Rsr <b>set</b> to 1, gain +1 Res, Statue, <b>Ensouled Statue</b>, and lose <b>Dust to Dust</b>.<br> If an army includes any model with <b>Terracotta Army</b>, then all models in the Army List <b>must</b> have <b>Terracotta Army</b>.",
+            "$text": "All models in the army have their Rsr <b>set</b> to 1, gain Statue, +1 Res up to a maximum of Res 6, <b>Ensouled Statue</b>, and lose <b>Dust to Dust</b> and <b>Ambush</b> (if it has it). <br> If an army includes any model with <b>Terracotta Army</b>, then all models in the Army List <b>must</b> have <b>Terracotta Army</b> <br> A Terracotta Army does not have access to: Ambush (from any source), Skeleton Scouts, Great Vultures, Scarab Swarms and Tomb Reapers.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -4838,7 +4838,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Cosmology",
@@ -5005,7 +5005,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Divination",
@@ -5172,7 +5172,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
                 "entryLinks": [
                   {
                     "name": "Evocation",
@@ -12982,7 +12982,7 @@
             "typeName": "Global",
             "characteristics": [
               {"name": "Adv", "$text": "0", "typeId": "0b36-bfc8-41dc-6db8"},
-              {"name": "Mar", "$text": "0", "typeId": "11fe-c01b-c45c-fcf8"},
+              {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
@@ -16197,11 +16197,11 @@
         "constraints": [
           {
             "id": "3af9-3e7c-2163-d9cc",
-            "comment": "Uncommon",
+            "comment": "Rare",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -16224,7 +16224,7 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}],
         "modifiers": [
           {
-            "comment": "Uncommon",
+            "comment": "Rare",
             "field": "3af9-3e7c-2163-d9cc",
             "type": "increment",
             "value": 1,
@@ -16239,7 +16239,7 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 1500
+                "value": 2500
               }
             ]
           },
@@ -20476,10 +20476,10 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "8", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -20805,10 +20805,10 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "8", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -21977,7 +21977,7 @@
               {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -23329,7 +23329,7 @@
             "typeId": "462e-145c-42af-7edc",
             "typeName": "Offensive",
             "characteristics": [
-              {"name": "Att", "$text": "4", "typeId": "7e95-b3fb-a6d6-4cd9"},
+              {"name": "Att", "$text": "5", "typeId": "7e95-b3fb-a6d6-4cd9"},
               {"name": "Off", "$text": "4", "typeId": "a8e8-7a43-565f-29b5"},
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
@@ -24342,9 +24342,9 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
-              {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
-              {"name": "Res", "$text": "8", "typeId": "29f8-d428-4518-3108"},
+              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
+              {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "Eternal Guardian", "typeId": "d032-8573-dd82-d2a7"}
@@ -24357,7 +24357,7 @@
             "typeId": "462e-145c-42af-7edc",
             "typeName": "Offensive",
             "characteristics": [
-              {"name": "Att", "$text": "5", "typeId": "7e95-b3fb-a6d6-4cd9"},
+              {"name": "Att", "$text": "4", "typeId": "7e95-b3fb-a6d6-4cd9"},
               {"name": "Off", "$text": "4", "typeId": "a8e8-7a43-565f-29b5"},
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
