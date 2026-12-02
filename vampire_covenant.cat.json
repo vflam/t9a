@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 438,
+    "revision": 439,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -928,7 +928,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "When the model part allocates Attacks in Melee, it choose to exchange all of its Standard Melee Attacks for a<br> <b>Grind Attack (HP*, Str 10, AP 10, Magical Attacks, Psychic Attacks, and Unmodifiable)</b> <br> *The number of hits is equal to the model's current number of HP",
+            "$text": "When the model part allocates Attacks in Melee, it <b>may</b> choose to exchange all of its Standard Melee Attacks for a<br> <b>Grind Attack (HP*, Str 10, AP 10, Magical Attacks, Psychic Attacks, and Unmodifiable)</b> <br> *The number of hits is equal to the model's current number of HP",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -940,7 +940,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "The Def and Off of Rank-and-File models in the bearer's unit are to 6.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "The Def and Off of Rank-and-File models in the bearer's unit are <b>set</b> to 6.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Crimson Rage",
@@ -975,7 +975,11 @@
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
         "characteristics": [
-          {"name": "Abilities", "$text": "The bearer's Melee Attacks ignore <b>Parry</b>, and re-roll to-hit and to-wound rolls of '1'.", "typeId": "5480-0139-15c8-4fe4"}
+          {
+            "name": "Abilities",
+            "$text": "The bearer's Melee Attacks ignore <b>Parry</b>, and <b>must</b> re-roll to-hit and to-wound rolls of '1'.",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
         ]
       },
       {
@@ -1034,7 +1038,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Fly</b> and <b>Swiftstride</b>. <br>If without Mount it also its Cha and Mob to 9\".",
+            "$text": "The model gains <b>Fly</b> and <b>Swiftstride</b>. <br>If without Mount it also <b>set</b> its Cha and Mob to 9\".",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1112,7 +1116,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer's Arm is to 6+ and loses Metal Armour. <br>If the model is of Height 1-4, it also gains <b>Distracting</b>.",
+            "$text": "The bearer's Arm is <b>set</b> to 6+ and loses Metal Armour. <br>If the model is of Height 1-4, it also gains <b>Distracting</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ],
@@ -1271,7 +1275,13 @@
         "typeId": "1c2a-3d58-9c7c-a174",
         "typeName": "Weapon Enchant",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [{"name": "Weapon Enchant", "$text": "Str to 10, AP to 10, <b>Divine Attacks</b> and <b>Psychic Attacks</b>.", "typeId": "0817-5783-f763-200f"}],
+        "characteristics": [
+          {
+            "name": "Weapon Enchant",
+            "$text": "Str <b>set</b> to 10, AP <b>set</b> to 10, <b>Divine Attacks</b> and <b>Psychic Attacks</b>.",
+            "typeId": "0817-5783-f763-200f"
+          }
+        ],
         "modifiers": [
           {"affects": "self.profiles.Offensive", "field": "12ea-f281-a7e1-3e1f", "position": "1", "scope": "non-upgrade-entry-self", "type": "ceil", "value": 10},
           {
@@ -1370,7 +1380,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer's Arm is to 0, its HP are to 4, it gains <b>First Strike (Hatred)</b> and loses Metal Armour. <br>If it is without Mount, it gains <b>Regeneration (4+)</b>.",
+            "$text": "The bearer's Arm is <b>set</b> to 0, its HP are <b>set</b> to 4, it gains <b>First Strike (Hatred)</b> and loses Metal Armour. <br>If it is without Mount, it gains <b>Regeneration (4+)</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ],
