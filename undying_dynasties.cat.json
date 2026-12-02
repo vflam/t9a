@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 377,
+    "revision": 378,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2697,7 +2697,7 @@
                     "name": "Barrow Legion",
                     "id": "c14f-b218-1c5f-1d96",
                     "collective": true,
-                    "comment": "alias: Barrow Legion on Sha Guardian\nrestriction: all models in the army must be upgraded with the same option, and a Pharaoh must be the army General",
+                    "comment": "restriction: without Sha Guardian; all models in the army must be upgraded with the same option, and a Pharaoh must be the army General",
                     "hidden": false,
                     "import": true,
                     "sortIndex": 1,
@@ -3097,10 +3097,9 @@
                         ]
                       },
                       {
-                        "comment": "Barrow Legion on Sha Guardian",
-                        "field": "ea90-6996-33df-993c",
+                        "field": "hidden",
                         "type": "set",
-                        "value": 45,
+                        "value": true,
                         "conditions": [
                           {
                             "childId": "c040-5f96-22c3-6863",
@@ -3114,11 +3113,416 @@
                             "value": 1
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Barrow Legion on Sha Guardian",
+                    "id": "107b-968e-7ae3-8618",
+                    "collective": true,
+                    "comment": "restriction: Sha Guardian only; all models in the army must be upgraded with the same option, and a Pharaoh must be the army General",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {"name": "Barrow Legion", "id": "3318-92a0-a853-1a0e", "hidden": true, "primary": false, "targetId": "ce1a-c963-4fa2-6515"},
+                      {"name": "⟨loses:undergroundambush⟩", "id": "dfef-393c-66a9-b9af", "hidden": true, "primary": false, "targetId": "eff8-b58f-9b14-4410"},
+                      {"name": "⟨loses:scout⟩", "id": "53eb-33c0-9253-4cd4", "hidden": true, "primary": false, "targetId": "f909-ea66-100e-2da0"},
+                      {"name": "⟨loses:lighttroops⟩", "id": "3bd0-3d09-b348-2a6f", "hidden": true, "primary": false, "targetId": "8e83-bdcc-b7ef-6994"}
+                    ],
+                    "constraints": [
+                      {
+                        "id": "0bbb-7286-edf9-58a7",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
                       },
                       {
-                        "field": "name",
+                        "id": "f887-4220-5303-0efd",
+                        "childId": "55fa-a36d-9e56-1ea5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
+                    "infoLinks": [{"name": "Barrow Legion", "id": "b7e0-508d-eb9a-429a", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "modifiers": [
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": ", Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": ", Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Scout, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Scout, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": ", Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": ", Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Scout, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Scout, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": ", Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": ", Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Scout, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Scout, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": ", Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": ", Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Light Troops, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Light Troops, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": ", Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": ", Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Light Troops, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Light Troops, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": ", Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": ", Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Light Troops, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Light Troops, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "field": "f887-4220-5303-0efd",
                         "type": "set",
-                        "value": "Barrow Legion on Sha Guardian",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "childId": "107b-968e-7ae3-8618",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "atMost",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
                         "conditions": [
                           {
                             "childId": "c040-5f96-22c3-6863",
@@ -3128,8 +3532,8 @@
                             "percentValue": false,
                             "scope": "root-entry-self",
                             "shared": true,
-                            "type": "atLeast",
-                            "value": 1
+                            "type": "atMost",
+                            "value": 0
                           }
                         ]
                       }
@@ -4527,7 +4931,7 @@
                     "name": "Barrow Legion",
                     "id": "b99f-b654-fd15-af42",
                     "collective": true,
-                    "comment": "alias: Barrow Legion on Sha Guardian\nrestriction: all models in the army must be upgraded with the same option, and a Pharaoh must be the army General",
+                    "comment": "restriction: without Sha Guardian; all models in the army must be upgraded with the same option, and a Pharaoh must be the army General",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -4926,10 +5330,9 @@
                         ]
                       },
                       {
-                        "comment": "Barrow Legion on Sha Guardian",
-                        "field": "ea90-6996-33df-993c",
+                        "field": "hidden",
                         "type": "set",
-                        "value": 55,
+                        "value": true,
                         "conditions": [
                           {
                             "childId": "c040-5f96-22c3-6863",
@@ -4943,11 +5346,416 @@
                             "value": 1
                           }
                         ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Barrow Legion on Sha Guardian",
+                    "id": "2d9f-bf7e-daaa-cf28",
+                    "collective": true,
+                    "comment": "restriction: Sha Guardian only; all models in the army must be upgraded with the same option, and a Pharaoh must be the army General",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {"name": "Barrow Legion", "id": "e1b7-4bd3-6d60-ec75", "hidden": true, "primary": false, "targetId": "ce1a-c963-4fa2-6515"},
+                      {"name": "⟨loses:undergroundambush⟩", "id": "3524-4caf-2f7b-5e74", "hidden": true, "primary": false, "targetId": "eff8-b58f-9b14-4410"},
+                      {"name": "⟨loses:scout⟩", "id": "f6ba-e53f-655b-2514", "hidden": true, "primary": false, "targetId": "f909-ea66-100e-2da0"},
+                      {"name": "⟨loses:lighttroops⟩", "id": "c4ba-f57e-4183-8fde", "hidden": true, "primary": false, "targetId": "8e83-bdcc-b7ef-6994"}
+                    ],
+                    "constraints": [
+                      {
+                        "id": "8061-9f78-ac32-2074",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
                       },
                       {
-                        "field": "name",
+                        "id": "cf5a-1b0d-100c-a3d3",
+                        "childId": "55fa-a36d-9e56-1ea5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
+                    "infoLinks": [{"name": "Barrow Legion", "id": "c99a-0afa-9023-b26b", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "modifiers": [
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": ", Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": ", Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Scout, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Scout, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Scout",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": ", Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": ", Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Scout, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Scout, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Scout",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": ", Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": ", Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Scout, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Scout, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Scout",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": ", Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": ", Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Light Troops, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Light Troops, ",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Global",
+                        "arg": "Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Global",
+                        "arg": "Light Troops",
+                        "field": "e392-8a7b-7124-ec0d",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": ", Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": ", Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Light Troops, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Light Troops, ",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Offensive",
+                        "arg": "Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Offensive",
+                        "arg": "Light Troops",
+                        "field": "b4ba-0abc-3bab-171b",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": ", Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": ", Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "1",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Light Troops, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Light Troops, ",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "2",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "affects": "self.profiles.Defensive",
+                        "arg": "Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": ""
+                      },
+                      {
+                        "affects": "entries.recursive.profiles.Defensive",
+                        "arg": "Light Troops",
+                        "field": "d032-8573-dd82-d2a7",
+                        "position": "3",
+                        "scope": "non-upgrade-entry-self",
+                        "type": "replace",
+                        "value": "",
+                        "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                      },
+                      {
+                        "field": "cf5a-1b0d-100c-a3d3",
                         "type": "set",
-                        "value": "Barrow Legion on Sha Guardian",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "childId": "2d9f-bf7e-daaa-cf28",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "root-entry-self",
+                            "shared": true,
+                            "type": "atMost",
+                            "value": 0
+                          }
+                        ]
+                      },
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
                         "conditions": [
                           {
                             "childId": "c040-5f96-22c3-6863",
@@ -4957,8 +5765,8 @@
                             "percentValue": false,
                             "scope": "root-entry-self",
                             "shared": true,
-                            "type": "atLeast",
-                            "value": 1
+                            "type": "atMost",
+                            "value": 0
                           }
                         ]
                       }
@@ -13257,19 +14065,69 @@
         ],
         "selectionEntryGroups": [
           {
-            "name": "Command Group",
-            "id": "ae8b-dc24-072b-6df8",
+            "name": "Options",
+            "id": "f6a7-c793-c1db-4212",
             "collective": true,
+            "defaultSelectionEntryId": "ed16-3795-cc5c-d0d5",
             "hidden": false,
-            "sortIndex": 2,
+            "sortIndex": 1,
+            "constraints": [
+              {
+                "id": "dc9d-1bf4-cc93-4961",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "b913-6d8b-8d09-f75e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
             "selectionEntries": [
+              {
+                "name": "Light Troops",
+                "id": "ed16-3795-cc5c-d0d5",
+                "collective": true,
+                "comment": "the Light Troops rule is on the Skeleton Chariot model; Musician and Standard Bearer removes it",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "d3af-8d80-7543-f2e3",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}]
+              },
               {
                 "name": "Musician and Standard Bearer",
                 "id": "5dbd-507c-0343-fea2",
                 "collective": true,
                 "comment": "alias: Standard Bearer",
                 "hidden": false,
-                "sortIndex": 1,
+                "import": true,
+                "sortIndex": 2,
                 "type": "upgrade",
                 "associations": [
                   {
@@ -13304,6 +14162,7 @@
                     "collapsible": true,
                     "collective": true,
                     "hidden": false,
+                    "import": true,
                     "sortIndex": 1,
                     "targetId": "aa81-0100-74dc-1637",
                     "type": "selectionEntryGroup",
