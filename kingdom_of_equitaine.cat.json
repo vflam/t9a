@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 508,
+    "revision": 509,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2464,7 +2464,7 @@
                 "value": 1
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
             "infoLinks": [{"name": "Breath of the Lady", "id": "d6e3-5390-1db7-bd6d", "hidden": false, "targetId": "c179-c0e3-55d9-7f87", "type": "profile"}]
           }
         ],
@@ -5840,6 +5840,52 @@
             ]
           }
         ],
+        "selectionEntries": [
+          {
+            "name": "Breath of the Lady",
+            "id": "1ded-5ab5-2f99-e37c",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "1027-2663-6af5-fd86",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+            "infoLinks": [{"name": "Breath of the Lady", "id": "4c36-27e7-6c87-1765", "hidden": false, "targetId": "c179-c0e3-55d9-7f87", "type": "profile"}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6c7e-be70-e418-112c",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "root-entry-self",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntryGroups": [
           {
             "name": "Leadership",
@@ -6978,9 +7024,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Attached",
+                "name": "Assigned",
                 "id": "945f-7c3b-78d1-e3aa",
                 "collective": true,
+                "comment": "alias: Attached",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -6998,7 +7045,7 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [{"name": "Attached", "id": "1269-c2e0-18b0-efc8", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}]
+                "infoLinks": [{"name": "Assigned", "id": "1269-c2e0-18b0-efc8", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}]
               },
               {
                 "name": "Sainted",
@@ -10010,10 +10057,10 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Crossbows (3+) and Vanguard",
+                    "name": "Crossbow (3+) and Vanguard",
                     "id": "9a78-d9f1-3b0d-8b13",
                     "collective": true,
-                    "comment": "alias: Throwing Weapons (5+) and Vanguard",
+                    "comment": "alias: Crossbows (3+) and Vanguard",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -10030,7 +10077,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 2}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 2}],
                     "infoLinks": [
                       {
                         "name": "Crossbow",
@@ -12325,7 +12372,7 @@
         "infoLinks": [
           {"name": "War Platform", "id": "5f4d-528b-590e-a1d4", "hidden": false, "targetId": "f9e1-d88c-db1e-983d", "type": "profile"},
           {"name": "Sacred Relic", "id": "ccd6-67f3-852c-8d06", "hidden": false, "targetId": "1e4c-baab-c97b-de01", "type": "profile"},
-          {"name": "Attached", "id": "2613-ddc3-43b3-219d", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
+          {"name": "Assigned", "id": "2613-ddc3-43b3-219d", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {
             "name": "Exclusive",
             "id": "8d9f-1834-8465-165d",
@@ -12390,7 +12437,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "War Platform, Sacred Relic, Attached, Exclusive (Lowborn Levies, Men-at-Arms), Fearless", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "War Platform, Sacred Relic, Assigned, Exclusive (Lowborn Levies, Men-at-Arms), Fearless", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -12791,7 +12838,15 @@
                 "modifiers": [{"field": "name", "type": "set", "value": "Hard Target (1)"}]
               },
               {"name": "Shield", "id": "527a-7839-729e-dd31", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
-              {"name": "Hand Weapon", "id": "104e-963b-ca38-de37", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "104e-963b-ca38-de37", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {
+                "name": "Extra Support",
+                "id": "1d99-04dd-d1da-c1ef",
+                "hidden": false,
+                "targetId": "b810-a004-1c7e-66e2",
+                "type": "profile",
+                "modifiers": [{"field": "name", "type": "set", "value": "Extra Support (3)"}]
+              }
             ],
             "profiles": [
               {
@@ -12805,7 +12860,7 @@
                   {"name": "Mar", "$text": "10", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Fly, Light Troops, Skirmisher, Vanguard, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Fly, Light Troops, Skirmisher, Vanguard, Swiftstride, Extra Support (3)", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -12835,7 +12890,7 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Devastating Charge (1 At, Extra Support (3))", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Devastating Charge (1 At)", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Human, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -12882,7 +12937,7 @@
                     "targetId": "e052-9518-2b65-26d1",
                     "type": "profile",
                     "modifiers": [
-                      {"field": "name", "type": "set", "value": "Devastating Charge (1 At, Extra Support (3))"},
+                      {"field": "name", "type": "set", "value": "Devastating Charge (1 At)"},
                       {
                         "affects": "self.profiles.0bf3-2a47-3cec-c83d",
                         "comment": "<conditional> Charging (Devastating Charge)",
@@ -13208,7 +13263,8 @@
               {"name": "Swiftstride", "id": "3e8a-daa2-e45d-a096", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Commonfolk", "id": "6ea0-1d51-e12a-bab7", "hidden": false, "targetId": "0d5f-ab4a-755d-8518", "type": "profile"},
               {"name": "Light Lance", "id": "eb46-554f-423a-0c00", "hidden": false, "targetId": "78bf-1cd9-b47f-43d7", "type": "profile"},
-              {"name": "Hand Weapon", "id": "67f7-5c2a-fb75-5696", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "67f7-5c2a-fb75-5696", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Rally and Shoot", "id": "938e-38a5-7141-1a17", "hidden": false, "targetId": "881a-5cd3-a27a-1e35", "type": "profile"}
             ],
             "profiles": [
               {
@@ -13222,7 +13278,7 @@
                   {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Feigned Flight, Vanguard, Light Troops, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Feigned Flight, Vanguard, Light Troops, Swiftstride, Rally and Shoot", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -13379,7 +13435,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
                     "infoLinks": [
                       {
                         "name": "Cavalry Bow",
@@ -13919,14 +13975,23 @@
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
                 "infoLinks": [{"name": "Champion of the Green Knight", "id": "ed6a-281a-7cc5-87bf", "hidden": false, "targetId": "6091-5190-5bab-562f", "type": "profile"}]
-              },
+              }
+            ]
+          },
+          {
+            "name": "Additional Options",
+            "id": "5394-cf33-6c0d-2a9c",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 3,
+            "selectionEntries": [
               {
                 "name": "The Fated Hour",
                 "id": "b001-de53-61da-7f6e",
                 "collective": true,
                 "hidden": false,
                 "import": true,
-                "sortIndex": 4,
+                "sortIndex": 1,
                 "type": "upgrade",
                 "constraints": [
                   {
@@ -14096,7 +14161,7 @@
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
                   {
                     "name": "Rules",
-                    "$text": "Scout, Fearless, Ghost Step, Solitary, Supernal, Skirmisher, Light Troops, Unruly, Flickering Lights, Afflict (-1 AP)",
+                    "$text": "Scout, Fearless, Ghost Step, Solitary, Supernal, Skirmisher, Light Troops, Unruly, Flickering Lights, Afflict (-1 AP), Extra Support (3)",
                     "typeId": "e392-8a7b-7124-ec0d"
                   }
                 ]
@@ -14128,7 +14193,7 @@
                   {"name": "Str", "$text": "2", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Magical Attacks, Extra Support (3)", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Fey", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -14756,6 +14821,30 @@
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                         "infoLinks": [{"name": "Predator's Instinct", "id": "51a7-7f2c-2724-d9c3", "hidden": false, "targetId": "366c-601e-25f2-f739", "type": "profile"}]
+                      },
+                      {
+                        "name": "Breath of the Lady",
+                        "id": "74c6-e3ed-da2d-e392",
+                        "collective": true,
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 2,
+                        "type": "upgrade",
+                        "constraints": [
+                          {
+                            "id": "d011-3263-affd-26e1",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                        "infoLinks": [{"name": "Breath of the Lady", "id": "db14-e70d-1549-49c0", "hidden": false, "targetId": "c179-c0e3-55d9-7f87", "type": "profile"}]
                       }
                     ]
                   }
@@ -14867,15 +14956,16 @@
                         "infoLinks": [{"name": "Stone Skin", "id": "6cee-82f5-ca87-4967", "hidden": false, "targetId": "83f3-b060-1add-20ad", "type": "profile"}]
                       },
                       {
-                        "name": "Mind Fog",
-                        "id": "0c8f-0202-9913-b14c",
+                        "name": "Fate's Judgement",
+                        "id": "8ec1-b4e6-ddae-a6c7",
                         "collective": true,
                         "hidden": false,
+                        "import": true,
                         "sortIndex": 3,
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "5b2f-9f07-1f32-5c27",
+                            "id": "6a6a-1f7e-1371-c9aa",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -14887,18 +14977,19 @@
                           }
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [{"name": "Mind Fog", "id": "0b31-df5f-0cec-7696", "hidden": false, "targetId": "63b8-33e1-ce14-4f9f", "type": "profile"}]
+                        "infoLinks": [{"name": "Fate's Judgement", "id": "f082-2c05-aa75-16bb", "hidden": false, "targetId": "dc46-4da0-3441-90aa", "type": "profile"}]
                       },
                       {
-                        "name": "Shrouded Steps",
-                        "id": "04c1-e35e-a04c-df32",
+                        "name": "Breath of the Lady",
+                        "id": "bcf7-fe40-deeb-c8bf",
                         "collective": true,
                         "hidden": false,
+                        "import": true,
                         "sortIndex": 4,
                         "type": "upgrade",
                         "constraints": [
                           {
-                            "id": "6457-4ace-c342-7cf2",
+                            "id": "7039-b3ba-ea25-aca2",
                             "field": "selections",
                             "includeChildForces": false,
                             "includeChildSelections": false,
@@ -14910,7 +15001,7 @@
                           }
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [{"name": "Shrouded Steps", "id": "3c35-3511-6178-f41b", "hidden": false, "targetId": "d0fc-27ff-83c4-fc2c", "type": "profile"}]
+                        "infoLinks": [{"name": "Breath of the Lady", "id": "453d-e3f7-cfd7-422e", "hidden": false, "targetId": "c179-c0e3-55d9-7f87", "type": "profile"}]
                       }
                     ]
                   }
@@ -15910,7 +16001,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "infoLinks": [{"name": "Black Knight's Tonic", "id": "1a47-1bf0-61e6-e568", "hidden": false, "targetId": "6972-5f02-2e0b-2803", "type": "profile"}]
       },
       {
@@ -15946,7 +16037,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "infoLinks": [{"name": "Oriflamme", "id": "4934-ea29-ece8-7e1a", "hidden": false, "targetId": "86cf-9e72-3ed8-d184", "type": "profile"}],
         "modifiers": [
           {
@@ -16238,7 +16329,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
         "infoLinks": [{"name": "Tristan's Resolve", "id": "eb53-12de-898b-c636", "hidden": false, "targetId": "18cc-5c6d-255d-1583", "type": "profile"}]
       },
       {
@@ -16275,7 +16366,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
         "infoLinks": [{"name": "Mortal Reminder", "id": "074e-b25f-2aab-b874", "hidden": false, "targetId": "cc3d-146f-8e56-2c6f", "type": "profile"}]
       },
       {
@@ -16349,7 +16440,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
         "infoLinks": [{"name": "Uther's Mettle", "id": "0da2-9a43-dcb6-9866", "hidden": false, "targetId": "a874-7c1e-912f-668f", "type": "profile"}]
       },
       {
@@ -17651,6 +17742,17 @@
             "targetId": "c8e1-723c-c97f-ffd8",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "75a4-c785-aefc-cc4a", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Scroll of Shapeshifting",
+            "id": "08b3-3505-c03e-6853",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 8,
+            "targetId": "de99-1ad7-6a95-412a",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "7ffb-f976-be3d-b3c8", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       },

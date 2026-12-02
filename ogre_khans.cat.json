@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 382,
+    "revision": 383,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1030,61 +1030,6 @@
         ]
       },
       {
-        "name": "Giant See, Giant Do",
-        "id": "4504-77e4-917b-ab76",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "During Build an Army <i>Pregame Planning, 1.B</i> select one of the following Model Rules, and write your choice on the Army List:<br>&nbsp;&nbsp;&bull; First Strike (Fury) <br>&nbsp;&nbsp;&bull; Lethal Strike <br>&nbsp;&nbsp;&bull; Devastating Charge (+1 Str, +1 AP)",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ],
-        "modifiers": [
-          {
-            "affects": "self.profiles.Offensive",
-            "comment": "<conditional> Charging (Devastating Charge)",
-            "field": "12ea-f281-a7e1-3e1f",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 1
-          },
-          {
-            "affects": "entries.recursive.profiles.Offensive",
-            "comment": "<conditional> Charging (Devastating Charge)",
-            "field": "12ea-f281-a7e1-3e1f",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 1,
-            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
-          },
-          {
-            "affects": "self.profiles.Offensive",
-            "comment": "<conditional> Charging (Devastating Charge)",
-            "field": "5b66-2cef-4a23-a567",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 1
-          },
-          {
-            "affects": "entries.recursive.profiles.Offensive",
-            "comment": "<conditional> Charging (Devastating Charge)",
-            "field": "5b66-2cef-4a23-a567",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 1,
-            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
-          }
-        ]
-      },
-      {
         "name": "Godspeaker",
         "id": "1472-cdb5-c745-ee8f",
         "hidden": false,
@@ -1722,6 +1667,15 @@
             "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
+      },
+      {
+        "name": "Back to Work!",
+        "id": "6ab1-520b-a63d-5459",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [{"name": "Rule", "$text": "When within 6\" of a friendly model with Ogre, the unit benefits from <b>Courageous</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       }
     ],
     "sharedSelectionEntries": [
@@ -2760,9 +2714,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Captain and Attached",
+                "name": "Captain and Assigned",
                 "id": "67d2-de65-7228-eb4f",
                 "collective": true,
+                "comment": "alias: Captain and Attached",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -2782,7 +2737,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [
                   {"name": "Captain", "id": "de02-bb4e-14fe-4e0a", "hidden": false, "targetId": "efcc-65b0-f437-50cf", "type": "profile"},
-                  {"name": "Attached", "id": "5587-5a81-dc73-57ae", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
+                  {"name": "Assigned", "id": "5587-5a81-dc73-57ae", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
                 ]
               },
               {
@@ -3676,7 +3631,7 @@
                 "value": 1
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
             "infoLinks": [{"name": "Children of Umi", "id": "6864-b378-f929-3a7c", "hidden": false, "targetId": "d204-c04c-0c0c-3b0e", "type": "profile"}]
           }
         ],
@@ -6092,7 +6047,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 250}],
         "infoLinks": [
-          {"name": "Attached", "id": "484f-c8e3-221b-b401", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
+          {"name": "Assigned", "id": "484f-c8e3-221b-b401", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {"name": "War Platform", "id": "2951-3137-715f-542e", "hidden": false, "targetId": "f9e1-d88c-db1e-983d", "type": "profile"},
           {"name": "Eru's Secret Recipes", "id": "d7f6-c28f-9881-bc85", "hidden": false, "targetId": "6fa0-a130-d271-6d3c", "type": "profile"},
           {"name": "Ghost Pepper", "id": "453e-5625-02bb-263e", "hidden": false, "targetId": "f1d0-6018-8c0d-f75f", "type": "profile"},
@@ -6148,7 +6103,7 @@
               {"name": "Mar", "$text": "6", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "6", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Attached, War Platform, Eru's Secret Recipes, Ghost Pepper, Gone but not Forgotten", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Assigned, War Platform, Eru's Secret Recipes, Ghost Pepper, Gone but not Forgotten", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -7014,7 +6969,7 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "Exclusive (Scraplord)"}]
               },
-              {"name": "Courageous", "id": "8db2-950e-1b71-84f3", "hidden": false, "targetId": "1920-25d1-8372-a182", "type": "profile"},
+              {"name": "Back to Work!", "id": "8db2-950e-1b71-84f3", "hidden": false, "targetId": "6ab1-520b-a63d-5459", "type": "profile"},
               {"name": "Unruly", "id": "316d-0596-9d9c-508e", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
               {"name": "Feigned Flight", "id": "d117-6dd0-79a2-97f4", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
               {"name": "Hit and Run", "id": "a23e-2ad7-a4e4-9afa", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"},
@@ -7032,7 +6987,7 @@
                   {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "6", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Insignificant, Exclusive (Scraplord), Courageous, Unruly, Feigned Flight, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Insignificant, Exclusive (Scraplord), Back to Work!, Unruly, Feigned Flight, Hit and Run", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -7165,7 +7120,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
                     "infoLinks": [{"name": "Spear", "id": "95ba-2cb3-c3e5-6673", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"}]
                   },
                   {
@@ -7797,7 +7752,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
                     "infoLinks": [{"name": "Lethal Strike", "id": "006d-e64e-94d3-9eb6", "hidden": false, "targetId": "b128-d5b9-a024-b424", "type": "profile"}]
                   },
                   {
@@ -7844,7 +7799,56 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
-                    "infoLinks": [{"name": "Devastating Charge", "id": "6368-abed-443f-bcee", "hidden": false, "targetId": "e052-9518-2b65-26d1", "type": "profile"}]
+                    "infoLinks": [
+                      {
+                        "name": "Devastating Charge",
+                        "id": "6368-abed-443f-bcee",
+                        "hidden": false,
+                        "targetId": "e052-9518-2b65-26d1",
+                        "type": "profile",
+                        "modifiers": [
+                          {"field": "name", "type": "set", "value": "Devastating Charge (+1 Str, +1 AP)"},
+                          {
+                            "affects": "self.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "12ea-f281-a7e1-3e1f",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1
+                          },
+                          {
+                            "affects": "entries.recursive.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "12ea-f281-a7e1-3e1f",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1,
+                            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                          },
+                          {
+                            "affects": "self.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "5b66-2cef-4a23-a567",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1
+                          },
+                          {
+                            "affects": "entries.recursive.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "5b66-2cef-4a23-a567",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1,
+                            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "name": "Brace of Ogre Pistols (4+) and Lethal Strike (Shooting)",
@@ -8184,8 +8188,7 @@
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
             "infoLinks": [
               {"name": "Swiftstride", "id": "317b-56a2-ab94-5c10", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-              {"name": "Hand Weapon", "id": "7864-19aa-41cc-a215", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
-              {"name": "Sons of the Avalanche", "id": "ee19-6e6e-4c3b-0593", "hidden": false, "targetId": "dfa0-5ee2-fb68-fec0", "type": "profile"}
+              {"name": "Hand Weapon", "id": "7864-19aa-41cc-a215", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
             ],
             "profiles": [
               {
@@ -8229,7 +8232,7 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Sons of the Avalanche", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Ogre, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -9630,10 +9633,10 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Hunting Spear (3+) and Iron Fist",
+                    "name": "Iron Fist and Hunting Spear (3+)",
                     "id": "fff8-c7ea-9390-69bf",
                     "collective": true,
-                    "comment": "alias: Hunting Spear (4+), Iron Fist and Poison Attacks (Shooting)",
+                    "comment": "alias: Hunting Spear (3+) and Iron Fist",
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
@@ -11445,7 +11448,6 @@
           {"name": "Light Troops", "id": "b5e4-21ef-c8a9-80b3", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {"name": "Terror", "id": "d104-07aa-bc2a-1ca9", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
           {"name": "Solitary", "id": "a60d-c120-1359-0b20", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
-          {"name": "Giant See, Giant Do", "id": "9c82-e731-42fa-b2c4", "hidden": false, "targetId": "4504-77e4-917b-ab76", "type": "profile"},
           {"name": "Rage", "id": "878f-0b1a-bdc9-33cf", "hidden": false, "targetId": "9807-700f-a747-5f7c", "type": "profile"},
           {
             "name": "Stomp Attack",
@@ -11548,7 +11550,7 @@
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
               {"name": "Rules", "$text": "Rage, Stomp Attack (D6), Impact Hits (D3)", "typeId": "b4ba-0abc-3bab-171b"},
-              {"name": "Tags", "$text": "Giant, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
+              {"name": "Tags", "$text": "Giant", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
           {
@@ -11559,7 +11561,7 @@
             "typeName": "Size",
             "characteristics": [
               {"name": "Height", "$text": "5", "typeId": "7606-12ef-d609-88b4"},
-              {"name": "Type", "$text": "Giant,\n\t\tLight Armour", "typeId": "9b0f-0212-9927-48e3"},
+              {"name": "Type", "$text": "Giant", "typeId": "9b0f-0212-9927-48e3"},
               {"name": "Base", "$text": "50×75", "typeId": "a8c6-520e-1327-a8bc"},
               {"name": "Rarity", "$text": "Uncommon", "typeId": "117e-0987-cb97-4ccc"}
             ]
@@ -11807,7 +11809,56 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Devastating Charge", "id": "09ea-a510-4cca-6295", "hidden": false, "targetId": "e052-9518-2b65-26d1", "type": "profile"}]
+                    "infoLinks": [
+                      {
+                        "name": "Devastating Charge",
+                        "id": "09ea-a510-4cca-6295",
+                        "hidden": false,
+                        "targetId": "e052-9518-2b65-26d1",
+                        "type": "profile",
+                        "modifiers": [
+                          {"field": "name", "type": "set", "value": "Devastating Charge (+1 Str, +1 AP)"},
+                          {
+                            "affects": "self.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "12ea-f281-a7e1-3e1f",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1
+                          },
+                          {
+                            "affects": "entries.recursive.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "12ea-f281-a7e1-3e1f",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1,
+                            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                          },
+                          {
+                            "affects": "self.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "5b66-2cef-4a23-a567",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1
+                          },
+                          {
+                            "affects": "entries.recursive.profiles.Offensive",
+                            "comment": "<conditional> Charging (Devastating Charge)",
+                            "field": "5b66-2cef-4a23-a567",
+                            "position": 1,
+                            "scope": "non-upgrade-entry-self",
+                            "type": "increment",
+                            "value": 1,
+                            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -12512,7 +12563,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
         "infoLinks": [{"name": "Trolleater", "id": "411b-2ca6-2974-d3b3", "hidden": false, "targetId": "4c73-2876-87b4-13eb", "type": "profile"}],
         "modifiers": [
           {
@@ -12568,7 +12619,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
         "infoLinks": [{"name": "Godspeaker", "id": "6c7d-3f1a-157e-9191", "hidden": false, "targetId": "1472-cdb5-c745-ee8f", "type": "profile"}],
         "modifiers": [
           {
@@ -12624,7 +12675,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
         "infoLinks": [{"name": "Scraplord", "id": "df44-8bba-fbbe-221a", "hidden": false, "targetId": "0222-7226-ee69-cfb0", "type": "profile"}],
         "modifiers": [
           {
@@ -12680,7 +12731,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "infoLinks": [{"name": "Hoardmaster", "id": "e534-0dd8-b81a-b71c", "hidden": false, "targetId": "4d8f-462e-4bb2-acd6", "type": "profile"}],
         "modifiers": [
           {
@@ -12753,7 +12804,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
         "infoLinks": [{"name": "Headhunter", "id": "5a2c-bf4c-ba9d-6f44", "hidden": false, "targetId": "84bc-98b5-bf7f-6d91", "type": "profile"}]
       },
       {
@@ -12789,7 +12840,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
         "infoLinks": [{"name": "Firebrand", "id": "539b-436f-5e3a-20d8", "hidden": false, "targetId": "daf7-8ecd-1709-2084", "type": "profile"}],
         "modifiers": [
           {
@@ -12899,7 +12950,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
         "infoLinks": [{"name": "Gut Roarer", "id": "7640-d926-0d10-74e8", "hidden": false, "targetId": "8ed7-f98f-0770-34a9", "type": "profile"}],
         "modifiers": [
           {
@@ -12990,7 +13041,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
         "infoLinks": [{"name": "Rottenjaw", "id": "1219-b4d7-eb98-aee7", "hidden": false, "targetId": "ef56-a9de-7e45-1c4e", "type": "profile"}],
         "modifiers": [
           {
@@ -13554,7 +13605,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "infoLinks": [{"name": "Mammoth-Hide Cloak", "id": "ae11-2daa-8e31-37fd", "hidden": false, "targetId": "b950-edb6-e001-26d9", "type": "profile"}],
         "modifiers": [
           {
@@ -13781,7 +13832,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
         "infoLinks": [{"name": "Rampager's Chain", "id": "8375-5b90-ccd7-a2a7", "hidden": false, "targetId": "cc0d-23d1-7844-3ab6", "type": "profile"}]
       }
     ],
@@ -14426,7 +14477,7 @@
             "targetId": "8c1d-c066-4673-d8fd",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "6d3f-a21b-35f7-3063", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 15}]
+            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
           },
           {
             "name": "Potion of Swiftness",
@@ -14437,6 +14488,17 @@
             "targetId": "c8e1-723c-c97f-ffd8",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "4500-1ed1-b38d-0631", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Scroll of Shapeshifting",
+            "id": "863d-f556-99e7-4f9e",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 8,
+            "targetId": "de99-1ad7-6a95-412a",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "a06a-8ecc-e73b-37ce", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       },

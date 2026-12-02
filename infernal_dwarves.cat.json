@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 406,
+    "revision": 407,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2554,13 +2554,14 @@
         "characteristics": [{"name": "Rule", "$text": "The model gains <b>Volcanic Embrace (2 hits)</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
-        "name": "Supreme Overlord",
+        "name": "Fan the Flames",
         "id": "5817-523c-9b43-53fc",
+        "comment": "alias: Supreme Overlord",
         "hidden": false,
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "Rank-and-File models with Dwarf in the model's unit gain <b>Fury</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "Rank-and-File models with Dwarf in the model's unit benefit from <b>Fury</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Lord of Bulls",
@@ -2964,10 +2965,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Light Troops and Supreme Overlord",
+                "name": "Light Troops and Fan the Flames",
                 "id": "9363-2336-b72e-68b2",
                 "collective": true,
-                "comment": "alias: Light Troops",
+                "comment": "alias: Light Troops and Supreme Overlord",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -2987,7 +2988,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [
                   {"name": "Light Troops", "id": "0544-90e7-a2db-4181", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
-                  {"name": "Supreme Overlord", "id": "5012-9d40-b117-09e4", "hidden": false, "targetId": "5817-523c-9b43-53fc", "type": "profile"}
+                  {"name": "Fan the Flames", "id": "5012-9d40-b117-09e4", "hidden": false, "targetId": "5817-523c-9b43-53fc", "type": "profile"}
                 ]
               },
               {
@@ -4011,7 +4012,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
                 "infoLinks": [{"name": "Prophet of Shamut", "id": "84a6-b501-121f-8025", "hidden": false, "targetId": "fb35-6beb-f7cc-b5e8", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
@@ -4768,6 +4769,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Curse of Nezibkesh",
+                "id": "efb4-36fc-3246-05d8",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "acfc-1e59-837c-62af",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "infoLinks": [{"name": "Curse of Nezibkesh", "id": "8c00-6a5e-072b-738e", "hidden": false, "targetId": "f14a-f13a-3882-f41f", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -6096,9 +6123,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Captain and Attached",
+                "name": "Captain and Assigned",
                 "id": "6b76-42f8-dd1e-175f",
                 "collective": true,
+                "comment": "alias: Captain and Attached",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -6119,7 +6147,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [
                   {"name": "Captain", "id": "3fee-f3b2-13c0-48a2", "hidden": false, "targetId": "efcc-65b0-f437-50cf", "type": "profile"},
-                  {"name": "Attached", "id": "8ca8-4123-1ada-c900", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
+                  {"name": "Assigned", "id": "8ca8-4123-1ada-c900", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
                 ]
               },
               {
@@ -10043,23 +10071,23 @@
             ],
             "selectionEntryGroups": [
               {
-                "name": "Weapons",
+                "name": "Options",
                 "id": "1835-8e2c-6891-697e",
                 "collective": true,
                 "hidden": false,
                 "sortIndex": 1,
                 "selectionEntries": [
                   {
-                    "name": "Blunderbuss (5+)",
-                    "id": "16a7-aa15-5a15-4646",
+                    "name": "Shield",
+                    "id": "b4cb-d260-b046-3292",
                     "collective": true,
                     "hidden": false,
+                    "import": true,
                     "sortIndex": 1,
                     "type": "upgrade",
-                    "categoryLinks": [{"name": "Blunderbuss", "id": "4d68-a1e1-cad0-9a44", "hidden": true, "primary": false, "targetId": "98c5-a3b6-2183-3fba"}],
                     "constraints": [
                       {
-                        "id": "f1d4-7fe3-fde2-16b1",
+                        "id": "7c65-ab7f-ba23-cc98",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -10070,17 +10098,8 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}, {"name": "Black Powder", "typeId": "1bd0-da8e-8993-9602", "value": 1}],
-                    "infoLinks": [
-                      {
-                        "name": "Blunderbuss",
-                        "id": "0605-207a-3211-0bd1",
-                        "hidden": false,
-                        "targetId": "4d5b-907b-00b1-3a4c",
-                        "type": "profile",
-                        "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "5+"}]
-                      }
-                    ]
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
+                    "infoLinks": [{"name": "Shield", "id": "70a5-17db-7058-cb04", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
                   }
                 ]
               },
@@ -10088,7 +10107,7 @@
                 "name": "Equipment",
                 "id": "aa49-b13b-47b9-1d1f",
                 "collective": true,
-                "defaultSelectionEntryId": "b4cb-d260-b046-3292",
+                "defaultSelectionEntryId": "cf0b-ef77-0444-e364",
                 "hidden": false,
                 "sortIndex": 2,
                 "constraints": [
@@ -10145,16 +10164,17 @@
                     ]
                   },
                   {
-                    "name": "Shield",
-                    "id": "b4cb-d260-b046-3292",
+                    "name": "Blunderbuss (5+)",
+                    "id": "16a7-aa15-5a15-4646",
                     "collective": true,
                     "hidden": false,
                     "import": true,
                     "sortIndex": 2,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "Blunderbuss", "id": "4d68-a1e1-cad0-9a44", "hidden": true, "primary": false, "targetId": "98c5-a3b6-2183-3fba"}],
                     "constraints": [
                       {
-                        "id": "7c65-ab7f-ba23-cc98",
+                        "id": "f1d4-7fe3-fde2-16b1",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -10165,8 +10185,17 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
-                    "infoLinks": [{"name": "Shield", "id": "70a5-17db-7058-cb04", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}, {"name": "Black Powder", "typeId": "1bd0-da8e-8993-9602", "value": 1}],
+                    "infoLinks": [
+                      {
+                        "name": "Blunderbuss",
+                        "id": "0605-207a-3211-0bd1",
+                        "hidden": false,
+                        "targetId": "4d5b-907b-00b1-3a4c",
+                        "type": "profile",
+                        "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "5+"}]
+                      }
+                    ]
                   }
                 ]
               }
@@ -11661,7 +11690,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
                     "infoLinks": [{"name": "Great Weapon", "id": "fae7-6bad-f2c9-ee0d", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"}]
                   },
                   {
@@ -14032,7 +14061,7 @@
                       {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                       {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
                       {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
-                      {"name": "Tags", "$text": "Mount", "typeId": "6079-9ce5-90ed-8c32"}
+                      {"name": "Tags", "$text": "Mount, Beast", "typeId": "6079-9ce5-90ed-8c32"}
                     ]
                   },
                   {
@@ -14170,7 +14199,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 300}],
         "infoLinks": [
-          {"name": "Attached", "id": "90ea-f6c2-0da4-e501", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
+          {"name": "Assigned", "id": "90ea-f6c2-0da4-e501", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {"name": "Terror", "id": "11f4-d725-82a7-8d74", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
           {
             "name": "Commanding Presence",
@@ -14247,7 +14276,7 @@
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Attached, Terror, Commanding Presence (12”, Insignificant), Firing Platform, Strider (Wall), War Platform",
+                "$text": "Assigned, Terror, Commanding Presence (12”, Insignificant), Firing Platform, Strider (Wall), War Platform",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -14627,7 +14656,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 210}],
         "infoLinks": [
-          {"name": "Attached", "id": "a5e8-d42e-459b-a149", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
+          {"name": "Assigned", "id": "a5e8-d42e-459b-a149", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {
             "name": "Commanding Presence",
             "id": "83fd-963d-0199-3c1e",
@@ -14820,7 +14849,7 @@
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Attached, Commanding Presence (6”, Insignificant), Exclusive (Citadel Guard, Immortals, Infernal Warriors), War Platform",
+                "$text": "Assigned, Commanding Presence (6”, Insignificant), Exclusive (Citadel Guard, Immortals, Infernal Warriors), War Platform",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -15435,7 +15464,7 @@
             "targetId": "e052-9518-2b65-26d1",
             "type": "profile",
             "modifiers": [
-              {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP, 10 Ag)"},
+              {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP)"},
               {
                 "affects": "self.profiles.Offensive",
                 "comment": "<conditional> Charging (Devastating Charge)",
@@ -15472,25 +15501,6 @@
                 "scope": "non-upgrade-entry-self",
                 "type": "increment",
                 "value": 1,
-                "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
-              },
-              {
-                "affects": "self.profiles.Offensive",
-                "comment": "<conditional> Charging (Devastating Charge)",
-                "field": "7a92-d09f-2671-cf10",
-                "position": "1",
-                "scope": "non-upgrade-entry-self",
-                "type": "increment",
-                "value": 10
-              },
-              {
-                "affects": "entries.recursive.profiles.Offensive",
-                "comment": "<conditional> Charging (Devastating Charge)",
-                "field": "7a92-d09f-2671-cf10",
-                "position": "1",
-                "scope": "non-upgrade-entry-self",
-                "type": "increment",
-                "value": 10,
                 "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
               }
             ]
@@ -15505,7 +15515,15 @@
           },
           {"name": "Innate Weapons", "id": "ce95-ee47-bddc-b3b1", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
           {"name": "Courageous", "id": "3194-eafc-b9e0-df78", "hidden": false, "targetId": "1920-25d1-8372-a182", "type": "profile"},
-          {"name": "Quick to Fire", "id": "5028-54e6-3817-035c", "hidden": false, "targetId": "2345-dbae-7e58-bba2", "type": "profile"}
+          {"name": "Quick to Fire", "id": "5028-54e6-3817-035c", "hidden": false, "targetId": "2345-dbae-7e58-bba2", "type": "profile"},
+          {
+            "name": "Impact Hits",
+            "id": "5fe4-82cd-bcb1-b119",
+            "hidden": false,
+            "targetId": "dea2-4563-ee71-4004",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (3D3)"}]
+          }
         ],
         "modifiers": [
           {
@@ -15701,7 +15719,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Devastating Charge (1 St, 1 AP, 10 Ag), Grind Attack (3D3), Quick to Fire", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Devastating Charge (1 St, 1 AP), Grind Attack (3D3), Impact Hits (3D3), Quick to Fire", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Construct, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -16997,7 +17015,7 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
         "infoLinks": [
           {"name": "Terror", "id": "2597-5668-65d4-9d12", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
-          {"name": "Attached", "id": "6682-c362-c553-2d4d", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
+          {"name": "Assigned", "id": "6682-c362-c553-2d4d", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {
             "name": "Commanding Presence",
             "id": "2693-f458-55cf-d527",
@@ -17107,7 +17125,7 @@
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Terror, Attached, Commanding Presence (12”, Insignificant), Firing Platform, Strider (Wall), War Platform",
+                "$text": "Terror, Assigned, Commanding Presence (12”, Insignificant), Firing Platform, Strider (Wall), War Platform",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -17519,7 +17537,8 @@
           },
           {"name": "Disciplined", "id": "319f-35f1-f8ca-69ce", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
           {"name": "Vassal Governor", "id": "7383-30ef-2c1f-1f5e", "hidden": false, "targetId": "334d-43e5-3b07-4db5", "type": "profile"},
-          {"name": "Innate Weapons", "id": "a907-0e1e-cb86-2d3c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "a907-0e1e-cb86-2d3c", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Light Troops", "id": "cc08-e2f2-bd03-3cf9", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -17556,7 +17575,7 @@
               {"name": "Mar", "$text": "4", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "C", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Commanding Presence (12”, Insignificant), Disciplined, Vassal Governor", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Commanding Presence (12”, Insignificant), Disciplined, Vassal Governor, Light Troops", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -17707,7 +17726,7 @@
               {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
               {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
-              {"name": "Tags", "$text": "Mount", "typeId": "6079-9ce5-90ed-8c32"}
+              {"name": "Tags", "$text": "Mount, Beast", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
           {
@@ -17718,7 +17737,7 @@
             "typeName": "Size",
             "characteristics": [
               {"name": "Height", "$text": "2", "typeId": "7606-12ef-d609-88b4"},
-              {"name": "Type", "$text": "Mount", "typeId": "9b0f-0212-9927-48e3"},
+              {"name": "Type", "$text": "Mount,\n\t\tBeast", "typeId": "9b0f-0212-9927-48e3"},
               {"name": "Base", "$text": "25×50", "typeId": "a8c6-520e-1327-a8bc"},
               {"name": "Rarity", "$text": "Uncommon", "typeId": "117e-0987-cb97-4ccc"}
             ]
@@ -18181,7 +18200,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
         "infoLinks": [{"name": "Kadim Binding", "id": "c0ff-c175-94f5-7b30", "hidden": false, "targetId": "2c65-1573-4b17-90da", "type": "profile"}],
         "modifiers": [
           {
@@ -18511,7 +18530,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
         "infoLinks": [{"name": "Breath of the Brass Bull", "id": "10c6-d3dd-403f-97df", "hidden": false, "targetId": "ade1-94e2-a572-1319", "type": "profile"}],
         "modifiers": [
           {
@@ -18669,7 +18688,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "infoLinks": [{"name": "Mask of Ages", "id": "0777-6c63-168b-6029", "hidden": false, "targetId": "c589-2a89-18cd-fdd6", "type": "profile"}],
         "modifiers": [
           {
@@ -18746,7 +18765,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
         "infoLinks": [{"name": "Lugar's Dice", "id": "9033-ffe1-f9f3-80eb", "hidden": false, "targetId": "d803-5605-9817-4b00", "type": "profile"}]
       },
       {
@@ -18822,7 +18841,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
         "infoLinks": [{"name": "Tablet of Vezodinezh", "id": "5079-bb59-75d5-8883", "hidden": false, "targetId": "5337-901b-d733-ea6d", "type": "profile"}],
         "modifiers": [
           {
@@ -18879,7 +18898,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
         "infoLinks": [{"name": "Tablet of Zalaman Tekash", "id": "071a-06d7-fcf7-265b", "hidden": false, "targetId": "ccc0-4890-f26f-05c9", "type": "profile"}]
       }
     ],
@@ -21468,15 +21487,16 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "edce-7fab-6f3b-749d", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Scroll of a Free Mind",
+            "name": "Scroll of a Flexible Mind",
             "id": "6d51-9a9c-5148-7ab0",
             "collective": true,
+            "comment": "alias: Scroll of a Free Mind",
             "hidden": false,
             "sortIndex": 3,
             "targetId": "0538-a42b-bba1-55fe",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "1744-b727-6597-db1d", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 40}]
+            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
           },
           {
             "name": "Dragon's Brew",
@@ -21517,7 +21537,7 @@
             "targetId": "0728-f6bf-3460-1fac",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "9a1f-83f7-8e62-8e8a", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}, {"field": "name", "type": "set", "value": "Spell Scroll (Tidal Flame)"}]
+            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}, {"field": "name", "type": "set", "value": "Spell Scroll (Tidal Flame)"}]
           },
           {
             "name": "Tablet of Zalaman Tekash",
@@ -21529,6 +21549,17 @@
             "targetId": "1550-817c-ba47-f862",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "3466-856c-19f6-a9aa", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Scroll of Shapeshifting",
+            "id": "5bfd-09f1-be2f-5db8",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 8,
+            "targetId": "de99-1ad7-6a95-412a",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "47d6-896e-66a4-5a41", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       },
