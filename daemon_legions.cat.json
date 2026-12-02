@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 405,
+    "revision": 406,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -112,7 +112,6 @@
           }
         ]
       },
-      {"name": "Fly", "id": "3c0d-c857-c57c-aa08", "comment": "fly", "hidden": true},
       {
         "name": "Threshing Engine",
         "id": "585c-034f-fd8b-1564",
@@ -1356,36 +1355,6 @@
         ]
       },
       {
-        "name": "Firestarter (Smite the Unbeliever)",
-        "id": "7f6d-da43-f990-fddd",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "The unit can cast <i>Smite the Unbeliever</i> (Thaumaturgy) as a Bound Spell (5+). <br>When casting the spell choose Rank-and-File model to be the Caster.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
-      },
-      {
-        "name": "Firestarter (Spear of Infinity)",
-        "id": "8330-fc1d-8f56-43b1",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "The unit can cast <i>Spear of Infinity</i> (Hereditary Spell) as a Bound Spell (3+). <br> When casting the spell choose Rank-and-File model to be the Caster.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
-      },
-      {
         "name": "Firestarter",
         "id": "c706-7d08-010b-8c3d",
         "hidden": false,
@@ -1997,13 +1966,19 @@
         ]
       },
       {
-        "name": "Unnatural Roots",
+        "name": "Feathers of Shadows",
         "id": "f8a9-3cd1-7684-a17a",
         "hidden": false,
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "Model gains <b>Fly</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [
+          {
+            "name": "Abilities",
+            "$text": "The model gains <b>Fly</b>. <br> <i>Note: units with an upgrade marked with [Av] also count towards Aves.</i>",
+            "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
       },
       {
         "name": "Veil Stalker",
@@ -2039,13 +2014,19 @@
         "characteristics": [{"name": "Abilities", "$text": "Melee Attacks gain +1 to hit.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
-        "name": "Wings",
-        "id": "0054-7fe1-380a-c559",
+        "name": "Unholy Aegis",
+        "id": "0cbb-5d84-5b86-1ad7",
         "hidden": false,
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model's Cha and Mob are both <b>set</b> to 7\", and it gains <b>Fly</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "Unit profiles in this Army Book contain an additional Characteristic: Aegis (Aeg). <br> This gives units the rule <b>Aegis (X)</b>, where X is the Aeg value. <br> <i>Remember that the lack of an Aeg value does not prevent a unit from being affected by Aegis modifiers</i>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -2115,6 +2096,24 @@
                 "includeChildSelections": true,
                 "percentValue": false,
                 "scope": "a95d-85bf-ddbb-5032",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "698c-0a19-4d1c-97eb",
+            "conditions": [
+              {
+                "childId": "dc6d-f21e-be27-7f76",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
@@ -2216,9 +2215,10 @@
             ],
             "selectionEntries": [
               {
-                "name": "Captain and Attached",
+                "name": "Captain and Assigned",
                 "id": "2c85-52ab-3e0a-ef11",
                 "collective": true,
+                "comment": "alias: Captain and Attached",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -2239,7 +2239,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [
                   {"name": "Captain", "id": "dd28-1e59-93f6-32b0", "hidden": false, "targetId": "efcc-65b0-f437-50cf", "type": "profile"},
-                  {"name": "Attached", "id": "53bc-429e-dc72-ac03", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
+                  {"name": "Assigned", "id": "53bc-429e-dc72-ac03", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
                 ]
               },
               {
@@ -2863,6 +2863,52 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 5,
+            "selectionEntries": [
+              {
+                "name": "Spear of Infinity",
+                "id": "2e84-be90-68db-816f",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "3f08-28e5-07ad-04ac",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Spear of Infinity", "id": "50a6-8a30-1a35-5172", "hidden": false, "targetId": "b1dd-04f9-08af-1f1a", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "6c7e-be70-e418-112c",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -3773,24 +3819,6 @@
           },
           {
             "field": "category",
-            "type": "add",
-            "value": "698c-0a19-4d1c-97eb",
-            "conditions": [
-              {
-                "childId": "fe16-2b37-5363-4501",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
             "type": "remove",
             "value": "8ae7-fb8a-bebd-4980",
             "conditions": [
@@ -4154,7 +4182,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
                 "infoLinks": [{"name": "Wizard Conclave", "id": "f76b-c5fb-df12-5fb1", "hidden": false, "targetId": "7ab0-d61d-ca5e-19b8", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
@@ -4412,33 +4440,6 @@
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "3+"}]
                   }
                 ]
-              },
-              {
-                "name": "Wings",
-                "id": "a669-99c8-5da0-ef67",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "categoryLinks": [
-                  {"name": "Wings", "id": "c212-9aac-4657-ae1f", "hidden": true, "primary": false, "targetId": "fe16-2b37-5363-4501"},
-                  {"name": "Flyer", "id": "1835-77cb-46be-40e6", "hidden": true, "primary": false, "targetId": "dc6d-f21e-be27-7f76"}
-                ],
-                "constraints": [
-                  {
-                    "id": "80e8-f459-bca9-77d9",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
-                "infoLinks": [{"name": "Wings", "id": "7738-f227-4692-23af", "hidden": false, "targetId": "0054-7fe1-380a-c559", "type": "profile"}]
               }
             ]
           },
@@ -4728,6 +4729,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Spear of Infinity",
+                "id": "51e6-ae59-26d5-ce84",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "6fd1-7d07-ad71-e2b7",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Spear of Infinity", "id": "9031-a09e-b062-35e9", "hidden": false, "targetId": "b1dd-04f9-08af-1f1a", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -5553,6 +5580,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Spear of Infinity",
+                "id": "0aa0-4a88-d10f-afa7",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c72-d793-7955-64c6",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Spear of Infinity", "id": "bf92-8c4e-806f-24f9", "hidden": false, "targetId": "b1dd-04f9-08af-1f1a", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -6323,7 +6376,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 750}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 750}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
         "infoLinks": [
           {"name": "Supernal", "id": "1fce-85f9-0782-8f16", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "a890-e81e-4478-6dc2", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -6348,7 +6401,7 @@
             "hidden": false,
             "targetId": "b6cc-6380-72e5-050f",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Sweeping Attack (6 At, 5 St, 1 AP)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Sweeping Attack (6, 5 St, 1 AP)"}]
           },
           {
             "name": "Stomp Attack",
@@ -6443,7 +6496,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "4", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "7", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Razor Tentacles, Sweeping Attack (6 At, 5 St, 1 AP), Stomp Attack (D6), Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Razor Tentacles, Sweeping Attack (6, 5 St, 1 AP), Stomp Attack (D6), Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Daemon", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -6540,6 +6593,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Spear of Infinity",
+                "id": "4ef3-fff0-cc49-eabe",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "428d-d9c4-c723-14d8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Spear of Infinity", "id": "6412-34e5-54a7-5876", "hidden": false, "targetId": "b1dd-04f9-08af-1f1a", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -7188,7 +7267,7 @@
             "hidden": false,
             "targetId": "b128-d5b9-a024-b424",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Lethal Strike (against Characters)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Lethal Strike (versus Characters)"}]
           },
           {"name": "Magical Attacks", "id": "a6f7-0acb-1463-51bd", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
           {
@@ -7197,7 +7276,7 @@
             "hidden": false,
             "targetId": "7230-b501-e62b-1367",
             "type": "profile",
-            "modifiers": [{"field": "name", "type": "set", "value": "Multiple Wounds (2, against Characters)"}]
+            "modifiers": [{"field": "name", "type": "set", "value": "Multiple Wounds (2, versus Characters)"}]
           },
           {"name": "Hand Weapon", "id": "744d-bca0-6b7d-61f6", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
         ],
@@ -7234,6 +7313,24 @@
                 "includeChildSelections": true,
                 "percentValue": false,
                 "scope": "9c29-815a-a098-3b6c",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "698c-0a19-4d1c-97eb",
+            "conditions": [
+              {
+                "childId": "dc6d-f21e-be27-7f76",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
@@ -7283,7 +7380,7 @@
               {"name": "Str", "$text": "6", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "3", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Lethal Strike (against Characters), Magical Attacks, Multiple Wounds (2, against Characters)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Lethal Strike (versus Characters), Magical Attacks, Multiple Wounds (2, versus Characters)", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Daemon", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -7463,6 +7560,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Spear of Infinity",
+                "id": "8bb6-6b12-638f-dea9",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "aac6-7192-675d-33af",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Spear of Infinity", "id": "1ff5-7c9e-3ded-7cfc", "hidden": false, "targetId": "b1dd-04f9-08af-1f1a", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -8167,6 +8290,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "698c-0a19-4d1c-97eb",
+            "conditions": [
+              {
+                "childId": "dc6d-f21e-be27-7f76",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -8391,6 +8532,32 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Spear of Infinity",
+                "id": "d446-dccb-6901-eb8e",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "6786-6e07-89bc-d5e0",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Spear of Infinity", "id": "765e-494e-ea85-332d", "hidden": false, "targetId": "b1dd-04f9-08af-1f1a", "type": "profile"}]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Path",
@@ -9615,6 +9782,52 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Spear of Infinity",
+                "id": "eb31-9170-007e-922d",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "639f-0574-3fbb-0549",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "infoLinks": [{"name": "Spear of Infinity", "id": "301d-e16e-cc2c-193e", "hidden": false, "targetId": "b1dd-04f9-08af-1f1a", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "6c7e-be70-e418-112c",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -11372,7 +11585,7 @@
                         "value": 1
                       }
                     ],
-                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
@@ -11396,7 +11609,7 @@
                         "value": 1
                       }
                     ],
-                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}, {"field": "category", "type": "remove", "value": "875e-253a-5811-53eb"}]
                   }
                 ]
@@ -11479,17 +11692,6 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
-              },
-              {
-                "id": "3905-2770-e750-d8e3",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
               }
             ],
             "selectionEntries": [
@@ -11514,8 +11716,8 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
-                "infoLinks": [{"name": "Firestarter (Spear of Infinity)", "id": "f494-4556-2e83-c527", "hidden": false, "targetId": "8330-fc1d-8f56-43b1", "type": "profile"}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                "infoLinks": [{"name": "Firestarter", "id": "f494-4556-2e83-c527", "hidden": false, "targetId": "c706-7d08-010b-8c3d", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
                     "name": "Bound Spells",
@@ -11592,8 +11794,8 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
-                "infoLinks": [{"name": "Firestarter (Smite the Unbeliever)", "id": "3245-e288-81cc-a52e", "hidden": false, "targetId": "7f6d-da43-f990-fddd", "type": "profile"}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
+                "infoLinks": [{"name": "Firestarter", "id": "3245-e288-81cc-a52e", "hidden": false, "targetId": "c706-7d08-010b-8c3d", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
                     "name": "Bound Spells",
@@ -11887,31 +12089,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}, {"field": "category", "type": "remove", "value": "da7c-ce5f-3ee2-ab79"}]
-                  },
-                  {
-                    "name": "Horrifying Appendage",
-                    "id": "7ac2-1eb5-ab51-1449",
-                    "collective": true,
-                    "comment": "alias: Horrifying Visage",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "targetId": "2143-cfe0-4aee-2ffc",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "84f9-1b5c-f469-c548",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}, {"field": "category", "type": "remove", "value": "da7c-ce5f-3ee2-ab79"}]
                   },
                   {
                     "name": "Mesmerising Plumage",
@@ -11935,7 +12113,7 @@
                       }
                     ],
                     "modifiers": [
-                      {"field": "ea90-6996-33df-993c", "type": "set", "value": 2},
+                      {"field": "ea90-6996-33df-993c", "type": "set", "value": 1},
                       {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"},
                       {
                         "field": "hidden",
@@ -11979,7 +12157,7 @@
                       }
                     ],
                     "modifiers": [
-                      {"field": "ea90-6996-33df-993c", "type": "set", "value": 3},
+                      {"field": "ea90-6996-33df-993c", "type": "set", "value": 2},
                       {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"},
                       {
                         "field": "hidden",
@@ -12023,6 +12201,30 @@
                       }
                     ],
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 4}]
+                  },
+                  {
+                    "name": "Hammer Hand",
+                    "id": "f2d1-ea2e-fcf9-7fdf",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "9bf7-d4d7-e6fa-d7dd",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "dda2-493b-6b8f-fb37",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 3}]
                   }
                 ]
               }
@@ -12148,24 +12350,6 @@
                 "includeChildSelections": true,
                 "percentValue": false,
                 "scope": "1c79-f0e9-2db5-fa4b",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "ea90-6996-33df-993c",
-            "type": "increment",
-            "value": 50,
-            "conditions": [
-              {
-                "childId": "1cb7-7e98-3513-1348",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
@@ -12315,7 +12499,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Golden Helm",
@@ -12338,7 +12522,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Torporous Tendrils",
@@ -12361,7 +12545,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
                   },
                   {
                     "name": "Centipede Legs",
@@ -12387,16 +12571,17 @@
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 3}]
                   },
                   {
-                    "name": "Unnatural Roots",
-                    "id": "1cb7-7e98-3513-1348",
+                    "name": "Clinging Ichor",
+                    "id": "c1fe-6b8e-99d5-bce2",
                     "collective": true,
                     "hidden": false,
+                    "import": true,
                     "sortIndex": 5,
-                    "targetId": "9273-19d0-2fcc-fdef",
+                    "targetId": "91ec-47d3-0938-a8b7",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "ed56-6ab1-a1bb-f920",
+                        "id": "4b90-b62f-08db-76d2",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -12407,8 +12592,7 @@
                         "value": 1
                       }
                     ],
-                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
                   }
                 ]
               }
@@ -12685,7 +12869,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Unhinging Jaw",
@@ -12708,7 +12892,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
                   },
                   {
                     "name": "Piercing Spike",
@@ -12731,30 +12915,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
-                  },
-                  {
-                    "name": "Whipcrack Tail",
-                    "id": "9d20-c48e-39d3-6be4",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 4,
-                    "targetId": "a058-6297-a5f1-2eac",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "cc56-45d0-04f6-6f59",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 3}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
                   },
                   {
                     "name": "Bronze Backbone",
@@ -12778,6 +12939,30 @@
                       }
                     ],
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 3}]
+                  },
+                  {
+                    "name": "Curved Tusks",
+                    "id": "6b70-d481-7a58-31ad",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "6626-6cb0-dd17-4e08",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "67ce-9212-b696-09cc",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 4}]
                   }
                 ]
               }
@@ -13109,29 +13294,6 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Incendiary Ichor",
-                    "id": "5ab9-1b2b-e26b-78b7",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "targetId": "df2c-55fd-d6bf-265e",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "df9d-75b1-72a7-aa41",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
-                  },
-                  {
                     "name": "Kaleidoscopic Flesh",
                     "id": "5562-645d-27eb-f3ca",
                     "collective": true,
@@ -13152,7 +13314,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 6}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
                   },
                   {
                     "name": "All-Seeing Eye",
@@ -13175,7 +13337,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 12}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 9}]
                   },
                   {
                     "name": "Sorcerous Antennae",
@@ -13198,8 +13360,56 @@
                         "value": 1
                       }
                     ],
-                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}, {"field": "category", "type": "remove", "value": "875e-253a-5811-53eb"}]
+                  },
+                  {
+                    "name": "Mark of the Eternal Champion",
+                    "id": "051d-1dc8-6ede-44b9",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "8525-69f6-8ec4-c765",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "3960-9ec6-a343-559f",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
+                  },
+                  {
+                    "name": "Venom Sacs",
+                    "id": "fb19-418f-6bd6-e6cf",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "616d-708d-8bfc-e96d",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "baea-216f-d10a-6f75",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 4}]
                   }
                 ]
               }
@@ -13485,7 +13695,6 @@
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 21}],
             "infoLinks": [
-              {"name": "Horror", "id": "8bf9-1c4c-ae29-f84d", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
               {"name": "Supernal", "id": "4ad1-d925-d44f-f4e8", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "65e4-e34e-1399-a425", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Swiftstride", "id": "02af-ffdc-2ec1-8e76", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -13505,7 +13714,7 @@
                   {"name": "Mar", "$text": "9", "typeId": "11fe-c01b-c45c-fcf8"},
                   {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-                  {"name": "Rules", "$text": "Horror, Supernal, Fearless, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+                  {"name": "Rules", "$text": "Supernal, Fearless, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
               },
               {
@@ -13595,7 +13804,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Incendiary Ichor",
@@ -13618,7 +13827,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Horns of Hubris",
@@ -13641,7 +13850,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Digestive Vomit",
@@ -13664,7 +13873,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
                   },
                   {
                     "name": "Dark Hide",
@@ -13687,7 +13896,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}, {"field": "category", "type": "remove", "value": "da7c-ce5f-3ee2-ab79"}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}, {"field": "category", "type": "remove", "value": "da7c-ce5f-3ee2-ab79"}]
                   }
                 ]
               }
@@ -13833,24 +14042,6 @@
             ]
           },
           {
-            "field": "ea90-6996-33df-993c",
-            "type": "increment",
-            "value": 40,
-            "conditions": [
-              {
-                "childId": "10c6-1606-9e23-b5de",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "category",
             "type": "add",
             "value": "585c-034f-fd8b-1564",
@@ -13978,24 +14169,6 @@
                 "conditions": [
                   {
                     "childId": "dc6d-f21e-be27-7f76",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "root-entry-self",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "field": "a5ca-425b-7e37-25c6",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "3c0d-c857-c57c-aa08",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": true,
@@ -14200,30 +14373,6 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Horrifying Appendage",
-                    "id": "d77d-253a-d974-6817",
-                    "collective": true,
-                    "comment": "alias: Horrifying Visage",
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "targetId": "2143-cfe0-4aee-2ffc",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "f6cd-0e14-9bd9-6534",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
-                  },
-                  {
                     "name": "Horns of Hubris",
                     "id": "15ca-e535-39bf-37b0",
                     "collective": true,
@@ -14244,7 +14393,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Whipcrack Tail",
@@ -14267,7 +14416,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Hidden Knives",
@@ -14290,12 +14439,13 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 15}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   },
                   {
-                    "name": "Unnatural Roots",
+                    "name": "Feathers of Shadows",
                     "id": "10c6-1606-9e23-b5de",
                     "collective": true,
+                    "comment": "restriction: Threshing Engine only (not Horde Thresher or Legion Thresher).",
                     "hidden": false,
                     "import": true,
                     "sortIndex": 5,
@@ -14314,7 +14464,66 @@
                         "value": 1
                       }
                     ],
-                    "displayCosts": [{"name": "pts", "id": "0588-5ad3-8104-878c", "hidden": false, "typeId": "ea90-6996-33df-993c", "value": 40}],
+                    "modifiers": [
+                      {"field": "ea90-6996-33df-993c", "type": "set", "value": 0},
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "aa56-b07d-26e2-284f",
+                                "field": "selections",
+                                "includeChildForces": false,
+                                "includeChildSelections": true,
+                                "percentValue": false,
+                                "scope": "root-entry-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "d151-a5ec-ae60-533b",
+                                "field": "selections",
+                                "includeChildForces": false,
+                                "includeChildSelections": true,
+                                "percentValue": false,
+                                "scope": "root-entry-self",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Hot Blood",
+                    "id": "0a84-3157-d973-64b2",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "04ce-0523-9cfc-0d58",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "675f-439e-cd5c-e50c",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   }
                 ]
@@ -14830,7 +15039,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
               },
               {
                 "name": "Digestive Vomit",
@@ -14853,30 +15062,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
-              },
-              {
-                "name": "Segmented Shell",
-                "id": "0556-0010-b2ef-22d0",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 3,
-                "targetId": "d6f8-d70e-56c1-30ac",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "5881-6b97-e079-3acc",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
               },
               {
                 "name": "Chitinous Scales",
@@ -14899,7 +15085,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
               },
               {
                 "name": "Centipede Legs",
@@ -14922,7 +15108,31 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 15}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+              },
+              {
+                "name": "Curved Tusks",
+                "id": "cf3e-44f7-457f-61fa",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 6,
+                "targetId": "6626-6cb0-dd17-4e08",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "8861-c9a3-5e6f-ef3d",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
               }
             ]
           },
@@ -15117,7 +15327,7 @@
                 "hidden": false,
                 "targetId": "644e-543b-7f0a-41e2",
                 "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Poison Attacks (towards units containing a Wizard)"}]
+                "modifiers": [{"field": "name", "type": "set", "value": "Poison Attacks (versus units containing a Wizard)"}]
               },
               {"name": "Magical Attacks", "id": "be11-06d8-5362-b68a", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
               {
@@ -15144,7 +15354,7 @@
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
                   {
                     "name": "Rules",
-                    "$text": "Ambush (Battlefield Edge, or unit containing a Wizard), Supernal, Fearless, Skirmisher, Light Troops, Swiftstride",
+                    "$text": "Ambush (Battlefield Edge, or unit containing a Wizard), Supernal, Fearless, Skirmisher, Light Troops, Swiftstride, Extra Support (3)",
                     "typeId": "e392-8a7b-7124-ec0d"
                   }
                 ]
@@ -15176,7 +15386,7 @@
                   {"name": "Str", "$text": "2", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Poison Attacks (towards units containing a Wizard), Magical Attacks, Extra Support (3)", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Poison Attacks (versus units containing a Wizard), Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Daemon, Swarm", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -15236,30 +15446,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 6}]
-                  },
-                  {
-                    "name": "Hell Can Wait",
-                    "id": "045c-f0b7-b864-2355",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "targetId": "6351-3e4a-2dac-b0a3",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "890b-dd4a-805a-2ffc",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 8}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Piercing Spike",
@@ -15282,7 +15469,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Venom Sacs",
@@ -15306,6 +15493,54 @@
                       }
                     ],
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                  },
+                  {
+                    "name": "Brimstone Secretions",
+                    "id": "0161-368b-ac83-e438",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "827f-de44-ad71-42f8",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "fa01-abd2-bf59-e01a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
+                  },
+                  {
+                    "name": "Mirrored Scales",
+                    "id": "db9e-3672-e8ae-2541",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "aaf2-edd0-7e11-4936",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "e99c-01c7-69a1-a11a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   }
                 ],
                 "modifiers": [
@@ -15626,7 +15861,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 3}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Mesmerising Plumage",
@@ -15649,7 +15884,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 6}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
                   },
                   {
                     "name": "Unholy Appetite",
@@ -15672,7 +15907,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 7}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   },
                   {
                     "name": "Piercing Spike",
@@ -15695,7 +15930,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   },
                   {
                     "name": "Unhinging Jaw",
@@ -15718,7 +15953,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 12}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
                   }
                 ]
               }
@@ -15841,24 +16076,6 @@
                 "includeChildSelections": true,
                 "percentValue": false,
                 "scope": "1c58-6a62-98dc-3192",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "ea90-6996-33df-993c",
-            "type": "increment",
-            "value": 50,
-            "conditions": [
-              {
-                "childId": "ccef-20b7-6873-26c6",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
@@ -16029,7 +16246,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Chitinous Scales",
@@ -16052,30 +16269,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 4}]
-                  },
-                  {
-                    "name": "Clinging Ichor",
-                    "id": "5698-57d2-a2bf-e3a8",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 3,
-                    "targetId": "91ec-47d3-0938-a8b7",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "b8cd-8e30-b9a6-10c4",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 4}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   },
                   {
                     "name": "Smothering Coils",
@@ -16098,7 +16292,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 12}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 15}]
                   },
                   {
                     "name": "Mirrored Scales",
@@ -16124,16 +16318,17 @@
                     "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 15}]
                   },
                   {
-                    "name": "Unnatural Roots",
-                    "id": "ccef-20b7-6873-26c6",
+                    "name": "Torporous Tendrils",
+                    "id": "704f-05ba-ba2b-4351",
                     "collective": true,
                     "hidden": false,
+                    "import": true,
                     "sortIndex": 6,
-                    "targetId": "9273-19d0-2fcc-fdef",
+                    "targetId": "92b1-a3ca-17ff-76c0",
                     "type": "selectionEntry",
                     "constraints": [
                       {
-                        "id": "0352-bcf9-bdf0-cd67",
+                        "id": "07b4-dccd-1617-bed7",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -16144,8 +16339,7 @@
                         "value": 1
                       }
                     ],
-                    "displayCosts": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 8}]
                   }
                 ],
                 "modifiers": [
@@ -16586,29 +16780,6 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Kaleidoscopic Flesh",
-                    "id": "ee0c-73b9-5935-aeae",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "targetId": "7471-20d5-5b38-6b64",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "e8c3-aff3-c50b-cb9a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
-                  },
-                  {
                     "name": "Hot Blood",
                     "id": "fcf2-97bd-7870-2860",
                     "collective": true,
@@ -16688,6 +16859,30 @@
                     "constraints": [
                       {
                         "id": "c0cb-8702-cb74-e16f",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
+                  },
+                  {
+                    "name": "Horrifying Appendage",
+                    "id": "0779-1124-3bef-1456",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "2143-cfe0-4aee-2ffc",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "2dc6-4756-f8f7-f592",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -16879,7 +17074,10 @@
         "collective": true,
         "hidden": false,
         "type": "model",
-        "categoryLinks": [{"name": "⟨Hgt:4⟩", "id": "c365-eea8-af9e-3f1f", "hidden": true, "primary": false, "targetId": "b2ef-7b34-2347-daab"}],
+        "categoryLinks": [
+          {"name": "⟨Hgt:4⟩", "id": "c365-eea8-af9e-3f1f", "hidden": true, "primary": false, "targetId": "b2ef-7b34-2347-daab"},
+          {"name": "Aves", "id": "6dff-aa16-f60f-a160", "hidden": false, "primary": false, "targetId": "698c-0a19-4d1c-97eb"}
+        ],
         "constraints": [
           {
             "id": "5bca-9dcd-e4f4-3e55",
@@ -16928,7 +17126,8 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Stomp Attack (1)"}]
           },
           {"name": "Magical Attacks", "id": "305f-d141-b45a-984b", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
-          {"name": "Hand Weapon", "id": "422d-58b2-5577-5981", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "422d-58b2-5577-5981", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Fly", "id": "594a-c032-aa5c-4ba9", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -16948,42 +17147,6 @@
                 "scope": "roster",
                 "shared": true,
                 "value": 2500
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "698c-0a19-4d1c-97eb",
-            "conditions": [
-              {
-                "childId": "dc6d-f21e-be27-7f76",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "698c-0a19-4d1c-97eb",
-            "conditions": [
-              {
-                "childId": "3c0d-c857-c57c-aa08",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
               }
             ]
           },
@@ -17036,7 +17199,7 @@
               {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "10", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Solitary, Supernal, Fearless, Falling Star, Light Troops, Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Solitary, Supernal, Fearless, Falling Star, Light Troops, Swiftstride, Fly", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -17160,33 +17323,6 @@
                     ]
                   }
                 ]
-              },
-              {
-                "name": "Fly",
-                "id": "d4a9-0a25-04c6-167b",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "categoryLinks": [
-                  {"name": "Fly", "id": "74dc-b949-bb78-44b4", "hidden": true, "primary": false, "targetId": "3c0d-c857-c57c-aa08"},
-                  {"name": "Flyer", "id": "a875-4e13-b6f5-31b1", "hidden": true, "primary": false, "targetId": "dc6d-f21e-be27-7f76"}
-                ],
-                "constraints": [
-                  {
-                    "id": "59eb-388d-73c2-ad8c",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
-                "infoLinks": [{"name": "Fly", "id": "c3c9-3486-4ba8-fd2b", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"}]
               }
             ]
           },
@@ -17211,29 +17347,6 @@
             ],
             "entryLinks": [
               {
-                "name": "Brimstone Secretions",
-                "id": "ab82-ba0a-30d2-39d0",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 1,
-                "targetId": "827f-de44-ad71-42f8",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "91e4-d8af-58b8-9ded",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
-              },
-              {
                 "name": "Horns of Hubris",
                 "id": "c354-3e31-85b7-547b",
                 "collective": true,
@@ -17254,7 +17367,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
               },
               {
                 "name": "Golden Helm",
@@ -17277,7 +17390,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
               },
               {
                 "name": "Bronze Backbone",
@@ -17300,7 +17413,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 15}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
               },
               {
                 "name": "Trampling Hooves",
@@ -17324,6 +17437,30 @@
                   }
                 ],
                 "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 50}]
+              },
+              {
+                "name": "Hellish Larynx",
+                "id": "54b8-2f4d-5826-a06c",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 6,
+                "targetId": "b604-b450-8ad8-d023",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "7e03-0c88-15b6-d024",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 40}]
               }
             ],
             "modifiers": [
@@ -17380,7 +17517,7 @@
           {"name": "Fearless", "id": "85c3-62a0-aba6-466a", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "War Platform", "id": "0700-4a20-8d2f-feeb", "hidden": false, "targetId": "f9e1-d88c-db1e-983d", "type": "profile"},
           {"name": "Swiftstride", "id": "3ccb-b9e1-eb29-250f", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
-          {"name": "Attached", "id": "1199-8abf-e349-1996", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
+          {"name": "Assigned", "id": "1199-8abf-e349-1996", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"},
           {
             "name": "Exclusive",
             "id": "717e-bdc0-fdb7-4090",
@@ -17481,7 +17618,7 @@
               {"name": "Mar", "$text": "7", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "7", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
-              {"name": "Rules", "$text": "Supernal, Fearless, War Platform, Swiftstride, Attached, Exclusive (Core unit)", "typeId": "e392-8a7b-7124-ec0d"}
+              {"name": "Rules", "$text": "Supernal, Fearless, War Platform, Swiftstride, Assigned, Exclusive (Core unit)", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -18062,30 +18199,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
-              },
-              {
-                "name": "Mark of the Eternal Champion",
-                "id": "413b-7c6e-d7d1-5ada",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 2,
-                "targetId": "8525-69f6-8ec4-c765",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "1785-e9f9-7b11-f3cd",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 30}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
               },
               {
                 "name": "Sorcerous Antennae",
@@ -18108,30 +18222,7 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 35}]
-              },
-              {
-                "name": "Torporous Tendrils",
-                "id": "bb02-09ba-2563-173e",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 4,
-                "targetId": "92b1-a3ca-17ff-76c0",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "ae7a-2ecc-5ca7-c3b5",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 35}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 15}]
               },
               {
                 "name": "All-Seeing Eye",
@@ -18154,7 +18245,55 @@
                     "value": 1
                   }
                 ],
-                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 60}]
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 50}]
+              },
+              {
+                "name": "Trampling Hooves",
+                "id": "b092-3252-8b24-6e80",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 6,
+                "targetId": "8f19-35ed-d410-e08f",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "1979-4334-5543-bf4f",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 25}]
+              },
+              {
+                "name": "Clinging Ichor",
+                "id": "d7ea-720e-8b30-156d",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 7,
+                "targetId": "91ec-47d3-0938-a8b7",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "b371-c8f2-7c0b-7226",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
               }
             ],
             "modifiers": [
@@ -18566,31 +18705,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 4}]
-                  },
-                  {
-                    "name": "Horrifying Appendage",
-                    "id": "d72c-3b81-069c-2704",
-                    "collective": true,
-                    "comment": "alias: Horrifying Visage",
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "targetId": "2143-cfe0-4aee-2ffc",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "67ae-68ab-8901-c2c7",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Chitinous Scales",
@@ -18613,7 +18728,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 6}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Whipcrack Tail",
@@ -18636,7 +18751,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   },
                   {
                     "name": "Curved Tusks",
@@ -18659,7 +18774,31 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 16}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 7}]
+                  },
+                  {
+                    "name": "Hell Can Wait",
+                    "id": "1633-7a95-03ab-5ebb",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "6351-3e4a-2dac-b0a3",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "6d04-657e-12f7-b5de",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   }
                 ],
                 "modifiers": [
@@ -18885,24 +19024,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "da7c-ce5f-3ee2-ab79",
-            "conditions": [
-              {
-                "childId": "21e7-2934-bbc6-6220",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
           }
         ],
         "selectionEntries": [
@@ -19087,53 +19208,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
-                  },
-                  {
-                    "name": "Venom Sacs",
-                    "id": "0120-ddd2-e9ee-9a6b",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "targetId": "616d-708d-8bfc-e96d",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "7f7a-aea3-3206-c07d",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
-                  },
-                  {
-                    "name": "Dark Hide",
-                    "id": "21e7-2934-bbc6-6220",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 3,
-                    "targetId": "5172-a70e-6348-e830",
-                    "type": "selectionEntry",
-                    "constraints": [
-                      {
-                        "id": "95e3-efa1-8379-aad2",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}, {"field": "category", "type": "remove", "value": "da7c-ce5f-3ee2-ab79"}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Kaleidoscopic Flesh",
@@ -19156,7 +19231,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 1}]
                   },
                   {
                     "name": "Mesmerising Plumage",
@@ -19179,7 +19254,55 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 3}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
+                  },
+                  {
+                    "name": "Unhinging Jaw",
+                    "id": "e5c6-871e-ac1b-229a",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 6,
+                    "targetId": "ea10-84b7-348b-00c7",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "9a8a-a1ae-acaa-64d7",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
+                  },
+                  {
+                    "name": "Horrifying Appendage",
+                    "id": "8880-e0fc-d9d3-3225",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 7,
+                    "targetId": "2143-cfe0-4aee-2ffc",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "4ca5-0d08-b613-46a8",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 6}]
                   }
                 ]
               }
@@ -19776,7 +19899,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 6}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 0}]
                   },
                   {
                     "name": "Digestive Vomit",
@@ -19799,7 +19922,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 8}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   },
                   {
                     "name": "Unholy Appetite",
@@ -19822,7 +19945,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 8}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
                   },
                   {
                     "name": "Unhinging Jaw",
@@ -19845,7 +19968,31 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 12}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+                  },
+                  {
+                    "name": "Hell Can Wait",
+                    "id": "05f1-e2b1-35d5-4f45",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 5,
+                    "targetId": "6351-3e4a-2dac-b0a3",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "9aba-acd1-f1a2-a560",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
                   }
                 ],
                 "modifiers": [
@@ -20596,7 +20743,63 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Stomp Attack (1)"}]
           },
           {"name": "Magical Attacks", "id": "fc7e-30cb-207b-325c", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
-          {"name": "Innate Weapons", "id": "f1ae-ae19-f7aa-2d31", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Innate Weapons", "id": "f1ae-ae19-f7aa-2d31", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {
+            "name": "Impact Hits",
+            "id": "7e5a-5edf-8e17-a711",
+            "hidden": false,
+            "targetId": "dea2-4563-ee71-4004",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (2)"}]
+          },
+          {
+            "name": "Devastating Charge",
+            "id": "ab13-e9e5-09e4-bf34",
+            "hidden": false,
+            "targetId": "e052-9518-2b65-26d1",
+            "type": "profile",
+            "modifiers": [
+              {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP)"},
+              {
+                "affects": "self.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "12ea-f281-a7e1-3e1f",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1
+              },
+              {
+                "affects": "entries.recursive.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "12ea-f281-a7e1-3e1f",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1,
+                "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+              },
+              {
+                "affects": "self.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "5b66-2cef-4a23-a567",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1
+              },
+              {
+                "affects": "entries.recursive.profiles.Offensive",
+                "comment": "<conditional> Charging (Devastating Charge)",
+                "field": "5b66-2cef-4a23-a567",
+                "position": "1",
+                "scope": "non-upgrade-entry-self",
+                "type": "increment",
+                "value": 1,
+                "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
+          }
         ],
         "modifiers": [
           {
@@ -20616,24 +20819,6 @@
                 "scope": "roster",
                 "shared": true,
                 "value": 1500
-              }
-            ]
-          },
-          {
-            "field": "category",
-            "type": "add",
-            "value": "698c-0a19-4d1c-97eb",
-            "conditions": [
-              {
-                "childId": "3c0d-c857-c57c-aa08",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
               }
             ]
           }
@@ -20680,7 +20865,7 @@
               {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Stomp Attack (1), Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Stomp Attack (1), Impact Hits (2), Devastating Charge (1 St, 1 AP), Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Mount", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -20695,95 +20880,6 @@
               {"name": "Type", "$text": "Mount", "typeId": "9b0f-0212-9927-48e3"},
               {"name": "Base", "$text": "50×75", "typeId": "a8c6-520e-1327-a8bc"},
               {"name": "Rarity", "$text": "Uncommon", "typeId": "117e-0987-cb97-4ccc"}
-            ]
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Options",
-            "id": "88c2-befe-3342-6753",
-            "collective": true,
-            "defaultSelectionEntryId": "5047-354d-465f-0246",
-            "hidden": false,
-            "sortIndex": 1,
-            "constraints": [
-              {
-                "id": "1289-ef1c-3985-2097",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "12c9-ab6e-26d7-9c26",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Impact Hits (2 hits) and Devastating Charge (+1 Str, +1 AP)",
-                "id": "5047-354d-465f-0246",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "1052-e2a4-2360-dedd",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [
-                  {"name": "Impact Hits", "id": "b56b-a813-7073-791e", "hidden": false, "targetId": "dea2-4563-ee71-4004", "type": "profile"},
-                  {"name": "Devastating Charge", "id": "c6e5-0fd9-c839-8f90", "hidden": false, "targetId": "e052-9518-2b65-26d1", "type": "profile"}
-                ]
-              },
-              {
-                "name": "Fly",
-                "id": "3163-a714-c058-fa45",
-                "collective": true,
-                "hidden": false,
-                "sortIndex": 2,
-                "type": "upgrade",
-                "categoryLinks": [
-                  {"name": "Fly", "id": "1ce6-f7ec-75c0-7f03", "hidden": true, "primary": false, "targetId": "3c0d-c857-c57c-aa08"},
-                  {"name": "Flyer", "id": "2dc0-b311-637a-cff8", "hidden": true, "primary": false, "targetId": "dc6d-f21e-be27-7f76"}
-                ],
-                "constraints": [
-                  {
-                    "id": "ae2c-520c-d222-fb04",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-                "infoLinks": [{"name": "Fly", "id": "4249-cbc8-1aed-0c97", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"}]
-              }
             ]
           }
         ]
@@ -21211,6 +21307,7 @@
         "comment": "alias: Horrifying Visage",
         "hidden": false,
         "type": "upgrade",
+        "categoryLinks": [{"name": "⟨Dominant⟩", "id": "5e01-a16a-3d2f-6123", "hidden": true, "primary": false, "targetId": "0e1f-21ce-ce46-e3b8"}],
         "constraints": [
           {
             "id": "3549-9358-18e3-ece3",
@@ -21241,24 +21338,6 @@
         "infoLinks": [{"name": "Horrifying Appendage", "id": "7eee-dd3d-1226-0017", "hidden": false, "targetId": "2240-68c6-46ab-dac9", "type": "profile"}],
         "modifiers": [
           {
-            "field": "name",
-            "type": "prepend",
-            "value": "Guiding ",
-            "conditions": [
-              {
-                "childId": "3c00-0969-bf18-b45b",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
             "comment": "Rare",
             "field": "c64b-da3b-672f-6e73",
             "type": "increment",
@@ -21275,64 +21354,6 @@
                 "scope": "roster",
                 "shared": true,
                 "value": 2500
-              }
-            ]
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Guiding Horrifying Appendage",
-            "id": "6a43-3b7a-cdec-2a77",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 1,
-            "selectionEntries": [
-              {
-                "name": "Guiding",
-                "id": "e65e-0d5e-7d83-fe2b",
-                "collective": true,
-                "exportable": false,
-                "hidden": false,
-                "sortIndex": 1,
-                "type": "upgrade",
-                "categoryLinks": [
-                  {"name": "⟨Dominant⟩", "id": "ee52-8ef4-fa75-2286", "hidden": true, "primary": false, "targetId": "0e1f-21ce-ce46-e3b8"},
-                  {"name": "⟨Guiding⟩", "id": "4739-4a8c-9332-8c4c", "hidden": true, "primary": false, "targetId": "3c00-0969-bf18-b45b"}
-                ],
-                "constraints": [
-                  {
-                    "id": "170f-bda9-9717-7f97",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
-                "modifiers": [
-                  {
-                    "field": "hidden",
-                    "type": "set",
-                    "value": true,
-                    "conditions": [
-                      {
-                        "childId": "a0c5-3ac0-4d3e-d8a7",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           }
@@ -21567,7 +21588,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
         "infoLinks": [{"name": "Mark of the Eternal Champion", "id": "29be-0621-1b99-28a5", "hidden": false, "targetId": "6979-4d67-e2dc-e69e", "type": "profile"}],
         "selectionEntryGroups": [
           {
@@ -21627,12 +21648,13 @@
         "infoLinks": [{"name": "Hammer Hand", "id": "d802-6154-980f-d979", "hidden": false, "targetId": "f652-7bcc-7113-9819", "type": "profile"}]
       },
       {
-        "name": "Unnatural Roots",
+        "name": "Feathers of Shadows",
         "id": "9273-19d0-2fcc-fdef",
         "collective": true,
-        "comment": "restriction: Height 1-4 only.",
+        "comment": "alias: Unnatural Roots\nrestriction: Height 1-4 only.",
         "hidden": false,
         "type": "upgrade",
+        "categoryLinks": [{"name": "Flyer", "id": "e410-f897-687f-ecc6", "hidden": true, "primary": false, "targetId": "dc6d-f21e-be27-7f76"}],
         "constraints": [
           {
             "id": "6d73-afc0-269b-c91a",
@@ -21646,8 +21668,8 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
-        "infoLinks": [{"name": "Unnatural Roots", "id": "55f1-56aa-cb07-78ed", "hidden": false, "targetId": "f8a9-3cd1-7684-a17a", "type": "profile"}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "infoLinks": [{"name": "Feathers of Shadows", "id": "55f1-56aa-cb07-78ed", "hidden": false, "targetId": "f8a9-3cd1-7684-a17a", "type": "profile"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -21766,6 +21788,81 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "name",
+            "type": "prepend",
+            "value": "Guiding ",
+            "conditions": [
+              {
+                "childId": "3c00-0969-bf18-b45b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Guiding Feathers of Shadows",
+            "id": "c0dc-d27e-c6a1-1090",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "selectionEntries": [
+              {
+                "name": "Guiding",
+                "id": "3fa6-5307-d453-0bc3",
+                "collective": true,
+                "exportable": false,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "⟨Guiding⟩", "id": "9a81-b21b-c481-ae24", "hidden": true, "primary": false, "targetId": "3c00-0969-bf18-b45b"}],
+                "constraints": [
+                  {
+                    "id": "6e89-d73e-991b-6dd6",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "a0c5-3ac0-4d3e-d8a7",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  }
+                ],
+                "rules": [{"name": "Guiding Feathers of Shadows", "id": "4eca-4cdf-6eb4-7fe9", "description": "The model gains Fly.", "hidden": false}]
               }
             ]
           }
@@ -21958,8 +22055,92 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-        "infoLinks": [{"name": "Hell Can Wait", "id": "703d-7c16-eafd-9d39", "hidden": false, "targetId": "3aa3-64d4-be9b-36e2", "type": "profile"}]
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+        "infoLinks": [{"name": "Hell Can Wait", "id": "703d-7c16-eafd-9d39", "hidden": false, "targetId": "3aa3-64d4-be9b-36e2", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "name",
+            "type": "prepend",
+            "value": "Guiding ",
+            "conditions": [
+              {
+                "childId": "3c00-0969-bf18-b45b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Guiding Hell Can Wait",
+            "id": "69bc-a6ce-ff94-16a2",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "selectionEntries": [
+              {
+                "name": "Guiding",
+                "id": "82ef-693a-6001-181b",
+                "collective": true,
+                "exportable": false,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "categoryLinks": [{"name": "⟨Guiding⟩", "id": "13ed-6837-ab1a-8ccf", "hidden": true, "primary": false, "targetId": "3c00-0969-bf18-b45b"}],
+                "constraints": [
+                  {
+                    "id": "61d5-b049-4f73-8cd1",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "a0c5-3ac0-4d3e-d8a7",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Guiding Hell Can Wait",
+                    "id": "e230-2322-8d0c-f091",
+                    "description": "Units with Hell Can Wait reduce the HP lost due to Supernal by 1.",
+                    "hidden": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Piercing Spike",
@@ -23294,7 +23475,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
         "infoLinks": [{"name": "Curved Tusks", "id": "1df1-53ae-7709-829f", "hidden": false, "targetId": "6714-002c-730b-9f30", "type": "profile"}],
         "modifiers": [
           {
@@ -23349,7 +23530,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -23771,7 +23952,7 @@
             "type": "selectionEntry"
           },
           {
-            "name": "Unnatural Roots",
+            "name": "Feathers of Shadows",
             "id": "2609-a94b-dd86-e985",
             "collective": true,
             "hidden": false,
@@ -23916,21 +24097,22 @@
             "type": "selectionEntry"
           },
           {
-            "name": "Clinging Ichor",
-            "id": "a6a6-cc31-3955-a5ab",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 2,
-            "targetId": "91ec-47d3-0938-a8b7",
-            "type": "selectionEntry"
-          },
-          {
             "name": "Segmented Shell",
             "id": "e1f0-e9ef-6ff7-0219",
             "collective": true,
             "hidden": false,
             "sortIndex": 3,
             "targetId": "d6f8-d70e-56c1-30ac",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Torporous Tendrils",
+            "id": "f318-272d-aea0-813a",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "92b1-a3ca-17ff-76c0",
             "type": "selectionEntry"
           }
         ]
@@ -23979,15 +24161,6 @@
         "hidden": false,
         "entryLinks": [
           {
-            "name": "Torporous Tendrils",
-            "id": "75b2-4463-7db5-538f",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 1,
-            "targetId": "92b1-a3ca-17ff-76c0",
-            "type": "selectionEntry"
-          },
-          {
             "name": "Sorcerous Antennae",
             "id": "c98b-f956-5a18-57db",
             "collective": true,
@@ -24003,6 +24176,16 @@
             "hidden": false,
             "sortIndex": 3,
             "targetId": "a75b-5012-6ff6-22e1",
+            "type": "selectionEntry"
+          },
+          {
+            "name": "Clinging Ichor",
+            "id": "cff7-8803-7152-e369",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 4,
+            "targetId": "91ec-47d3-0938-a8b7",
             "type": "selectionEntry"
           }
         ]
