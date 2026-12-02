@@ -4,7 +4,7 @@
     "id": "3552-6259-4b66-3788",
     "authorName": "NR t9a->bs converter",
     "battleScribeVersion": "2.03",
-    "revision": 9,
+    "revision": 10,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -612,8 +612,9 @@
         ]
       },
       {
-        "name": "Attached",
+        "name": "Assigned",
         "id": "f036-04a1-4adf-1814",
+        "comment": "alias: Attached",
         "hidden": false,
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
@@ -2001,14 +2002,14 @@
         "name": "Extra Support",
         "id": "b810-a004-1c7e-66e2",
         "hidden": false,
-        "typeId": "68f7-9061-a298-f5f8",
-        "typeName": "Attack Attribute",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "ea9d-5b65-af01-37be"}],
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
         "characteristics": [
           {
-            "name": "Attack Attribute",
-            "$text": "A model part with <b>Extra Support</b> replaces the limit on the maximum number of attacks the model can do as Restricted Attack with the value in brackets (X) or, if it includes a +, increases that limit with +X.",
-            "typeId": "bb68-00a7-8cb1-79ba"
+            "name": "Rule",
+            "$text": "The maximum number of Restricted Attacks that a model with <b>Extra Support</b> can make increases by +X.",
+            "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
       },
@@ -2142,8 +2143,9 @@
         ]
       },
       {
-        "name": "Forest",
+        "name": "Forests",
         "id": "72c3-914a-01dc-6acc",
+        "comment": "alias: Forest",
         "hidden": false,
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
@@ -2530,8 +2532,9 @@
         ]
       },
       {
-        "name": "Immune",
+        "name": "Negate",
         "id": "d663-b12c-b61d-96e9",
+        "comment": "alias: Immune",
         "hidden": false,
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
@@ -2539,7 +2542,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "NEW NAME??? xxx Attacks with the Attack Attributes or Properties stated in brackets (X) allocated against a model with <b>Immune (X)</b> lose those Attack Attributes or Properties.",
+            "$text": "Attacks with the Attack Attributes or Properties stated in brackets (X) allocated against a model with <b>Negate (X)</b> lose those Attack Attributes or Properties.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -7090,28 +7093,28 @@
         ]
       },
       {
-        "name": "Close Enough",
-        "id": "ade2-70ff-58b9-96b5",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "When an attack with Close Enough misses, re-roll to-hit. If this re-roll hits the attack looses Direct Hit and reduce the X and Y parameters of Area Attack by 1.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
-      },
-      {
         "name": "Press of Ranks",
         "id": "c4fe-2d4f-2364-ab02",
         "hidden": false,
+        "typeId": "68f7-9061-a298-f5f8",
+        "typeName": "Attack Attribute",
+        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "ea9d-5b65-af01-37be"}],
+        "characteristics": [{"name": "Attack Attribute", "$text": "An attack with <b>Press of Ranks</b> gains +1 to wound, to a maximum of 3+.", "typeId": "bb68-00a7-8cb1-79ba"}]
+      },
+      {
+        "name": "Incarnation",
+        "id": "14d7-fdd4-cad9-78a7",
+        "hidden": false,
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "An attack with <b>Press of Ranks</b> gains +1 to wound, to a maximum of 3+.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The spell targets a Health Pool in the target unit: place an Incarnation marker next to it. The owner of the effect selects one model in the marked Health Pool to gain the Incarnation model part <b>both</b>: <br>&nbsp;&nbsp;&bull; At the beginning of the friendly Shooting Phase, with Duration: End of Phase. <br>&nbsp;&nbsp;&bull; During each Round of Combat, at the Incarnation's Agility Step, with Duration: Round of Combat. <br> A unit can <b>never</b> have more than one of the same Incarnation model part.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       }
     ]
   }

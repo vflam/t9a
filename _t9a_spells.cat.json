@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "sharedProfiles": [
@@ -398,7 +398,7 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "8", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "9", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Universal", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
@@ -616,7 +616,7 @@
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "All units within 12\" of the target when the spell is cast suffer a -2 modifier to their Casting Rolls except spells with Augment and a -1 to hit with Shooting Attacks.",
+            "$text": "All enemy units within 12\" of the target suffer a −1 to hit with Shooting Attacks and a −2 modifier to Casting Rolls. <br> Casting Rolls that target friendly units, from the perspective of their Caster are unaffected. <br> The affected units are determined when the spell is cast.",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -648,7 +648,7 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "9", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "8", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "18*\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
@@ -793,10 +793,14 @@
         "typeName": "Spell",
         "characteristics": [
           {"name": "Casting Value", "$text": "8", "typeId": "f86d-a5a6-1411-30e5"},
-          {"name": "Range", "$text": "12\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Hex, Replicable", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "0", "typeId": "6eb0-063f-d744-e018"},
-          {"name": "Description", "$text": "The target suffers 1 hit with Area Attack (3×2), Str 5, AP 2, and Magical Attacks.", "typeId": "6668-d1b5-e27e-213f"},
+          {
+            "name": "Description",
+            "$text": "The target suffers D6 hits with Str 5, AP 2, and <b>Magical Attacks</b>. <br> <i>The Sacrifice:</i> the number of hits is <b>Maximised</b>.",
+            "typeId": "6668-d1b5-e27e-213f"
+          },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
         ]
       },
@@ -808,10 +812,14 @@
         "typeName": "Spell",
         "characteristics": [
           {"name": "Casting Value", "$text": "6", "typeId": "f86d-a5a6-1411-30e5"},
-          {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Hex", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "2", "typeId": "6eb0-063f-d744-e018"},
-          {"name": "Description", "$text": "The target suffers −1 Def and −1 Off.", "typeId": "6668-d1b5-e27e-213f"},
+          {
+            "name": "Description",
+            "$text": "The target suffers −1 Def and −1 Off. <br> <i>The Sacrifice:</i> moreover, the Caster's model gains +1 Def and +1 Off.",
+            "typeId": "6668-d1b5-e27e-213f"
+          },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
         ]
       },
@@ -823,10 +831,14 @@
         "typeName": "Spell",
         "characteristics": [
           {"name": "Casting Value", "$text": "8", "typeId": "f86d-a5a6-1411-30e5"},
-          {"name": "Range", "$text": "12\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
-          {"name": "Description", "$text": "The target gains Aegis (6+) and Aegis (+1, max. 3+).", "typeId": "6668-d1b5-e27e-213f"},
+          {
+            "name": "Description",
+            "$text": "The target gains <b>Aegis (6+)</b> and <b>Aegis (+1, max. 3+)</b>. <br> <i>The Sacrifice:</i> moreover, the unit containing the Health Pool on which The Sacrifice was performed gains <b>Aegis (+1, max. 3+)</b>.",
+            "typeId": "6668-d1b5-e27e-213f"
+          },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
         ]
       },
@@ -837,13 +849,13 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "9", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "8", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "12\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Aura*, Universal", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "0", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "The target suffers 3 hits with Str 5, AP 2, and Magical Attacks.\n If this spell causes at least one HP loss, the Caster of the spell Recovers 1 HP.",
+            "$text": "The target suffers 3 hits with Str 5, AP 2, and <b>Magical Attacks</b>. <br> <i>The Sacrifice:</i> moreover, if this spell causes at least one HP loss on an enemy unit, the Caster <b>Recovers</b> 1 HP. <br> <i>* The Caster's unit is not targeted.</i>",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -857,12 +869,12 @@
         "typeName": "Spell",
         "characteristics": [
           {"name": "Casting Value", "$text": "10", "typeId": "f86d-a5a6-1411-30e5"},
-          {"name": "Range", "$text": "12\"", "typeId": "ba93-6e90-4696-c2b4"},
-          {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
+          {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Type", "$text": "Augment, Incarnation", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "In each Round of Combat, one model in the target unit gains a “Majesty” model part, with Duration: Round of Combat. Select the affected model immediately before the “Majesty” model part allocates its attacks. \nThe “Majesty” model part has the following Offensive Profile: \n\nMajesty69528.",
+            "$text": "The targeted Health Pool gains an <b>Incarnation</b>: <i>Majesty</i>. <br> <table><thead><tr><th>Offensive</th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th></tr></thead><tbody><tr><td>Majesty</td><td>6</td><td>9</td><td>5</td><td>2</td><td>8</td></tr></tbody></table> <br> At the beginning of a friendly Magic Phase, the Caster <b>may</b> perform The Sacrifice on at most one unit affected by this spell: if so, extend that spell's Duration by One Turn.",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -879,7 +891,11 @@
           {"name": "Range", "$text": "12\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Damage, Hex", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "0", "typeId": "6eb0-063f-d744-e018"},
-          {"name": "Description", "$text": "The target suffers 8 hits with Str 5, AP 2, and Magical Attacks.", "typeId": "6668-d1b5-e27e-213f"},
+          {
+            "name": "Description",
+            "$text": "The target suffers 8 hits with Str 5, AP 2, and <b>Magical Attacks</b>. <br> <i>The Sacrifice:</i> Range 18\".",
+            "typeId": "6668-d1b5-e27e-213f"
+          },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
         ]
       },
@@ -924,13 +940,13 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "9", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "10", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
-          {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
+          {"name": "Type", "$text": "Augment, Incarnation", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "Choose a single model part in the target unit when casting the spell. This model part gains Breath Attack (Str 4, AP 0, Flaming Attacks,Magical Attacks) and Grind Attack (2D6, Str 4, AP 0, Flaming Attacks, Magical Attacks, Unmodifiable).",
+            "$text": "The targeted Health Pool gains an <b>Incarnation</b>: <i>Dragon's Roar</i>, with Agi 4, <b>Breath Attack (Str 4, AP 0, Flaming Attacks, Magical Attacks)</b> and <b>Grind Attack (2D6, Str 4, AP 0, Flaming Attacks, Magical Attacks, Unmodifiable)</b>.",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1062,11 +1078,11 @@
         "characteristics": [
           {"name": "Casting Value", "$text": "10", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
-          {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
+          {"name": "Type", "$text": "Augment, Incarnation", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "2", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "Mark a Health Pool in the target. In each Round of Combat one model in the marked Health Pool gains a Guardian model part with Duration: Round of Combat. Select which model immediately before the Wild Guardian allocates its attacks. A unit can never have more than one Guardian model part. \n The Guardian model part has: \nGuardian43633.",
+            "$text": "The targeted Health Pool gains an <b>Incarnation</b>: <i>Wild Guardian</i>. <br> <table><thead><tr><th>Offensive</th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th></tr></thead><tbody><tr><td>Wild Guardian</td><td>4</td><td>3</td><td>6</td><td>3</td><td>3</td></tr></tbody></table>",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1237,7 +1253,7 @@
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "The next two hits the target would suffer are ignored. \nIf the target is hit by several simultaneous hits, the owner of the unit chooses which hits to ignore. (Hits that are multiplied into several hits e.g. due to Fury or Area Attack) are ignored after multiplication.",
+            "$text": "The next three hits the target would suffer are ignored. <br> <i>If the target is hit by several simultaneous hits, the owner of the unit chooses which hits to ignore. Hits that are multiplied into several hits <i>(e.g. due to <b>Area Attack</b> or <b>Fury</b>)</i> are ignored only <i>after</i> multiplication.</i> <br> <i>* Can only target units of Height 0-3.</i>",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1288,7 +1304,7 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "11", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "8", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Hex", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
@@ -1303,7 +1319,7 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "11", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "10", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Hex", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
@@ -1338,12 +1354,12 @@
         "typeName": "Spell",
         "characteristics": [
           {"name": "Casting Value", "$text": "6", "typeId": "f86d-a5a6-1411-30e5"},
-          {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Range", "$text": "24*\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "The target gains Fearless.\nIn addition, it may immediately perform a 5\" Magical Move. This spell may target units in Ambush. If so, the target unit immediately enters the Battlefied following normal Ambush rules, instead of performing a Magical Move.",
+            "$text": "The target gains <b>Fearless</b>, and it <b>may</b> immediately perform a <b>Magical Move (5\" Mob)</b>. <br> If targeting a unit in Ambush, instead the target unit (as well as any Attachable Model in Ambush that are joined to it) immediately enters the Battlefield following normal Ambush rules and gains <b>Fearless</b>. <br> <i>* The spell <b>may</b> target a friendly unit in <b>Ambush</b>.</i>",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "true", "typeId": "f652-4361-2e55-57e2"}
@@ -1570,7 +1586,7 @@
           {"name": "Duration", "$text": "0", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "Choose one of the following effects, for each target:<br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> HP equal to its Rsr value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> HP equal to its Rsr value. Some models can only <b>Recover</b> 2 HP from this spell each Magic Phase: <br>&nbsp;&nbsp;&bull; Height 4--5 models with Solitary.<br>&nbsp;&nbsp;&bull; Characters and models with War Platform.",
+            "$text": "Choose one of the following effects, for each target: <br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> HP equal to its Rsr value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> HP equal to its Rsr value. <br> Some models can only <b>Recover</b> 2 HP from this spell each Magic Phase: <br>&nbsp;&nbsp;&bull; Height 4-5 models with Solitary. <br>&nbsp;&nbsp;&bull; Characters and models with War Platform.",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1627,7 +1643,7 @@
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "Place a Forest* underneath the target until the last model in the unit is removed as a casualty. This Forest always extends up to the edges of the target's Unit Boundary (even if the unit moves or changes formation). Whenever the target is within 3\" of another Forest or an another unit entirely with Sylvan Spirit, it must reroll to-hit and to-wound rolls of '1' with its Melee Attacks.<br> <i>* You may place a marker next to the unit instead</i>",
+            "$text": "Place a Forest* underneath the target until the last model in the unit is removed as a casualty. This Forest always extends up to the edges of the target's Unit Boundary (even if the unit moves or changes formation). Whenever the target is within 3\" of another Forest or another unit entirely with Sylvan Spirit, it must re-roll to-hit and to-wound rolls of '1' with its Melee Attacks. <br> <i>* You <b>may</b> place a marker next to the unit instead</i>",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1670,13 +1686,13 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "6", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "5", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Damage, Hex, Missile, Replicable", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "0", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "The target suffers one hit with Str 2, AP 0, <b>Area Attack (1×5)</b>, <b>Direct Hit (Str 4, AP 1, Multiple Wounds (2))</b>, and <b>Magical Attacks</b>.<br> The hits from <i>Spear of Infinity</i> gain +1 Str, +1 AP for each successful Casting Roll (regardless whether dispelled or not) for a spell before this spell during the current Magic Phase.",
+            "$text": "The target suffers one hit with Str 2, AP 0, <b>Area Attack (1×5)</b>, <b>Direct Hit (Str 4, AP 1, Multiple Wounds (2))</b>, and <b>Magical Attacks</b>. <br> The hits from <i>Spear of Infinity</i> gain +1 Str and +1 AP for <b>each</b> successful Casting Roll (regardless whether dispelled or not) before this spell during the current Magic Phase.",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1714,7 +1730,7 @@
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "The target gains two Protection Tokens with Duration: One Turn. Whenever a friendly Health Pool within 18\" suffers an unsaved wound before special saves, the Caster may discard one Protection Token to prevent:<br>&nbsp;&nbsp;&bull; Two Health Point losses for Rank-and-File models with Height 1. <br>&nbsp;&nbsp;&bull; One Health Point loss otherwise.A Health Pool can only be affected twice per Phase. Characters and/or models with Height 4-5 can only be affected once per Phase. <br><i>Note, if the attack has Multiple Wounds, apply the multiplication before ignoring Health point losses.</i>",
+            "$text": "The target gains two Protection Tokens with Duration: One Turn. Whenever a friendly Health Pool within 18\" suffers an unsaved wound, before special saves, the Caster <b>may</b> discard one Protection Token to prevent: <br>&nbsp;&nbsp;&bull; Two HP losses for Rank-and-File models with Height 1. <br>&nbsp;&nbsp;&bull; One HP loss otherwise. <br> A given Health Pool cannot benefit more than twice from this effect during each phase. Characters and models with Height 4-5 can only benefit once per phase. <br> <i>Note, if the attack has Multiple Wounds, apply the multiplier before preventing Health Point losses. If a model has a special save, you must choose to either use a Protection Token or attempt the special save roll.</i>",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1795,13 +1811,13 @@
         "typeId": "f4d6-35c2-496b-c7e9",
         "typeName": "Spell",
         "characteristics": [
-          {"name": "Casting Value", "$text": "8", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Casting Value", "$text": "6", "typeId": "f86d-a5a6-1411-30e5"},
           {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "The target gains <b>Hard Target (1)</b>. In addition, the target gains an Incarnation: <i>Sandstorm</i> with the following Offensive Profile and Attack Attributes: <br> <table><thead><tr><th>Offensive</th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th></tr></thead><tbody><tr><td>Sandstorm</td><td></td><td></td><td></td><td></td><td>10</td></tr></tbody></table>. <br> <b>Grind Attack (2D6 hits, Str 2, AP 1, Unmodifiable)</b>.",
+            "$text": "The target gains <b>Hard Target (1)</b>.<br> In addition, the target gains an Incarnation: <i>Sandstorm</i> with Agi 10 and <b>Grind Attack (2D6, Str 2, AP 1, Unmodifiable)</b>.",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -1834,12 +1850,12 @@
         "typeName": "Spell",
         "characteristics": [
           {"name": "Casting Value", "$text": "6", "typeId": "f86d-a5a6-1411-30e5"},
-          {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Range", "$text": "24*\"", "typeId": "ba93-6e90-4696-c2b4"},
           {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
           {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
           {
             "name": "Description",
-            "$text": "The target gains <b>Fearless</b>. <br> In addition, it may immediately perform a <b>Magical Move (Mob 5)</b>. <br> This spell may target units in <b>Ambush</b>. If so, the target unit immediately enters the Battlefield following normal <b>Ambush</b> rules, instead of performing a <b>Magical Move</b>.",
+            "$text": "The target gains <b>Fearless</b>, and it <b>may</b> immediately perform a <b>Magical Move (5\" Mob)</b>. <br> If targeting a unit in Ambush, instead the target unit (as well as any Attachable Model in Ambush that are joined to it) immediately enters the Battlefield following normal Ambush rules and gains <b>Fearless</b>. <br> <i>* The spell <b>may</b> target a friendly unit in <b>Ambush</b>.</i>",
             "typeId": "6668-d1b5-e27e-213f"
           },
           {"name": "Bound", "$text": "false", "typeId": "f652-4361-2e55-57e2"}
@@ -3497,7 +3513,7 @@
             "id": "2843-ca3c-f0ed-46b6",
             "collective": true,
             "hidden": false,
-            "sortIndex": 4,
+            "sortIndex": 5,
             "type": "upgrade",
             "constraints": [
               {
@@ -3521,17 +3537,6 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "0eb6-4350-a18a-a9bf",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "root-entry-self",
-                    "shared": true,
-                    "type": "atMost",
-                    "value": 0
-                  },
-                  {
                     "childId": "c04d-1882-6246-277c",
                     "field": "selections",
                     "includeChildForces": true,
@@ -3551,7 +3556,7 @@
             "id": "e48e-1d9b-63cd-1504",
             "collective": true,
             "hidden": false,
-            "sortIndex": 5,
+            "sortIndex": 4,
             "type": "upgrade",
             "constraints": [
               {
@@ -3576,6 +3581,17 @@
                 "conditions": [
                   {
                     "childId": "c04d-1882-6246-277c",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "root-entry-self",
+                    "shared": true,
+                    "type": "atMost",
+                    "value": 0
+                  },
+                  {
+                    "childId": "0eb6-4350-a18a-a9bf",
                     "field": "selections",
                     "includeChildForces": true,
                     "includeChildSelections": true,

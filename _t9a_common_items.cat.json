@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [{"name": "T9A Spells", "id": "5d27-fb56-12ef-b301", "importRootEntries": false, "targetId": "a537-9001-2890-1713", "type": "catalogue"}],
@@ -32,7 +32,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "The bearer's unit <b>may</b> reroll failed Panic Tests. <br>If the Battle Standard Bearer or the General is part of the bearer's unit, it automatically passes Panic Tests instead.",
+            "$text": "The bearer's unit <b>may</b> re-roll failed Panic Tests. <br> If the Battle Standard Bearer or the General is part of the bearer's unit, it automatically passes Panic Tests instead.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -105,7 +105,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: One Phase <br>Can be activated during the opponent's Siphon the Veil (Magic Phase, step 2). <br> When activated, choose a Caster and select one of their spells <i>(Bound or Learned)</i>: the chosen Caster cannot voluntarily cast the selected instance of this spell. <br><i>E.g. if a caster has the same spell more than one time, only a single instance cannot be cast, and this has no effect on <b>Magical Mishap</b></i>",
+            "$text": "One use only. Duration: End of Phase – Lingering. <br> <b>May</b> be activated during the opponent's Siphon the Veil (step 2 of the Magic Phase): select a Caster and select one of their spells <i>(Bound or Learned)</i>: the chosen Caster cannot voluntarily cast the selected instance of this spell. <br> <i>E.g. if a caster has the same spell more than one time, only a single instance cannot be cast, and this has no effect on <b>Magical Mishap</b>.</i>",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -208,7 +208,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "One use only. Duration: End of Turn. <br>May be activated at the start of any Phase. <br> The bearer's unit gains <b>Hard Target (2)</b>.",
+            "$text": "One use only. Duration: End of Turn. <br> <b>May</b> be activated at the start of any phase: the bearer's unit gains <b>Hard Target (2)</b>.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -223,7 +223,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: End of Turn <br><b>Breath Attack (Str 4, AP 1, Flaming Attacks, Stand and Shoot)</b>.",
+            "$text": "One use only. Duration: End of Phase. <br> <b>May</b> be activated when successfully charged: <b>Breath Attack (Str 4, AP 1, Flaming Attacks, Magical Attacks, Stand and Shoot)</b>.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -253,7 +253,7 @@
         "characteristics": [
           {
             "name": "Armour Enchant",
-            "$text": "The bearer <b>must</b> reroll its failed Armour Saves.<br>The bearer automatically fails all Aegis Saves and Regeneration Saves, regardless of whether <b>Using the Shield</b> or not.",
+            "$text": "The bearer <b>must</b> re-roll its failed Armour Saves. <br> The bearer automatically fails all Aegis Saves and Regeneration Saves, regardless of whether <b>Using the Shield</b> or not.",
             "typeId": "ddfb-d964-d4d4-ca48"
           }
         ]
@@ -295,7 +295,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "One use only. Duration: End of Combat. <br>Can be activated during Combat Choices. <br> The bearer's unit gains <b>Flaming Attacks</b>",
+            "$text": "One use only. Duration: End of Combat. <br> <b>May</b> be activated during Combat Choices: the bearer's unit gains <b>Flaming Attacks</b>.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -338,7 +338,7 @@
         "typeName": "Weapon Enchant",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
         "characteristics": [
-          {"name": "Weapon Enchant", "$text": "<b>Crush Attack</b>. <br>This Crush Attack gains +1 to hit towards models with Height 5.", "typeId": "0817-5783-f763-200f"}
+          {"name": "Weapon Enchant", "$text": "<b>Crush Attack</b>. <br> This Crush Attack gains +1 to hit versus models with Height 5.", "typeId": "0817-5783-f763-200f"}
         ]
       },
       {
@@ -387,7 +387,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "<b>Attached</b>, which cannot be lost. <br>While there is an enemy Character in contact with the wielder's unit, the wielder gains +1 Att, +2 Str, and +2 AP.",
+            "$text": "<b>Assigned</b>, which cannot be lost. <br> While there is an enemy Character in contact with the wielder's unit, the wielder gains +1 Att, +2 Str, and +2 AP.",
             "typeId": "0817-5783-f763-200f"
           }
         ]
@@ -480,7 +480,13 @@
         "typeId": "dd4b-2e96-5451-224b",
         "typeName": "Potions and Scrolls",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "cccb-9d55-f65c-97a1"}],
-        "characteristics": [{"name": "Potions and Scrolls", "$text": "One use only. Duration: Instant.<br>The bearer's model <b>Recovers</b> 1 HP.", "typeId": "787f-4507-5a22-ddb0"}]
+        "characteristics": [
+          {
+            "name": "Potions and Scrolls",
+            "$text": "One use only. Duration: Instant. <br> <b>May</b> be activated at the start of any phase, or during Combat Choices (step 2.C of the Round of Combat sequence): the bearer's model <b>Recovers</b> 1 HP.",
+            "typeId": "787f-4507-5a22-ddb0"
+          }
+        ]
       },
       {
         "name": "Potion of Power Preservation",
@@ -492,7 +498,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: Instant.<br>May be used immediately when a Casting Roll or Dispel Roll fails, due to not rolling high enough: do not discard the Magic Dice used in this unsuccessful attempt.",
+            "$text": "One use only. Duration: Instant. <br> <b>May</b> be activated immediately when a Casting Roll or Dispel Roll fails, due to not rolling high enough: do not discard the Magic Dice used in this unsuccessful attempt.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -504,7 +510,13 @@
         "typeId": "dd4b-2e96-5451-224b",
         "typeName": "Potions and Scrolls",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "cccb-9d55-f65c-97a1"}],
-        "characteristics": [{"name": "Potions and Scrolls", "$text": "One use only. Duration: Round of Combat.<br>+3 Agi.", "typeId": "787f-4507-5a22-ddb0"}],
+        "characteristics": [
+          {
+            "name": "Potions and Scrolls",
+            "$text": "One use only. Duration: Round of Combat. <br> <b>May</b> be activated during Combat Choices (step 2.C of the Round of Combat sequence): the bearer gains +3 Agi.",
+            "typeId": "787f-4507-5a22-ddb0"
+          }
+        ],
         "modifiers": [
           {"affects": "self.profiles.Offensive", "field": "7a92-d09f-2671-cf10", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 3},
           {
@@ -543,7 +555,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "One use only. Duration: End of Combat. <br>Can be activated during Combat Choices: <br> Rank-and-File models in the bearer's unit gain +1 AP.",
+            "$text": "One use only. Duration: End of Combat. <br> <b>May</b> be activated during Combat Choices: Rank-and-File models in the bearer's unit gain +1 AP.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ],
@@ -576,8 +588,9 @@
         ]
       },
       {
-        "name": "Scroll of a Free Mind",
+        "name": "Scroll of a Flexible Mind",
         "id": "b6dc-a455-9428-f2a7",
+        "comment": "alias: Scroll of a Free Mind",
         "hidden": false,
         "typeId": "dd4b-2e96-5451-224b",
         "typeName": "Potions and Scrolls",
@@ -585,7 +598,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: Permanent. <br>Can be activated in a friendly Magic Phase before drawing a Flux card: the bearer loses all its Learned Spells from its selected Magic Path granted by <b>Wizard Apprentice</b>, <b>Wizard Adept</b>, <b>Wizard Master</b>, or Universal Swap (the Hereditary Spell, as well as spells granted by other sources, are unaffected). <br>The bearer gains the same number of spells from a single other Path available to them during list creation. <br>The spells are gained starting from the first spell of the Path, progressing towards the last spell of the Path. <br>This does not change the bearer's chosen Magic Path.<br> <i>Note: by doing so, it is possible that a single Wizard gain the same spell twice – yet they still won't be able to cast that same spell multiple times (for example, a Death Cult Hierarch with <b>Wizard Adept</b> and <b>Soul Conduit</b> that selected spells #1 and #3 from Divination and swapped to Duty is Eternal during Battle Setup selects Evocation with Scroll of the Free Mind: they now know Whispers of the Veil twice, as well as Danse Macabre, and Duty is Eternal)</i>.",
+            "$text": "One use only. Duration: End of Phase. <br> <b>May</b> be activated before Draw Flux Card (step 1 of the Magic Phase): the bearer loses all its Learned Spells from its selected Magic Path granted by <b>Wizard Apprentice</b>, <b>Wizard Adept</b>, <b>Wizard Master</b> (the Hereditary Spell, as well as spells granted by other sources, are unaffected). <br> Select a Path of Magic that the bearer could have taken during Build an Army (step 1.B of Battle Preparations): they gain spells from this Path depending on its Wizard level: <br>&nbsp;&nbsp;&bull; Wizard Apprentice: spell #1. <br>&nbsp;&nbsp;&bull; Wizard Adept: spells #1-4. <br>&nbsp;&nbsp;&bull; Wizard Master: spells #1-6. <br> This does not change the bearer's initially chosen Magic Path.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -600,7 +613,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: Instant.<br>May be activated in the opponent's Magic Phase, immediately after Excess Magic: the opponent immediately discards 1 Magic Dice.",
+            "$text": "One use only. Duration: Instant. <br> <b>May</b> be used immediately after seeing the result of a Dispelling Roll (step 5 of the Casting Spells sequence): add one additional free Magic Dice to this Dispelling Roll.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -615,7 +628,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: Instant.<br>Can be used immediately after a seeing the result of a Casting Roll Roll Dice <i>(5.A Casting Spells, 3)</i> of a Learned Spell by the bearer.<br>The bearer may add one additional free Magic Dice to this Casting Roll. <br>The limit of five Magic Dice still applies.<br><i>Note: The usage of a Power Scroll can change a Casting Roll to a Miscast.</i>",
+            "$text": "One use only. Duration: Instant. <br> <b>May</b> be used immediately after seeing the result of a Casting Roll (step 3 of the Casting Spells sequence) of a Learned Spell by the bearer: add a single free Magic Dice to this Casting Roll. <br> The limit of five Magic Dice still applies. <br> <i>Note: The usage of <i>Scroll of Power</i> can change a Casting Roll to a Miscast.</i>",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -630,7 +643,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "Attacks with Armour Penetration 3 or less can <b>never</b> <br>reduce the Armour Save roll of the bearer's unit to worse than 6+.",
+            "$text": "Attacks with AP 3 or less can <b>never</b> reduce the Armour Save roll of Rank-and-File models in the bearer's unit to worse than 6+.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -696,7 +709,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: One Phase. <br>Can be activated at any time during your Magic Phase. The bearer knows the spell indicated in brackets in addition to its other spells, unless the bearer already knows it.",
+            "$text": "One use only. Duration: End of Phase. <br> <b>May</b> be activated at any time during your Magic Phase: the bearer knows the spell indicated in brackets in addition to its other spells, unless they already know it.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -815,7 +828,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "Successful Armour Saves, Regeneration Saves and Aegis Saves against attacks made with Vorpal Binding must be rerolled.",
+            "$text": "Successful Armour Saves, Regeneration Saves and Aegis Saves against attacks made with Vorpal Binding must be re-rolled.",
             "typeId": "0817-5783-f763-200f"
           }
         ]
@@ -830,7 +843,7 @@
         "characteristics": [{"name": "Armour Enchant", "$text": "<b>Assigned</b>, which cannot be lost, and <br> <b>Resistance (Melee Attacks)</b>.", "typeId": "ddfb-d964-d4d4-ca48"}]
       },
       {
-        "name": "Who is affected ?",
+        "name": "Who is affected?",
         "id": "c8fd-609c-b4fd-89a4",
         "hidden": false,
         "typeId": "7b22-b208-93b8-3077",
@@ -851,7 +864,7 @@
         "typeId": "5d4b-9a2e-1ee5-66f0",
         "typeName": "Armour Enchant",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "8c28-9fd1-372b-305b"}],
-        "characteristics": [{"name": "Armour Enchant", "$text": "+3 Arm. <br> The models Armour value can <b>never</b> be improved beyond 5.", "typeId": "ddfb-d964-d4d4-ca48"}],
+        "characteristics": [{"name": "Armour Enchant", "$text": "+3 Arm. <br> The model's Arm can <b>never</b> be improved beyond 2+.", "typeId": "ddfb-d964-d4d4-ca48"}],
         "modifiers": [
           {"affects": "self.profiles.Defensive", "field": "00fe-697b-eb17-c206", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 3},
           {
@@ -872,6 +885,21 @@
             "type": "ceil",
             "value": 5,
             "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Scroll of Shapeshifting",
+        "id": "2311-4207-7955-7055",
+        "hidden": false,
+        "typeId": "dd4b-2e96-5451-224b",
+        "typeName": "Potions and Scrolls",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "cccb-9d55-f65c-97a1"}],
+        "characteristics": [
+          {
+            "name": "Potions and Scrolls",
+            "$text": "One use only. Duration: One Turn. <br> <b>May</b> be activated during Combat Choices: <b>set</b> the bearer's Att to 4, Str to 5, and AP to 3; the bearer gains <b>Regeneration (4+)</b> and Innate Weapons. <br> While this effect is active, the model part can only use Innate Weapons.",
+            "typeId": "787f-4507-5a22-ddb0"
           }
         ]
       }
@@ -1689,7 +1717,7 @@
         "name": "Destiny's Call",
         "id": "0efd-a307-b60d-5ea9",
         "collective": true,
-        "comment": "restriction: Cannot be taken with Construct. Height 1, 2, 3, 4 only.",
+        "comment": "restriction: Cannot be taken with Construct. Height 1, 2, 3 only.",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -1799,33 +1827,6 @@
                       },
                       {
                         "childId": "8425-1339-fedd-7297",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 0
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "b2ef-7b34-2347-daab",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
-                      },
-                      {
-                        "childId": "b2ef-7b34-2347-daab",
                         "field": "selections",
                         "includeChildForces": true,
                         "includeChildSelections": true,
@@ -2398,42 +2399,20 @@
         "constraints": [
           {
             "id": "bb09-2e44-79c4-65cd",
-            "comment": "Uncommon",
+            "comment": "Legendary",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Legendary**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
             "type": "max",
-            "value": 0
+            "value": 1
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-        "infoLinks": [{"name": "Banner of Courage", "id": "4bad-5ea6-31f2-fad8", "hidden": false, "targetId": "818f-90eb-fa43-e4d2", "type": "profile"}],
-        "modifiers": [
-          {
-            "comment": "Uncommon",
-            "field": "bb09-2e44-79c4-65cd",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1500
-              }
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Banner of Courage", "id": "4bad-5ea6-31f2-fad8", "hidden": false, "targetId": "818f-90eb-fa43-e4d2", "type": "profile"}]
       },
       {
         "name": "Banner of Speed",
@@ -2591,6 +2570,7 @@
         "name": "King Slayer",
         "id": "d9bd-9ee6-564b-e050",
         "collective": true,
+        "comment": "restriction: Cannot be taken with Solitary.",
         "hidden": false,
         "type": "upgrade",
         "categoryLinks": [{"name": "Weapon Enchant", "id": "6d71-626a-e7f2-d5f1", "hidden": true, "primary": false, "targetId": "c68b-884a-a0d7-b8b4"}],
@@ -2621,7 +2601,27 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
-        "infoLinks": [{"name": "King Slayer", "id": "a41b-e6ba-b3fc-d281", "hidden": false, "targetId": "e8ce-1df9-dc68-d7b8", "type": "profile"}]
+        "infoLinks": [{"name": "King Slayer", "id": "a41b-e6ba-b3fc-d281", "hidden": false, "targetId": "e8ce-1df9-dc68-d7b8", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "499f-aeb4-d942-d4bc",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Touch of Greatness",
@@ -3892,7 +3892,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}],
         "infoLinks": [{"name": "Talisman of the Void", "id": "52f3-1f55-3eda-a440", "hidden": false, "targetId": "592b-7d87-5e75-e462", "type": "profile"}]
       },
       {
@@ -4121,10 +4121,10 @@
         "infoLinks": [{"name": "Binding Scroll", "id": "c292-432b-6498-aebe", "hidden": false, "targetId": "f1fe-5148-3a53-13f8", "type": "profile"}]
       },
       {
-        "name": "Scroll of a Free Mind",
+        "name": "Scroll of a Flexible Mind",
         "id": "0538-a42b-bba1-55fe",
         "collective": true,
-        "comment": "restriction: Models with Wizard only.",
+        "comment": "alias: Scroll of a Free Mind\nrestriction: Models with Wizard only.",
         "hidden": false,
         "type": "upgrade",
         "constraints": [
@@ -4154,7 +4154,7 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-        "infoLinks": [{"name": "Scroll of a Free Mind", "id": "e141-07d6-1493-b557", "hidden": false, "targetId": "b6dc-a455-9428-f2a7", "type": "profile"}],
+        "infoLinks": [{"name": "Scroll of a Flexible Mind", "id": "e141-07d6-1493-b557", "hidden": false, "targetId": "b6dc-a455-9428-f2a7", "type": "profile"}],
         "modifiers": [
           {
             "field": "hidden",
@@ -4566,6 +4566,155 @@
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
         "infoLinks": [{"name": "Spell Scroll", "id": "42b2-5cc2-742d-1342", "hidden": false, "targetId": "53e3-cb05-65c2-ccdf", "type": "profile"}],
         "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "6c7e-be70-e418-112c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scroll of Shapeshifting",
+        "id": "de99-1ad7-6a95-412a",
+        "collective": true,
+        "comment": "restriction: Models with Wizard only. Height 1, 2, 3 only.",
+        "hidden": false,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "fc3f-6ae3-9d6c-2f23",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "percentValue": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "cd0b-2e5e-fff9-e5fa",
+            "comment": "Legendary",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Legendary**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "infoLinks": [{"name": "Scroll of Shapeshifting", "id": "1e0a-0cb4-6ddb-565b", "hidden": false, "targetId": "2311-4207-7955-7055", "type": "profile"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8ae7-fb8a-bebd-4980",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "8ae7-fb8a-bebd-4980",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5c6c-cc9e-9ab6-e6bd",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "5c6c-cc9e-9ab6-e6bd",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "8425-1339-fedd-7297",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      },
+                      {
+                        "childId": "8425-1339-fedd-7297",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 0
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "field": "hidden",
             "type": "set",
