@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 375,
+    "revision": 376,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -22,7 +22,7 @@
       {"name": "Mounts", "id": "3127-9a27-5f7d-5744", "hidden": false},
       {"name": "Sylvan Bow", "id": "07c6-567f-2d46-e4bc", "comment": "sylvanBow", "hidden": true},
       {"name": "Sylvan Spirit", "id": "7a39-fa6d-6a93-5b21", "comment": "sylvan_spirit", "hidden": true},
-      {"name": "Captain and Attached", "id": "e4f6-8aaa-e455-8e9c", "comment": "attached", "hidden": true},
+      {"name": "Captain and Assigned", "id": "e4f6-8aaa-e455-8e9c", "comment": "attached", "hidden": true},
       {"name": "Sylvan Blades Or Lance", "id": "cc0a-bf7d-93e3-9560", "comment": "sylvan_blades_or_lance", "hidden": true},
       {"name": "Not Solitary Leader", "id": "3f6d-9692-445e-d41b", "comment": "not_solitary_leader", "hidden": true},
       {
@@ -154,6 +154,49 @@
             "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
+      },
+      {
+        "name": "Clearing Spirits",
+        "id": "3cff-1162-6fe9-8978",
+        "comment": "Rare",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "995c-3e2e-df33-984a",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of **Clearing Spirits** (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "995c-3e2e-df33-984a",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ]
       }
     ],
     "costTypes": [
@@ -186,7 +229,7 @@
         "id": "1900-9194-be1c-865d",
         "collective": true,
         "hidden": false,
-        "sortIndex": 3,
+        "sortIndex": 4,
         "targetId": "8028-fd5d-6102-5c3e",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Characters", "id": "376f-9faa-a64b-41a2", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
@@ -196,7 +239,7 @@
         "id": "e8c0-2611-83e2-f51d",
         "collective": true,
         "hidden": false,
-        "sortIndex": 4,
+        "sortIndex": 5,
         "targetId": "4e2a-c220-5ce1-8eee",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Characters", "id": "af25-6769-7bcf-54e2", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
@@ -206,7 +249,7 @@
         "id": "73d2-d995-dce6-31da",
         "collective": true,
         "hidden": false,
-        "sortIndex": 5,
+        "sortIndex": 6,
         "targetId": "efd2-d4f9-fc4d-a26a",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Characters", "id": "9606-a354-8a64-16fd", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
@@ -216,7 +259,7 @@
         "id": "ac21-aa3c-0236-16a9",
         "collective": true,
         "hidden": false,
-        "sortIndex": 6,
+        "sortIndex": 7,
         "targetId": "5725-c813-d27b-9281",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Characters", "id": "c65d-78ec-5317-e621", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
@@ -226,7 +269,7 @@
         "id": "367c-d345-b2e1-f765",
         "collective": true,
         "hidden": false,
-        "sortIndex": 7,
+        "sortIndex": 8,
         "targetId": "7e31-fdc6-269d-fe2d",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Characters", "id": "89b5-a238-1a75-cb84", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
@@ -236,7 +279,7 @@
         "id": "c538-e901-6159-4eeb",
         "collective": true,
         "hidden": false,
-        "sortIndex": 8,
+        "sortIndex": 9,
         "targetId": "b774-d215-5325-e378",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Characters", "id": "e7c5-f51c-66e9-ac89", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
@@ -246,7 +289,7 @@
         "id": "e715-89d2-fb1e-b3ba",
         "collective": true,
         "hidden": false,
-        "sortIndex": 9,
+        "sortIndex": 10,
         "targetId": "d015-e454-c195-e65a",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Characters", "id": "8a15-5c42-2e70-d206", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
@@ -256,7 +299,7 @@
         "id": "b811-b466-fa8d-a4bb",
         "collective": true,
         "hidden": false,
-        "sortIndex": 10,
+        "sortIndex": 11,
         "targetId": "af53-797f-8066-b332",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Core", "id": "5260-7810-3b25-eb58", "hidden": false, "primary": true, "targetId": "3ce6-a508-6ef9-ca64"}]
@@ -266,7 +309,7 @@
         "id": "e5bf-4e5b-9582-6fc2",
         "collective": true,
         "hidden": false,
-        "sortIndex": 11,
+        "sortIndex": 12,
         "targetId": "faaf-22f4-a243-e4f3",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Core", "id": "e5bd-1cb9-f096-2cfd", "hidden": false, "primary": true, "targetId": "3ce6-a508-6ef9-ca64"}]
@@ -276,7 +319,7 @@
         "id": "68fa-e861-4438-f462",
         "collective": true,
         "hidden": false,
-        "sortIndex": 12,
+        "sortIndex": 13,
         "targetId": "7ba7-c8b1-2370-1ecc",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Core", "id": "ce62-99f0-beda-085c", "hidden": false, "primary": true, "targetId": "3ce6-a508-6ef9-ca64"}]
@@ -286,7 +329,7 @@
         "id": "977d-282d-7f5c-e1f6",
         "collective": true,
         "hidden": false,
-        "sortIndex": 13,
+        "sortIndex": 14,
         "targetId": "9750-45fc-16c2-c039",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Core", "id": "d890-ebab-23e6-97fd", "hidden": false, "primary": true, "targetId": "3ce6-a508-6ef9-ca64"}]
@@ -296,7 +339,7 @@
         "id": "d80a-d55f-c664-dfa5",
         "collective": true,
         "hidden": false,
-        "sortIndex": 14,
+        "sortIndex": 15,
         "targetId": "4abf-b138-fb57-af07",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Special", "id": "574c-275c-06dc-468b", "hidden": false, "primary": true, "targetId": "b487-3482-1a20-446a"}]
@@ -306,7 +349,7 @@
         "id": "57b8-a6d4-dcf0-05d1",
         "collective": true,
         "hidden": false,
-        "sortIndex": 15,
+        "sortIndex": 16,
         "targetId": "0064-3efa-28cc-deda",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Special", "id": "f551-6268-e278-969d", "hidden": false, "primary": true, "targetId": "b487-3482-1a20-446a"}]
@@ -316,7 +359,7 @@
         "id": "1978-6cf5-58d3-d25a",
         "collective": true,
         "hidden": false,
-        "sortIndex": 16,
+        "sortIndex": 17,
         "targetId": "c004-df4c-5906-ed38",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Special", "id": "c979-c061-70eb-93b2", "hidden": false, "primary": true, "targetId": "b487-3482-1a20-446a"}]
@@ -326,7 +369,7 @@
         "id": "398b-bb75-2a53-40ef",
         "collective": true,
         "hidden": false,
-        "sortIndex": 17,
+        "sortIndex": 18,
         "targetId": "56d7-e1b8-33ff-e709",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Special", "id": "31f6-34a5-7d84-73e9", "hidden": false, "primary": true, "targetId": "b487-3482-1a20-446a"}]
@@ -336,7 +379,7 @@
         "id": "366a-b45c-5c23-a1bf",
         "collective": true,
         "hidden": false,
-        "sortIndex": 18,
+        "sortIndex": 19,
         "targetId": "0c4c-c9ed-a9c6-f5de",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Special", "id": "1708-b5bd-b09b-0203", "hidden": false, "primary": true, "targetId": "b487-3482-1a20-446a"}]
@@ -346,7 +389,7 @@
         "id": "975e-b848-c410-6a69",
         "collective": true,
         "hidden": false,
-        "sortIndex": 19,
+        "sortIndex": 20,
         "targetId": "b40d-469c-b18f-7dde",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Special", "id": "e650-8475-fe8c-cd88", "hidden": false, "primary": true, "targetId": "b487-3482-1a20-446a"}]
@@ -356,7 +399,7 @@
         "id": "ac42-3ed8-b7df-36ef",
         "collective": true,
         "hidden": false,
-        "sortIndex": 20,
+        "sortIndex": 21,
         "targetId": "2df0-cebf-baf7-b644",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Special", "id": "1218-a381-25b7-3705", "hidden": false, "primary": true, "targetId": "b487-3482-1a20-446a"}]
@@ -366,7 +409,7 @@
         "id": "0608-d633-e822-d7ca",
         "collective": true,
         "hidden": false,
-        "sortIndex": 21,
+        "sortIndex": 22,
         "targetId": "f7d9-bae8-a00d-f267",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Unseen Arrows", "id": "124b-12b9-62cf-22dc", "hidden": false, "primary": true, "targetId": "abf3-be35-3d74-a84f"}]
@@ -376,7 +419,7 @@
         "id": "0186-ee09-d577-225f",
         "collective": true,
         "hidden": false,
-        "sortIndex": 22,
+        "sortIndex": 23,
         "targetId": "ea4c-663a-658b-f482",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Unseen Arrows", "id": "58ec-f510-30dd-075b", "hidden": false, "primary": true, "targetId": "abf3-be35-3d74-a84f"}]
@@ -386,7 +429,7 @@
         "id": "7f66-d490-6cbb-97ff",
         "collective": true,
         "hidden": false,
-        "sortIndex": 23,
+        "sortIndex": 24,
         "targetId": "6389-3dda-dfe8-d216",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Unseen Arrows", "id": "cc61-e018-386c-9d99", "hidden": false, "primary": true, "targetId": "abf3-be35-3d74-a84f"}]
@@ -396,10 +439,21 @@
         "id": "9c7d-4271-57d9-01ea",
         "collective": true,
         "hidden": false,
-        "sortIndex": 24,
+        "sortIndex": 25,
         "targetId": "d804-1da6-9aff-2a61",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Unseen Arrows", "id": "5449-3120-43cc-b414", "hidden": false, "primary": true, "targetId": "abf3-be35-3d74-a84f"}]
+      },
+      {
+        "name": "Shapeshifter",
+        "id": "cdbd-622a-9278-838e",
+        "collective": true,
+        "hidden": false,
+        "import": true,
+        "sortIndex": 3,
+        "targetId": "3bfc-2685-919e-14ba",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Characters", "id": "1dfa-9114-23ed-b7a0", "hidden": false, "primary": true, "targetId": "2258-c2ce-ab3a-35a2"}]
       }
     ],
     "forceEntries": [
@@ -1060,14 +1114,14 @@
         "name": "Shapeshifter",
         "id": "c628-fe60-9163-f03d",
         "hidden": false,
-        "typeId": "83b2-3f78-7de5-bc03",
-        "typeName": "Abilities",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "9e9b-736e-1741-8c56"}],
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
         "characteristics": [
           {
-            "name": "Abilities",
-            "$text": "The model gains +2\" Cha and +2\" Mob, as well as <b>Devastating Charge (Height is set to 3)</b>, <b>Solitary</b>, and <b>Vanguard</b>.<br>The model part gains Multiple Wounds (2, towards Height 4-5).",
-            "typeId": "5480-0139-15c8-4fe4"
+            "name": "Rule",
+            "$text": "The model gains +2\" Cha and +2\" Mob, as well as <b>Devastating Charge (Height is set to 3)</b>, <b>Solitary</b>, and <b>Vanguard</b>. <br> The model part gains Multiple Wounds (2, versus Height 4-5).",
+            "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
         "modifiers": [
@@ -1361,6 +1415,36 @@
             "name": "Abilities",
             "$text": "The model gains <b>Fearless</b>, <b>Frenzy</b>, <b>Light Troops</b>, and <b>Unruly</b>. <br> In addition, the model part gains <b>Devastating Charge (+1 Att)</b>, <b>Fury</b>, and <b>Lethal Strike</b>.",
             "typeId": "5480-0139-15c8-4fe4"
+          }
+        ]
+      },
+      {
+        "name": "Tree Traps",
+        "id": "d122-25ec-1a0f-a33b",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "<b>Tree Traps</b>: At the start of your opponent's Charge Phase, if a non-Shaken unit containing <b>Tree Traps</b> is in contact with a Forest, that Forest increases its Dangerous Terrain value to <b>Dangerous Terrain (5+)</b>. <br> If multiple Forests are in contact with the same unit containing <b>Tree Traps</b>, the owner of that unit must select which Forest is affected.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
+      },
+      {
+        "name": "Shapeshifting",
+        "id": "f0df-ffe6-b8ae-e65e",
+        "hidden": false,
+        "typeId": "7b22-b208-93b8-3077",
+        "typeName": "Rule",
+        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "During Pre-game Selections, each Shapeshifter must select one of the following forms, with Duration: Permanent. <br> <b>Elk:</b> The model gains <b>Impact Hits (D3+3)</b> and <b>Resistance (Ranged Attacks)</b>. <br> <b>Bear:</b> The model gains +1 Att for each enemy model in contact with it and <b>Resistance (Melee Attacks)</b>. <br> <b>Wolf:</b> The model gains <b>Multiple Wounds (2)versus Height 3-5</b> and <b>Zeal</b>. <br> One use only. At the beginning of your Magic Phase, if the Shapeshifter is not Engaged in Combat, it <b>may</b> lose its current form and immediately select another form, with Duration: Permanent.",
+            "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
       }
@@ -2609,15 +2693,16 @@
             ],
             "selectionEntries": [
               {
-                "name": "Captain and Attached",
+                "name": "Captain and Assigned",
                 "id": "4ce5-73e4-bc06-ef31",
                 "collective": true,
+                "comment": "alias: Captain and Attached",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
                 "categoryLinks": [
                   {"name": "Captain", "id": "2edd-1298-24e0-2e75", "hidden": true, "primary": false, "targetId": "cda6-3d55-eecf-4914"},
-                  {"name": "Captain and Attached", "id": "8e5b-27b2-3ad6-aab7", "hidden": true, "primary": false, "targetId": "e4f6-8aaa-e455-8e9c"},
+                  {"name": "Captain and Assigned", "id": "8e5b-27b2-3ad6-aab7", "hidden": true, "primary": false, "targetId": "e4f6-8aaa-e455-8e9c"},
                   {"name": "Not Solitary Leader", "id": "2921-8255-12e1-c295", "hidden": true, "primary": false, "targetId": "3f6d-9692-445e-d41b"}
                 ],
                 "constraints": [
@@ -2636,7 +2721,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [
                   {"name": "Captain", "id": "37dc-2d55-61e2-c049", "hidden": false, "targetId": "efcc-65b0-f437-50cf", "type": "profile"},
-                  {"name": "Attached", "id": "e5a7-e715-9fa5-946f", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
+                  {"name": "Assigned", "id": "e5a7-e715-9fa5-946f", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
                 ]
               },
               {
@@ -2792,17 +2877,6 @@
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
-                      },
-                      {
-                        "childId": "2173-9c7c-c669-bfa8",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
                       }
                     ]
                   }
@@ -2880,7 +2954,7 @@
                 "name": "Light Troops",
                 "id": "fb10-2404-fea6-c52e",
                 "collective": true,
-                "comment": "restriction: Cannot be taken by a model with Solitary, unless it is a Shapeshifter.",
+                "comment": "restriction: Cannot be taken by a model with Solitary.",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
@@ -2915,17 +2989,6 @@
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
-                      },
-                      {
-                        "childId": "2173-9c7c-c669-bfa8",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": true,
-                        "percentValue": false,
-                        "scope": "root-entry-self",
-                        "shared": true,
-                        "type": "atMost",
-                        "value": 0
                       }
                     ]
                   }
@@ -3775,7 +3838,7 @@
                 "value": 1
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
             "infoLinks": [{"name": "Forest Embrace", "id": "59d5-b7d1-f49d-4525", "hidden": false, "targetId": "26b1-34c5-6362-b0e5", "type": "profile"}]
           }
         ],
@@ -5030,7 +5093,11 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 560}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 560},
+          {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1},
+          {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 0.5}
+        ],
         "entryLinks": [
           {
             "name": "Aspect of Nature",
@@ -5304,6 +5371,32 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "selectionEntries": [
+                  {
+                    "name": "Forest Embrace",
+                    "id": "ab84-2e12-79b6-6ec0",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "1b40-6e91-6945-83cf",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                    "infoLinks": [{"name": "Forest Embrace", "id": "1d22-95a2-aee3-d94d", "hidden": false, "targetId": "26b1-34c5-6362-b0e5", "type": "profile"}]
+                  }
+                ],
                 "selectionEntryGroups": [
                   {
                     "name": "Level",
@@ -5816,6 +5909,55 @@
                 "infoLinks": [{"name": "Hand Weapon", "id": "a873-f6d4-ddb2-2028", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
+          },
+          {
+            "name": "Equipment",
+            "id": "e414-a794-c3b3-b580",
+            "collapsible": true,
+            "collective": true,
+            "comment": "restriction: Magic Items up to 200 pts: Artefacts only.",
+            "hidden": false,
+            "sortIndex": 5,
+            "constraints": [
+              {
+                "id": "dc61-2e51-0c49-51fc",
+                "childId": "5432-a3ba-dba4-9098",
+                "field": "ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry",
+                "shared": true,
+                "type": "max",
+                "value": 200
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Artefact",
+                "id": "a015-adf7-df8d-fc18",
+                "collapsible": true,
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "e70d-86d8-1754-9661",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {
+                    "id": "c109-3df7-572c-6497",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -5846,7 +5988,11 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 540}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 2}],
+        "costs": [
+          {"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 540},
+          {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 2},
+          {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 0.5}
+        ],
         "entryLinks": [
           {
             "name": "Aspect of Nature",
@@ -6129,6 +6275,45 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "entryLinks": [
+                  {
+                    "name": "Hand Weapon Enchant",
+                    "id": "57bf-3b88-f455-4662",
+                    "collapsible": true,
+                    "collective": true,
+                    "comment": "restriction: Magic Items up to 200 pts: Weapon Enchantments only. Paying twice the listed Point Cost",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "cf31-8973-a8e7-4110",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {
+                        "id": "ad3b-ad8d-2672-8709",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {
+                        "id": "7f27-bd03-0320-a9dd",
+                        "childId": "5432-a3ba-dba4-9098",
+                        "field": "ea90-6996-33df-993c",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry",
+                        "shared": true,
+                        "type": "max",
+                        "value": 200
+                      }
+                    ]
+                  }
+                ],
                 "infoLinks": [{"name": "Hand Weapon", "id": "b6df-fe27-dfea-3cd6", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
@@ -6373,15 +6558,16 @@
             ],
             "selectionEntries": [
               {
-                "name": "Captain and Attached",
+                "name": "Captain and Assigned",
                 "id": "a3bf-6117-96de-7026",
                 "collective": true,
+                "comment": "alias: Captain and Attached",
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
                 "categoryLinks": [
                   {"name": "Captain", "id": "fdd3-7ca7-f900-527b", "hidden": true, "primary": false, "targetId": "cda6-3d55-eecf-4914"},
-                  {"name": "Captain and Attached", "id": "eb51-b0b7-a62d-3ed0", "hidden": true, "primary": false, "targetId": "e4f6-8aaa-e455-8e9c"}
+                  {"name": "Captain and Assigned", "id": "eb51-b0b7-a62d-3ed0", "hidden": true, "primary": false, "targetId": "e4f6-8aaa-e455-8e9c"}
                 ],
                 "constraints": [
                   {
@@ -6399,7 +6585,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [
                   {"name": "Captain", "id": "ff58-a917-1f99-c313", "hidden": false, "targetId": "efcc-65b0-f437-50cf", "type": "profile"},
-                  {"name": "Attached", "id": "5cf1-afff-28ba-1c3f", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
+                  {"name": "Assigned", "id": "5cf1-afff-28ba-1c3f", "hidden": false, "targetId": "f036-04a1-4adf-1814", "type": "profile"}
                 ]
               },
               {
@@ -6494,6 +6680,52 @@
             "collective": true,
             "hidden": false,
             "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Forest Embrace",
+                "id": "e4df-b1df-6b79-a4a2",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "1105-7913-a114-eaf9",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "infoLinks": [{"name": "Forest Embrace", "id": "ecc0-2171-6218-cc3d", "hidden": false, "targetId": "26b1-34c5-6362-b0e5", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "6c7e-be70-e418-112c",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "selectionEntryGroups": [
               {
                 "name": "Level",
@@ -6985,6 +7217,55 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Equipment",
+            "id": "1c27-e8d6-f44d-4578",
+            "collapsible": true,
+            "collective": true,
+            "comment": "restriction: Magic Items up to 200 pts: Potions and Scrolls only",
+            "hidden": false,
+            "sortIndex": 5,
+            "constraints": [
+              {
+                "id": "6fbb-e249-aca7-87b1",
+                "childId": "5432-a3ba-dba4-9098",
+                "field": "ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry",
+                "shared": true,
+                "type": "max",
+                "value": 200
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Potions and Scrolls",
+                "id": "7d66-fe73-d6cc-2018",
+                "collapsible": true,
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "f3e0-a057-ea2e-a877",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {
+                    "id": "dbf1-1e5b-07af-a4fd",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -7321,6 +7602,75 @@
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [{"name": "Hand Weapon", "id": "e58f-4232-5075-79e2", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
+              }
+            ]
+          },
+          {
+            "name": "Equipment",
+            "id": "6498-ed25-7f59-74c7",
+            "collapsible": true,
+            "collective": true,
+            "comment": "restriction: Magic Items up to 200 pts: Banner Enchantments only",
+            "hidden": false,
+            "sortIndex": 4,
+            "constraints": [
+              {
+                "id": "af7c-3fe8-2456-5e9f",
+                "childId": "5432-a3ba-dba4-9098",
+                "field": "ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry",
+                "shared": true,
+                "type": "max",
+                "value": 200
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Banner Enchant",
+                "id": "918c-74dd-a361-ba2e",
+                "collapsible": true,
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "ba1f-d60a-ddb4-87f9",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {
+                    "id": "e313-0b7e-3a16-2160",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "7227-7a7f-4b51-86d7",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 0
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -7974,7 +8324,8 @@
               {"name": "Spear", "id": "a058-7f8f-c129-0bbe", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"},
               {"name": "Sylvan Blades", "id": "1e7f-2454-723c-6503", "hidden": false, "targetId": "8716-1f38-2caf-3ef5", "type": "profile"},
               {"name": "Weapon Master", "id": "7ce3-a036-2518-c816", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
-              {"name": "Hand Weapon", "id": "636d-9353-3095-ca73", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+              {"name": "Hand Weapon", "id": "636d-9353-3095-ca73", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Fight in Extra Rank", "id": "08f9-459b-4478-2148", "hidden": false, "targetId": "ad6f-0ad5-9510-4fc5", "type": "profile"}
             ],
             "profiles": [
               {
@@ -8018,7 +8369,7 @@
                   {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Spear, Sylvan Blades, Weapon Master", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Spear, Sylvan Blades, Weapon Master, Fight in Extra Rank", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               },
@@ -9148,6 +9499,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "3cff-1162-6fe9-8978",
+            "conditions": [
+              {
+                "childId": "4eb8-2556-0d47-670c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -9329,8 +9698,11 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Clearing Spirits", "id": "3db3-8607-66d6-fd12", "hidden": false, "targetId": "a89f-4793-c2e9-5708", "type": "profile"}]
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 0.5}],
+                    "infoLinks": [
+                      {"name": "Clearing Spirits", "id": "3db3-8607-66d6-fd12", "hidden": false, "targetId": "a89f-4793-c2e9-5708", "type": "profile"},
+                      {"name": "Impaling Roots", "id": "f875-9f42-cf67-1c6b", "hidden": false, "targetId": "b684-a1fb-7e5b-3c0d", "type": "profile"}
+                    ]
                   }
                 ]
               }
@@ -10471,7 +10843,11 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 420}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 420},
+          {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1},
+          {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 0.5}
+        ],
         "infoLinks": [
           {"name": "Solitary", "id": "fc7e-53de-8197-6ced", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
           {"name": "Forest Dweller", "id": "ea1b-d510-9a26-556c", "hidden": false, "targetId": "5f58-8f6b-cf74-94f0", "type": "profile"},
@@ -11678,7 +12054,7 @@
                 "hidden": false,
                 "targetId": "8bcb-afaf-0f53-3431",
                 "type": "profile",
-                "modifiers": [{"field": "name", "type": "set", "value": "Aegis (4+)"}]
+                "modifiers": [{"field": "name", "type": "set", "value": "Aegis (5+)"}]
               },
               {"name": "Poison Attacks", "id": "e54d-1592-a653-8770", "hidden": false, "targetId": "644e-543b-7f0a-41e2", "type": "profile"},
               {"name": "Poisoned Thorn", "id": "641b-95b6-1df6-cd08", "hidden": false, "targetId": "9b86-e178-31b1-1885", "type": "profile"},
@@ -11711,7 +12087,7 @@
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-                  {"name": "Rules", "$text": "Aegis (4+)", "typeId": "d032-8573-dd82-d2a7"}
+                  {"name": "Rules", "$text": "Aegis (5+)", "typeId": "d032-8573-dd82-d2a7"}
                 ]
               },
               {
@@ -11727,7 +12103,7 @@
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
                   {"name": "Rules", "$text": "Poison Attacks, Poisoned Thorn", "typeId": "b4ba-0abc-3bab-171b"},
-                  {"name": "Tags", "$text": "Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
+                  {"name": "Tags", "$text": "Elf", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
             ],
@@ -11801,7 +12177,7 @@
                     "typeName": "Size",
                     "characteristics": [
                       {"name": "Height", "$text": "2", "typeId": "7606-12ef-d609-88b4"},
-                      {"name": "Type", "$text": "Elf,\n\t\tLight Armour", "typeId": "9b0f-0212-9927-48e3"},
+                      {"name": "Type", "$text": "Elf", "typeId": "9b0f-0212-9927-48e3"},
                       {"name": "Base", "$text": "25×50", "typeId": "a8c6-520e-1327-a8bc"},
                       {"name": "Rarity", "$text": "Rare", "typeId": "117e-0987-cb97-4ccc"}
                     ]
@@ -12026,6 +12402,32 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "entryLinks": [
+                  {
+                    "name": "Banner Enchant",
+                    "id": "33e8-6950-84da-e673",
+                    "collapsible": true,
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "ba1f-d60a-ddb4-87f9",
+                    "type": "selectionEntryGroup",
+                    "constraints": [
+                      {
+                        "id": "b035-561f-39fb-dced",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
                 "infoLinks": [{"name": "Standard Bearer", "id": "44a4-e8d4-ea97-7134", "hidden": false, "targetId": "6f1b-033a-b249-8280", "type": "profile"}]
               }
             ]
@@ -13411,7 +13813,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
         "infoLinks": [{"name": "Song of Cenyrn", "id": "5a4b-723f-fbb1-ee8b", "hidden": false, "targetId": "7ee6-7dc3-67ed-128c", "type": "profile"}],
         "modifiers": [
           {
@@ -13487,7 +13889,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "infoLinks": [{"name": "Sacred Seeds", "id": "28d1-d6b7-9950-3873", "hidden": false, "targetId": "463a-158c-e831-e6f8", "type": "profile"}]
       },
       {
@@ -13558,7 +13960,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "infoLinks": [{"name": "Banner of Deception", "id": "ff55-e64b-be4d-2426", "hidden": false, "targetId": "5cfa-f6bb-aa63-27f6", "type": "profile"}]
       },
       {
@@ -13723,7 +14125,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "infoLinks": [{"name": "Spirit Arrows", "id": "7345-f453-f276-3663", "hidden": false, "targetId": "8778-150a-c3ff-5bfb", "type": "profile"}]
       },
       {
@@ -14068,7 +14470,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
         "infoLinks": [{"name": "Horn of the Wild Hunt", "id": "5171-9004-f3ac-7302", "hidden": false, "targetId": "9300-0efe-38b9-f5f7", "type": "profile"}]
       },
       {
@@ -14248,102 +14650,6 @@
         ]
       },
       {
-        "name": "Shapeshifter",
-        "id": "2173-9c7c-c669-bfa8",
-        "collective": true,
-        "comment": "restriction: Common. Models without Attached only. without Mount only.",
-        "hidden": false,
-        "type": "upgrade",
-        "categoryLinks": [{"name": "Solitary", "id": "d2c1-5fce-c8ef-e9ff", "hidden": true, "primary": false, "targetId": "499f-aeb4-d942-d4bc"}],
-        "constraints": [
-          {
-            "id": "481e-041c-1010-f117",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "message": "{self}: Models without Attached only. without Mount only.",
-            "percentValue": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "575f-fa75-dda8-912a",
-            "comment": "Common",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Common**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
-          }
-        ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
-        "infoLinks": [{"name": "Shapeshifter", "id": "bc1b-1e97-d62c-70e3", "hidden": false, "targetId": "c628-fe60-9163-f03d", "type": "profile"}],
-        "modifiers": [
-          {
-            "comment": "Common",
-            "field": "575f-fa75-dda8-912a",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1000
-              }
-            ]
-          },
-          {
-            "field": "481e-041c-1010-f117",
-            "type": "set",
-            "value": 0,
-            "conditions": [
-              {
-                "childId": "db21-6ca1-547b-551a",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "481e-041c-1010-f117",
-            "type": "set",
-            "value": 0,
-            "conditions": [
-              {
-                "childId": "e4f6-8aaa-e455-8e9c",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
-        ]
-      },
-      {
         "name": "Wild Hunter",
         "id": "ddce-2784-4706-b8ff",
         "collective": true,
@@ -14377,7 +14683,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
         "infoLinks": [{"name": "Wild Hunter", "id": "2403-4ad6-c7fc-43ac", "hidden": false, "targetId": "fdc2-e952-b000-0184", "type": "profile"}],
         "modifiers": [
           {
@@ -14483,8 +14789,11 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 4}],
-        "infoLinks": [{"name": "Pathfinder", "id": "fb37-3cdd-ceb0-a686", "hidden": false, "targetId": "7e11-edd2-0369-a3ae", "type": "profile"}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 7}],
+        "infoLinks": [
+          {"name": "Pathfinder", "id": "fb37-3cdd-ceb0-a686", "hidden": false, "targetId": "7e11-edd2-0369-a3ae", "type": "profile"},
+          {"name": "Tree Traps", "id": "3530-d394-bd6b-9405", "hidden": false, "targetId": "d122-25ec-1a0f-a33b", "type": "profile"}
+        ],
         "modifiers": [
           {
             "comment": "Rare",
@@ -14612,7 +14921,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "infoLinks": [{"name": "Forest Guardian", "id": "ba1b-2cc4-12e0-a1ab", "hidden": false, "targetId": "091f-7b3b-166d-9caf", "type": "profile"}],
         "modifiers": [
           {
@@ -14689,7 +14998,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "infoLinks": [{"name": "Blade Dancer", "id": "4bab-ce70-1042-72f6", "hidden": false, "targetId": "0f2f-b81e-7f11-52d6", "type": "profile"}],
         "modifiers": [
           {
@@ -14800,7 +15109,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "infoLinks": [{"name": "Scarred Bark", "id": "adc6-f794-6db1-c801", "hidden": false, "targetId": "d927-adc6-9cad-74d1", "type": "profile"}],
         "modifiers": [
           {
@@ -14857,7 +15166,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "infoLinks": [{"name": "Toxic Spores", "id": "c118-e927-a178-2fd2", "hidden": false, "targetId": "4777-f829-c661-6847", "type": "profile"}],
         "modifiers": [
           {
@@ -14914,7 +15223,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "infoLinks": [{"name": "Entangling Vines", "id": "b0d4-159e-5643-8d94", "hidden": false, "targetId": "16cf-8de2-d9c3-38ac", "type": "profile"}],
         "modifiers": [
           {
@@ -14971,7 +15280,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
         "infoLinks": [{"name": "Oaken Crown", "id": "e211-4d32-3fee-f22d", "hidden": false, "targetId": "2497-06f7-8da7-7d1b", "type": "profile"}],
         "modifiers": [
           {
@@ -15029,7 +15338,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
         "infoLinks": [{"name": "Verdant Rebirth", "id": "f64a-f8a9-dc72-8d06", "hidden": false, "targetId": "a7a4-d83d-30b4-7c3b", "type": "profile"}],
         "modifiers": [
           {
@@ -15124,6 +15433,142 @@
                 "type": "atLeast",
                 "value": 1
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shapeshifter",
+        "id": "3bfc-2685-919e-14ba",
+        "collective": true,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {"name": "Sylvan Spirit", "id": "afa9-3182-c801-2691", "hidden": true, "primary": false, "targetId": "7a39-fa6d-6a93-5b21"},
+          {"name": "⟨Hgt:3⟩", "id": "b5e3-162f-5943-2009", "hidden": true, "primary": false, "targetId": "8425-1339-fedd-7297"},
+          {"name": "⟨Character⟩", "id": "4555-7966-bc4b-1e29", "hidden": true, "primary": false, "targetId": "a0c5-3ac0-4d3e-d8a7"}
+        ],
+        "constraints": [
+          {
+            "id": "7174-9557-0c8b-4f50",
+            "comment": "Rare",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 270}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 0.5}],
+        "infoLinks": [
+          {"name": "Swiftstride", "id": "029a-9a65-586b-0e88", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
+          {
+            "name": "Strider",
+            "id": "2cec-9537-bc69-8a1b",
+            "hidden": false,
+            "targetId": "1408-f621-8299-4cc5",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Strider (Forest)"}]
+          },
+          {"name": "Fearless", "id": "cd05-2fa6-bdf8-926c", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
+          {"name": "Solitary", "id": "ccfd-ebef-1756-e5c9", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
+          {"name": "Light Troops", "id": "4b86-cb79-9053-3b48", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
+          {"name": "Vanguard", "id": "e19c-8149-f406-15b8", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"},
+          {"name": "Shapeshifting", "id": "506e-1935-eb52-e096", "hidden": false, "targetId": "f0df-ffe6-b8ae-e65e", "type": "profile"},
+          {
+            "name": "Aegis",
+            "id": "bb8b-fdbe-d079-9b14",
+            "hidden": false,
+            "targetId": "8bcb-afaf-0f53-3431",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Aegis (5+)"}]
+          },
+          {"name": "Hand Weapon", "id": "b6a2-3cc0-910c-04e8", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+        ],
+        "modifiers": [
+          {
+            "comment": "Rare",
+            "field": "7174-9557-0c8b-4f50",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Shapeshifter (Global)",
+            "id": "086b-1f66-1855-02f8",
+            "hidden": false,
+            "typeId": "aa48-a922-168f-d5fe",
+            "typeName": "Global",
+            "characteristics": [
+              {"name": "Adv", "$text": "8", "typeId": "0b36-bfc8-41dc-6db8"},
+              {"name": "Mar", "$text": "8", "typeId": "11fe-c01b-c45c-fcf8"},
+              {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
+              {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
+              {"name": "Rules", "$text": "Swiftstride, Strider (Forest), Fearless, Solitary, Light Troops, Vanguard, Shapeshifting", "typeId": "e392-8a7b-7124-ec0d"}
+            ]
+          },
+          {
+            "name": "Shapeshifter (Defensive)",
+            "id": "a11a-7d05-c199-ab12",
+            "hidden": false,
+            "typeId": "14a5-b185-3b44-763b",
+            "typeName": "Defensive",
+            "characteristics": [
+              {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "Def", "$text": "6", "typeId": "5db0-f74c-6a2c-a250"},
+              {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
+              {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
+              {"name": "Rules", "$text": "Aegis (5+)", "typeId": "d032-8573-dd82-d2a7"}
+            ]
+          },
+          {
+            "name": "Shapeshifter",
+            "id": "d432-3c70-6fc2-b357",
+            "hidden": false,
+            "typeId": "462e-145c-42af-7edc",
+            "typeName": "Offensive",
+            "characteristics": [
+              {"name": "Att", "$text": "4", "typeId": "7e95-b3fb-a6d6-4cd9"},
+              {"name": "Off", "$text": "6", "typeId": "a8e8-7a43-565f-29b5"},
+              {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
+              {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
+              {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
+              {"name": "Rules", "$text": "", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Tags", "$text": "Sylvan Spirit, Elf, Beast", "typeId": "6079-9ce5-90ed-8c32"}
+            ]
+          },
+          {
+            "name": "Shapeshifter (Size)",
+            "id": "d5a7-5aaf-9885-baa3",
+            "hidden": false,
+            "typeId": "bd4b-dd44-f5fb-829b",
+            "typeName": "Size",
+            "characteristics": [
+              {"name": "Height", "$text": "3", "typeId": "7606-12ef-d609-88b4"},
+              {"name": "Type", "$text": "Sylvan Spirit, Elf, Beast", "typeId": "9b0f-0212-9927-48e3"},
+              {"name": "Base", "$text": "40×40", "typeId": "a8c6-520e-1327-a8bc"},
+              {"name": "Rarity", "$text": "Rare", "typeId": "117e-0987-cb97-4ccc"}
             ]
           }
         ]
@@ -15252,7 +15697,16 @@
             "sortIndex": 1,
             "targetId": "7cfc-3b95-6969-929b",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "16ba-afcc-32ac-d8e9", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "16ba-afcc-32ac-d8e9", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "modifiers": [
+              {
+                "comment": "Avatar of Nature: Weapon Enchantments at twice the listed Point Cost",
+                "field": "ea90-6996-33df-993c",
+                "type": "multiply",
+                "value": 2,
+                "conditions": [{"childId": "efd2-d4f9-fc4d-a26a", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
           },
           {
             "name": "Vorpal Binding",
@@ -15262,7 +15716,16 @@
             "sortIndex": 2,
             "targetId": "dc43-9d4c-3ef7-5c8c",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "8bd6-2519-7010-58ec", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "8bd6-2519-7010-58ec", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "modifiers": [
+              {
+                "comment": "Avatar of Nature: Weapon Enchantments at twice the listed Point Cost",
+                "field": "ea90-6996-33df-993c",
+                "type": "multiply",
+                "value": 2,
+                "conditions": [{"childId": "efd2-d4f9-fc4d-a26a", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
           },
           {
             "name": "Oaken Might",
@@ -15272,7 +15735,16 @@
             "sortIndex": 3,
             "targetId": "0bcb-4345-5a30-621d",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "870a-503c-fa1a-b883", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "870a-503c-fa1a-b883", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "modifiers": [
+              {
+                "comment": "Avatar of Nature: Weapon Enchantments at twice the listed Point Cost",
+                "field": "ea90-6996-33df-993c",
+                "type": "multiply",
+                "value": 2,
+                "conditions": [{"childId": "efd2-d4f9-fc4d-a26a", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
           },
           {
             "name": "King Slayer",
@@ -15282,7 +15754,16 @@
             "sortIndex": 4,
             "targetId": "d9bd-9ee6-564b-e050",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "0924-1c18-cb22-a109", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "0924-1c18-cb22-a109", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "modifiers": [
+              {
+                "comment": "Avatar of Nature: Weapon Enchantments at twice the listed Point Cost",
+                "field": "ea90-6996-33df-993c",
+                "type": "multiply",
+                "value": 2,
+                "conditions": [{"childId": "efd2-d4f9-fc4d-a26a", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
           },
           {
             "name": "Eldritch Inscriptions",
@@ -15293,7 +15774,16 @@
             "targetId": "10dd-d1ae-8ba1-bb32",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "9be2-f278-547f-cb49", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 30}]
+            "modifiers": [
+              {"field": "ea90-6996-33df-993c", "type": "set", "value": 30},
+              {
+                "comment": "Avatar of Nature: Weapon Enchantments at twice the listed Point Cost",
+                "field": "ea90-6996-33df-993c",
+                "type": "multiply",
+                "value": 2,
+                "conditions": [{"childId": "efd2-d4f9-fc4d-a26a", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
           },
           {
             "name": "Giant Slayer",
@@ -15303,7 +15793,16 @@
             "sortIndex": 6,
             "targetId": "ec30-2e97-7e13-f776",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "8c70-d2cd-5cbb-85a5", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "8c70-d2cd-5cbb-85a5", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "modifiers": [
+              {
+                "comment": "Avatar of Nature: Weapon Enchantments at twice the listed Point Cost",
+                "field": "ea90-6996-33df-993c",
+                "type": "multiply",
+                "value": 2,
+                "conditions": [{"childId": "efd2-d4f9-fc4d-a26a", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
           },
           {
             "name": "Supernatural Dexterity",
@@ -15314,7 +15813,16 @@
             "targetId": "971e-65ca-9600-76d6",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "031e-9b9f-20ef-9058", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
+            "modifiers": [
+              {"field": "ea90-6996-33df-993c", "type": "set", "value": 20},
+              {
+                "comment": "Avatar of Nature: Weapon Enchantments at twice the listed Point Cost",
+                "field": "ea90-6996-33df-993c",
+                "type": "multiply",
+                "value": 2,
+                "conditions": [{"childId": "efd2-d4f9-fc4d-a26a", "field": "selections", "scope": "root-entry", "shared": true, "type": "instanceOf", "value": 1}]
+              }
+            ]
           }
         ]
       },
@@ -15821,15 +16329,16 @@
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "b09d-bd16-20af-28ea", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           },
           {
-            "name": "Scroll of a Free Mind",
+            "name": "Scroll of a Flexible Mind",
             "id": "4c9f-a92c-e12c-3d99",
             "collective": true,
+            "comment": "alias: Scroll of a Free Mind",
             "hidden": false,
             "sortIndex": 3,
             "targetId": "0538-a42b-bba1-55fe",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "cd06-e09e-8736-5425", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 40}]
+            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
           },
           {
             "name": "Dragon's Brew",
@@ -15892,7 +16401,7 @@
             "targetId": "8c1d-c066-4673-d8fd",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "609e-4317-59da-0878", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
-            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 10}]
+            "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 20}]
           },
           {
             "name": "Song of Cenyrn",
@@ -15903,6 +16412,17 @@
             "targetId": "757d-0ffc-7a02-4d99",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "90c6-4cd9-256b-2174", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          },
+          {
+            "name": "Scroll of Shapeshifting",
+            "id": "753a-63b9-356d-b204",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "sortIndex": 11,
+            "targetId": "de99-1ad7-6a95-412a",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "ddb7-2f97-9451-206c", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
           }
         ]
       },
@@ -15938,15 +16458,6 @@
             "hidden": false,
             "sortIndex": 3,
             "targetId": "0bf0-9038-c9fc-8a3e",
-            "type": "selectionEntry"
-          },
-          {
-            "name": "Shapeshifter",
-            "id": "0ed0-4d59-cd0e-47aa",
-            "collective": true,
-            "hidden": false,
-            "sortIndex": 4,
-            "targetId": "2173-9c7c-c669-bfa8",
             "type": "selectionEntry"
           },
           {
