@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 507,
+    "revision": 508,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1335,7 +1335,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "The bearer's unit gains <b>Aegis (5+, against Ranged Attacks)</b>. <br> In addition, enemy units with <b>Stand and Shoot</b> cannot use this rule towards the bearer's unit.",
+            "$text": "The bearer's unit gains <b>Aegis (5+, against Ranged Attacks)</b>. <br> In addition, enemy units with <b>Stand and Shoot</b> cannot use this rule versus the bearer's unit.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -1407,7 +1407,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. <br>Can be activated when the model loses its last HP: Ignore all simultaneous wounds, and the model's HP is set to 1.",
+            "$text": "One use only. Duration: Instant. <br> Can be activated when the model loses its last HP: ignore all simultaneous wounds, and the model's HP is <b>set</b> to 1.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -1422,7 +1422,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "In each Shooting Phase, before selecting its target, a unit containing Braziers <b>may</b> choose to gain <b>Flaming Attacks (Shooting)</b>, with Duration: One Phase.",
+            "$text": "<b>May</b> be activated in the Shooting Phase, before selecting the model's target: all model parts with <b>Braziers</b> in the unit gain <b>Flaming Attacks (Shooting)</b>, with Duration: End of Phase.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1455,7 +1455,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "One use only. May be activated immediately after failing a Charge Range roll with the bearer or the bearer's unit in the Charge Phase: the bearer or its unit must reroll its failed Charge Range roll. <br> Other Characters Charging out of the bearer's unit are not affected.",
+            "$text": "One use only. Duration: Instant. <br> <b>May</b> be activated immediately after failing a Charge Range roll with the bearer or the bearer's unit in the Charge Phase: the bearer or its unit <b>must</b> re-roll its failed Charge Range roll. <br> Other Characters Charging out of the bearer's unit are not affected.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -1479,7 +1479,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The Fey Rider model part gains a Bastard Sword. <br> Place a Forest* underneath the model until the model is removed as a casualty. <br>This Forest always extends up to the edges of the model's Unit Boundary <i>(and no further)</i>, even if the unit moves or changes its formation. <br> * You may place a marker next to the unit instead.",
+            "$text": "The Fey Rider model part gains a Bastard Sword. <br> Place a Forest* underneath the model until the model is removed as a casualty. <br> This Forest always extends up to the edges of the model's Unit Boundary <i>(and no further)</i>, even if the unit moves or changes its formation. <br> * You can place a Forest marker next to the unit instead.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1548,7 +1548,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Fly</b> and <b>Wizard Conclave (1)</b>. <br> In Combats Containing a Charging Courtier of the Dawn, all friendly model parts with Human or Fey Engaged in the same Combined Combat gain Zeal, with Duration: Round of Combat.<br> The unit selects its spells from the following: Predator's Instinct (Shamanism), Breath of the Lady (Hereditary Spell)",
+            "$text": "The model gains <b>Fly</b> and <b>Wizard Conclave (1)</b> . <br> All friendly model parts with Human or Fey that are Engaged in the same Combined Combat as a Charging Courtier of the Dawn benefit from <b>Zeal</b>, with Duration: Round of Combat. <br> The unit selects its spells from the following: Predator's Instinct (Shamanism), Breath of the Lady (Hereditary Spell)",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1563,7 +1563,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Wizard Conclave (2)</b>.<br> The unit selects its spells from the following: Fountain of Youth (Druidism), Stone Skin (Druidism), Fate's Judgement (Divination), Breath of the Lady (Hereditary Spell)",
+            "$text": "The model gains <b>Wizard Conclave (2)</b>. <br> The unit selects its spells from the following: Fountain of Youth (Druidism), Stone Skin (Druidism), Fate's Judgement (Divination), Breath of the Lady (Hereditary Spell)",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1633,7 +1633,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The bearer gains <b>Zeal</b>, and any Melee Attacks it allocates towards a Character gain +2 AP.",
+            "$text": "The bearer gains <b>Zeal</b>, and any Melee Attacks it allocates versus a Character gain +2 AP.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ],
@@ -1672,7 +1672,13 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "Enemy units within 12\" suffer −1 to hit with shooting attacks.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The Shooting Attacks of enemy units within 12\" of one or more units containing <b>Flickering Lights</b> suffer a −1 to-hit penalty.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       },
       {
         "name": "Forbearance",
@@ -1702,7 +1708,7 @@
         "characteristics": [
           {
             "name": "Armour Enchant",
-            "$text": "The wearer gains Holy Vows, and all Armour Save rolls of '1' made by the wearer must be rerolled.",
+            "$text": "The wearer gains Holy Vows, and all Armour Save rolls of '1' made by the wearer <b>must</b> be re-rolled.",
             "typeId": "ddfb-d964-d4d4-ca48"
           }
         ],
@@ -1736,7 +1742,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Attached</b> and <b>Exclusive (Rank-and-File)</b>. <br>In addition, if Deployed in a unit where the Rank-and-File models have <b>Nobility</b>, all Rank-and-File model parts without mount gain a Bastard Sword and <b>Weapon Master</b>, with Duration: Permanent.",
+            "$text": "The model gains <b>Assigned</b> and <b>Exclusive (Rank-and-File)</b>. <br> In addition, if Deployed in a unit whose Rank-and-File models have <b>Nobility</b>, then all Rank-and-File model parts without Mount in that unit gain a Bastard Sword and <b>Weapon Master</b>, with Duration: Permanent – Lingering.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1766,7 +1772,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains a Longbow (3+), <b>Hard Target (1)</b>, <b>Quick to Fire</b>, and <b>Skirmisher</b>.",
+            "$text": "The model gains <b>Hard Target (1)</b>, <b>Quick to Fire</b>, <b>Skirmisher</b>, as well as a Longbow (3+).",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1781,7 +1787,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "At the end of Agility Step 0, the model part performs X additional Standard Melee Attacks, where X is equal to the number of HP losses suffered in the Round of Combat by Rank-and-File models in the bearer's unit.<br> X can never be greater than 3.<br> <i>If the model is unable to perform the additional attacks granted by <b>Justice</b>, those attacks are lost.</i>",
+            "$text": "At the end of Agility Step 0, the model part performs X additional Standard Melee Attacks, where X is equal to the number of HP losses suffered in the Round of Combat by Rank-and-File models in the bearer's unit. <br> X can never be greater than 3. <br> <i>If the model is unable to perform the additional attacks granted by <b>Justice</b>, those attacks are lost.</i>",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1796,7 +1802,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "A unit containing a Knight Banneret adds +1 to the Combat Score of its side. <br>In addition, it can take a single Banner Enchantment from the list of Army Specific Magic Items.",
+            "$text": "A unit containing a Knight Banneret adds +1 to the Combat Score of its side. <br> In addition, it can take a single Banner Enchantment from the list of Army Specific Magic Items.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1820,7 +1826,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "One use only. May be activated when the bearer's unit is chosen as the target of an Orison. <br> The bearer's unit gains the effects of all Orisons <i>(i.e Discipline <b>set</b> to 9, +2 Off, <b>Aegis (5+)</b>, <b>Magical Attacks</b>, and ignore <b>Parry</b></i>), with Duration: One Turn.",
+            "$text": "One use only. Duration: One Turn. <br> <b>May</b> be activated when the bearer's unit is chosen as the target of an Orison : the bearer's unit gains the effects of all Orisons <i>(i.e Dis <b>set</b> to 9, +2 Off, <b>Aegis (5+)</b>, <b>Magical Attacks</b>, and ignore <b>Parry</b></i>).",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -1862,7 +1868,7 @@
         "typeId": "1c2a-3d58-9c7c-a174",
         "typeName": "Weapon Enchant",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [{"name": "Weapon Enchant", "$text": "+1 Str, +1 AP, and First Strike (Hatred).", "typeId": "0817-5783-f763-200f"}],
+        "characteristics": [{"name": "Weapon Enchant", "$text": "+1 Str, +1 AP and First Strike (Hatred).", "typeId": "0817-5783-f763-200f"}],
         "modifiers": [
           {"affects": "self.profiles.Offensive", "field": "12ea-f281-a7e1-3e1f", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
           {
@@ -1896,7 +1902,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Aegis (5+, against no Armour Save*)</b>. <br>*This Aegis save can only be used against attacks where the model cannot take an Armour Save, or would automatically fail it.",
+            "$text": "The model gains <b>Aegis (5+, against no Armour Save*)</b>. <br> *This Aegis save can only be used against attacks where the model cannot take an Armour Save, or would automatically fail it.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1911,7 +1917,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Anytime during a friendly Magic Phase, before Casting Spells <i>(Magic Phase, 5)</i>, each unit containing <b>Ordo Minister</b> may gain one of the following effects: <br>&nbsp;&nbsp;&bull; <b>Raise</b> 1 HP on a Rank-and-File Health Pool in the unit. <br>&nbsp;&nbsp;&bull; Discard 1 Blessing Token and <b>Recover</b> 1 HP on any model in the unit.",
+            "$text": "Anytime during a friendly Magic Phase, before Casting and Dispelling Spells (step 5 of the Magic Phase), each unit containing an <b>Ordo Minister</b> <b>may</b> gain one of the following effects: <br>&nbsp;&nbsp;&bull; The unit's Rank-and-File Health Pool <b>Raises</b> 1 HP. <br>&nbsp;&nbsp;&bull; Discard 1 Blessing Token: any model in the unit <b>Recovers</b> 1 HP.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1932,7 +1938,7 @@
         "typeId": "0523-afab-1be6-7475",
         "typeName": "Banner Enchant",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0cc3-6f83-1d19-ca00"}],
-        "characteristics": [{"name": "Banner Enchant", "$text": "Enemy units in contact with the bearers unit cannot benefit from <b>Courageous</b>.", "typeId": "230e-af1c-f984-b6df"}]
+        "characteristics": [{"name": "Banner Enchant", "$text": "<b>Afflict (cannot benefit from Courageous)</b>.", "typeId": "230e-af1c-f984-b6df"}]
       },
       {
         "name": "Orisons",
@@ -1944,7 +1950,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "During Pre-game Selections, a Kingdom of Equitaine army creates a pool of Blessing Tokens: one for each unit in your Army List with Holy Vows. There can <b>never</b> be more than 6 tokens in the pool.Blessing Tokens can be used in each Magic Phase, at any time before Casting Spells <i>(Magic Phase, 5)</i>: discard a Token, choose a friendly unit anywhere on the battlefield, and grant one of the following Model Rules. All those effects have Duration: One Turn. <br>&nbsp;&nbsp;&bull; <b>Orison of Discipline:</b> Discipline <b>set</b> to 9. <br>&nbsp;&nbsp;&bull; <b>Orison of Shielding:</b> Aegis (5+). <br>&nbsp;&nbsp;&bull; <b>Orison of Striking:</b> +2 Off, Magical Attacks, and ignore Parry. Model parts with Mount are not affected. No model can be affected by more than one of the above effects simultaneously unless specifically stated. <br>Applying an Orison to a model cancels any Orisons previously applied to it, unless specifically stated that it can be affected by them simultaneously.",
+            "$text": "During Pre-game Selections, a Kingdom of Equitaine army creates a pool of Blessing Tokens: one for each unit in your Army List with Holy Vows. There can <b>never</b> be more than 6 tokens in the pool. Blessing Tokens can be used in each Magic Phase, at any time before Casting and Dispelling Spells (step 5 of the Magic Phase): discard a Token, choose a friendly unit anywhere on the battlefield, and grant one of the following Model Rules, with Duration: One Turn. <br>&nbsp;&nbsp;&bull; <b>Orison of Discipline:</b> <b>set</b> to 9. <br>&nbsp;&nbsp;&bull; <b>Orison of Shielding:</b> <b>Aegis (5+)</b>. <br>&nbsp;&nbsp;&bull; <b>Orison of Striking:</b> +2 Off, <b>Magical Attacks</b>, and ignore <b>Parry</b>. Model parts with Mount are not affected. No model can be affected by more than one of the above effects simultaneously unless specifically stated. <br> Applying an Orison to a model cancels any Orisons previously applied to it, unless specifically stated that it can be affected by them simultaneously.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1977,7 +1983,7 @@
         "typeId": "5d4b-9a2e-1ee5-66f0",
         "typeName": "Armour Enchant",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "8c28-9fd1-372b-305b"}],
-        "characteristics": [{"name": "Armour Enchant", "$text": "+1 Arm, and <b>Aegis (+1, max. 4+)</b>.", "typeId": "ddfb-d964-d4d4-ca48"}],
+        "characteristics": [{"name": "Armour Enchant", "$text": "+1 Arm and <b>Aegis (+1, max. 4+)</b>.", "typeId": "ddfb-d964-d4d4-ca48"}],
         "modifiers": [
           {"affects": "self.profiles.Defensive", "field": "00fe-697b-eb17-c206", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
           {
@@ -2001,7 +2007,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "When Deploying the unit, you may place a Wall fully within 1\" of the unit's Front Facing, and not in contact with any other Terrain Features. <br>This Wall cannot be wider than 1\", nor longer than 8\". <br> It follows the normal rules for Walls, with the exception that it is <b>Covering Terrain (Height 1)</b> instead of Height 3.",
+            "$text": "When Deploying the unit, you <b>may</b> place a Wall fully within 1\" of the unit's Front Facing, and not in contact with any other Terrain Features. <br> This Wall cannot be wider than 1\", nor longer than 8\". <br> It follows the normal rules for Walls, with the exception that it is <b>Covering Terrain (Height 1)</b> instead of Height 3.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2029,7 +2035,11 @@
         "typeName": "Banner Enchant",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0cc3-6f83-1d19-ca00"}],
         "characteristics": [
-          {"name": "Banner Enchant", "$text": "The bearer can cast <i>Breath of the Lady</i> (Hereditary Spell) as a Bound Spell (5+).", "typeId": "230e-af1c-f984-b6df"}
+          {
+            "name": "Banner Enchant",
+            "$text": "The bearer can cast <i>Breath of the Lady</i> (Hereditary Spell) as a <b>Bound Spell (5+)</b>.",
+            "typeId": "230e-af1c-f984-b6df"
+          }
         ]
       },
       {
@@ -2042,7 +2052,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The bearer gains <b>Magic Resistance (1)</b>. <br>In addition, each time the bearer's unit is the target of an enemy spell, the bearer gains <b>Channel (1)</b> until the end of the following Magic Phase.",
+            "$text": "The bearer gains <b>Magic Resistance (1)</b>. <br> In addition, each time the bearer's unit is the target of an enemy spell, the bearer gains <b>Channel (1)</b> until the end of the following Magic Phase.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -2057,7 +2067,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "A unit containing <b>Sacred Relic</b> benefits from <b>Fight in Extra Rank</b>. <br>In addition, when the unit is the target of an <b>Orison</b> while Engaged in Combat, add one Blessing Token to your pool. Ignore this effect if a Character with the <b>Faith</b> Knightly Principle is part of the model's unit. <br>The Sacred Reliquary model part gains all Weapons of the Rank-and-File models in the unit it is joined to, with Duration: Permanent.",
+            "$text": "A unit containing <b>Sacred Relic</b> benefits from <b>Fight in Extra Rank</b>. <br> In addition, when the unit is the target of an <b>Orison</b> while Engaged in Combat, add one Blessing Token to your pool. Ignore this effect if a Character with the <b>Faith</b> Knightly Principle is part of the model's unit. <br> The Sacred Reliquary model part gains all Weapons of the Rank-and-File models in the unit it is joined to, with Duration: Permanent.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2072,7 +2082,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model part gains +1 Att, and the model gains <b>Fearless</b>.<br>The model is <b>always</b> considered to be under the effect of all Orisons at the same time <i>(i.e. Discipline <b>set</b> to 9, +2 Off, <b>Aegis (5+)</b>, <b>Magical Attacks</b>, ignore <b>Parry</b>)</i>.<br>This does not prevent the model's unit from being the target of an Orison, although the model itself does not benefit from this additional Orison.",
+            "$text": "The model part gains +1 Att, and the model gains <b>Fearless</b>. <br> The model is <b>always</b> considered to be under the effect of all Orisons at the same time <i>(i.e. Dis <b>set</b> to 9, +2 Off, <b>Aegis (5+)</b>, <b>Magical Attacks</b>, ignore <b>Parry</b>)</i>. <br> This does not prevent the model's unit from being the target of an Orison, although the model itself does not benefit from this additional Orison.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -2154,7 +2164,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "During Pre-game Selections, an army containing <b>The Quest</b> selects a unit entry from the opponent's Army Book, which cannot be a Character mount <i>(but can be a Character Entry)</i>. <br> All instances of the selected Unit Entry in the opponent's Army List are marked with a Quest Marker. <br> Model parts with <b>The Quest</b> benefit from <b>Lethal Strike (against units containing a Quest Marker)</b> and <b>Zeal (against units containing a Quest Marker)</b>.",
+            "$text": "During Pre-game Selections, an army containing <b>The Quest</b> selects a unit entry from the opponent's Army Book, which cannot be a Character mount <i>(but can be a Character Entry)</i>: all instances of the selected Unit Entry in the opponent's Army List are marked with a Quest Marker. <br> Model parts with <b>The Quest</b> benefit from <b>Lethal Strike (versus units containing a Quest Marker)</b> and <b>Zeal (versus units containing a Quest Marker)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2194,7 +2204,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "+1 Att, +1 AP. <br> After a successful to-hit roll, the bearer <b>may</b> discard one of the hits made with this weapon and choose an Enchanted Weapon carried by the model the attack was allocated against: at the end of the Agility Step, all Weapon Enchantments on it are ignored and the weapon ceases to be an Enchanted Weapon. Duration: Permanent.",
+            "$text": "+1 Att, +1 AP. <br> After a successful to-hit roll, the bearer <b>may</b> discard one of the hits made with this weapon and choose an Enchanted Weapon carried by the model the attack was allocated versus: at the end of the Agility Step, all Weapon Enchantments on it are ignored and the weapon ceases to be an Enchanted Weapon, with Duration: Permanent – Lingering.",
             "typeId": "0817-5783-f763-200f"
           }
         ],
@@ -2231,7 +2241,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "+X Att, where X is equal to the number of ranks in a single enemy unit in contact with the wielder, up to a maximum of 4 (if in contact with multiple units, use the one with the most ranks). <br> These extra attacks can only be allocated against Rank-and-File models <i>(if the attacks cannot be allocated against Rank-and-File models, they are lost)</i>.",
+            "$text": "+X Att, where X is equal to the number of ranks in a single enemy unit in contact with the wielder, up to a maximum of 4 (if in contact with multiple units, use the one with the most ranks). <br> These extra attacks can only be allocated versus Rank-and-File models <i>(if the attacks cannot be allocated versus Rank-and-File models, they are lost)</i>.",
             "typeId": "0817-5783-f763-200f"
           }
         ],
@@ -2265,7 +2275,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "The bearer gains <b>Fearless, Multiple Wounds (2, towards Res 5 or more)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "The bearer gains <b>Fearless, Multiple Wounds (2, versus Res 5 or more)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Warden of the Hooded Man",
@@ -2277,7 +2287,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Terror</b>. <br> The Fey Rider model part gains a Lance, and its Standard Melee Attacks gain <b>Multiple Wounds (2, against Height 4-5)</b>.",
+            "$text": "The model gains <b>Terror</b>. <br> The Fey Rider model part gains a Lance, and its Standard Melee Attacks gain <b>Multiple Wounds (2, versus Height 4-5)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2326,7 +2336,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 270}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 280}],
         "infoLinks": [
           {"name": "Stand Behind", "id": "9098-d3b7-4f98-1e56", "hidden": false, "targetId": "7e58-f628-2909-b388", "type": "profile"},
           {"name": "Clergy", "id": "ef9a-bebd-9f51-dca2", "hidden": false, "targetId": "8bf3-b61e-9778-7bb2", "type": "profile"},
@@ -2562,7 +2572,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -2616,7 +2626,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -2670,7 +2680,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -2724,7 +2734,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}]
               },
               {
                 "name": "Revered Unicorn",
@@ -2747,7 +2757,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}]
               }
             ],
             "selectionEntries": [
@@ -2854,7 +2864,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                 "infoLinks": [{"name": "Wizard Master", "id": "390c-018a-c3aa-5bc9", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
               }
             ]
@@ -2912,7 +2922,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "entryLinks": [
                   {
                     "name": "Divination",
@@ -3079,7 +3089,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                 "entryLinks": [
                   {
                     "name": "Druidism",
@@ -3246,7 +3256,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                 "entryLinks": [
                   {
                     "name": "Shamanism",
@@ -3620,7 +3630,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "infoLinks": [{"name": "Sainted", "id": "0215-f984-9251-0b3c", "hidden": false, "targetId": "638a-a898-5715-2ccd", "type": "profile"}]
               }
             ]
@@ -3653,7 +3663,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 160}],
         "entryLinks": [
           {
             "name": "Knightly Principles",
@@ -3875,7 +3885,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                 "infoLinks": [{"name": "Battle Standard Bearer", "id": "27e5-3762-6e94-2363", "hidden": false, "targetId": "2050-a3ad-7481-b8bb", "type": "profile"}]
               }
             ]
@@ -3934,7 +3944,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -3977,7 +3987,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}]
               },
               {
                 "name": "Pegasus Charger",
@@ -4000,7 +4010,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}]
               },
               {
                 "name": "Fey Steed",
@@ -4023,7 +4033,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 160}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -4066,7 +4076,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 260}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 280}]
               }
             ],
             "selectionEntries": [
@@ -4490,7 +4500,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                     "entryLinks": [
                       {
                         "name": "Lance Enchant",
@@ -4558,7 +4568,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Hand Weapon Enchant",
@@ -4607,7 +4617,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Great Weapon Enchant",
@@ -4669,7 +4679,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
                 "infoLinks": [{"name": "Sainted", "id": "38e5-e59f-fcd8-c53a", "hidden": false, "targetId": "638a-a898-5715-2ccd", "type": "profile"}],
                 "modifiers": [
                   {
@@ -4722,7 +4732,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
         "infoLinks": [
           {"name": "Clergy", "id": "e90b-6c26-c8df-d109", "hidden": false, "targetId": "8bf3-b61e-9778-7bb2", "type": "profile"},
           {
@@ -4981,7 +4991,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}]
               },
               {
                 "name": "Revered Unicorn",
@@ -5004,7 +5014,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}]
               },
               {
                 "name": "Fey Steed",
@@ -5027,7 +5037,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}]
               },
               {
                 "name": "Pegasus Charger",
@@ -5050,7 +5060,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}]
               },
               {
                 "name": "Hippogriff",
@@ -5073,7 +5083,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 300}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 330}]
               }
             ],
             "selectionEntries": [
@@ -5413,7 +5423,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                     "entryLinks": [
                       {
                         "name": "Lance Enchant",
@@ -5481,7 +5491,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Great Weapon Enchant",
@@ -5529,7 +5539,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Hand Weapon Enchant",
@@ -5637,7 +5647,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
                 "infoLinks": [{"name": "Sainted", "id": "b1a5-f997-de0c-f914", "hidden": false, "targetId": "638a-a898-5715-2ccd", "type": "profile"}]
               }
             ]
@@ -5670,7 +5680,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
         "entryLinks": [
           {
             "name": "Heroic Traits",
@@ -5876,7 +5886,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "infoLinks": [{"name": "General", "id": "9ac6-955e-fdb6-fb8d", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"}],
                 "modifiers": [
                   {
@@ -5955,7 +5965,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}]
               },
               {
                 "name": "Fey Steed",
@@ -5978,7 +5988,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -6021,7 +6031,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -6064,7 +6074,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}]
               },
               {
                 "name": "Destrier",
@@ -6087,7 +6097,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}]
               }
             ],
             "selectionEntries": [
@@ -7012,7 +7022,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
                 "infoLinks": [{"name": "Sainted", "id": "b759-db9f-3f36-55ab", "hidden": false, "targetId": "638a-a898-5715-2ccd", "type": "profile"}],
                 "modifiers": [
                   {
@@ -7707,7 +7717,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -7834,7 +7844,7 @@
                 "value": 12
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
             "infoLinks": [
               {"name": "Swiftstride", "id": "7174-0810-72dd-8425", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Lance Formation", "id": "606a-694d-6b29-640c", "hidden": false, "targetId": "5ded-8553-52eb-0ce6", "type": "profile"},
@@ -7868,7 +7878,7 @@
                   {"name": "HP", "$text": "1", "typeId": "78b5-478f-5615-ac81"},
                   {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
-                  {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
+                  {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "6+", "typeId": "b65c-53d9-5645-341f"},
                   {"name": "Rules", "$text": "Nobility, Shield", "typeId": "d032-8573-dd82-d2a7"}
                 ]
@@ -7988,7 +7998,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                 "infoLinks": [{"name": "Solemn Oath", "id": "4a50-4553-1f01-8504", "hidden": false, "targetId": "78b7-903d-04dc-5275", "type": "profile"}]
               }
             ]
@@ -8117,7 +8127,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "entryLinks": [
                   {
                     "name": "Banner Enchant",
@@ -8194,7 +8204,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -8303,7 +8313,7 @@
                 "value": 30
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
             "infoLinks": [
               {"name": "Insignificant", "id": "a987-e8ba-e91b-de11", "hidden": false, "targetId": "f48c-19de-c165-c406", "type": "profile"},
               {"name": "Braziers", "id": "2119-2bc8-c477-46b2", "hidden": false, "targetId": "c68b-ae9d-b37a-90e6", "type": "profile"},
@@ -8591,7 +8601,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -5}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -8664,7 +8674,7 @@
                 "value": 50
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
             "infoLinks": [
               {"name": "Insignificant", "id": "4e02-413e-8731-a629", "hidden": false, "targetId": "f48c-19de-c165-c406", "type": "profile"},
               {"name": "Commonfolk", "id": "48ba-32b6-c9d1-94b2", "hidden": false, "targetId": "0d5f-ab4a-755d-8518", "type": "profile"},
@@ -8954,7 +8964,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 98}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -9027,7 +9037,7 @@
                 "value": 15
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 24}],
             "infoLinks": [
               {"name": "Ordo Minister", "id": "999d-506e-d781-6b93", "hidden": false, "targetId": "3046-563e-9525-4d8b", "type": "profile"},
               {"name": "Swiftstride", "id": "e954-6caf-4e81-1bc9", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -9364,7 +9374,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 2}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 106}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 2}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -9473,7 +9483,7 @@
                 "value": 9
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 24}],
             "infoLinks": [
               {"name": "Swiftstride", "id": "8449-82ee-cf2b-416a", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Light Troops", "id": "1ca1-1bf3-8487-33b1", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -9786,7 +9796,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -10242,7 +10252,7 @@
                 "value": 9
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
             "infoLinks": [
               {"name": "Fearless", "id": "097b-313b-a212-f41e", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Swiftstride", "id": "75e2-85a5-45fd-7537", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -10494,7 +10504,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "entryLinks": [
                   {
                     "name": "Banner Enchant",
@@ -10552,7 +10562,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -10625,7 +10635,7 @@
                 "value": 9
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
             "infoLinks": [
               {"name": "Fearless", "id": "e832-4765-1c9f-3d3d", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Swiftstride", "id": "1b78-0233-e8c8-ac95", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -10873,7 +10883,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -10982,7 +10992,7 @@
                 "value": 12
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
             "infoLinks": [
               {"name": "Swiftstride", "id": "7474-ea81-2aff-143b", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Lance Formation", "id": "6ab4-32a5-af5d-8560", "hidden": false, "targetId": "5ded-8553-52eb-0ce6", "type": "profile"},
@@ -11084,7 +11094,7 @@
                   {"name": "HP", "$text": "1", "typeId": "78b5-478f-5615-ac81"},
                   {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
-                  {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
+                  {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "6+", "typeId": "b65c-53d9-5645-341f"},
                   {"name": "Rules", "$text": "Nobility, Shield", "typeId": "d032-8573-dd82-d2a7"}
                 ]
@@ -11301,7 +11311,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "entryLinks": [
                   {
                     "name": "Banner Enchant",
@@ -11379,7 +11389,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -65}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -75}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -11488,7 +11498,7 @@
                 "value": 30
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
             "infoLinks": [
               {"name": "Stalwart Defence", "id": "7c0f-8ada-4a13-3fbe", "hidden": false, "targetId": "8e60-a3ba-f160-358a", "type": "profile"},
               {"name": "Shield", "id": "1001-d061-3d2e-dbcd", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
@@ -11653,7 +11663,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 4}],
                     "infoLinks": [{"name": "Castle Guard", "id": "53bd-63b7-2569-5c8d", "hidden": false, "targetId": "e083-11c9-dec0-6962", "type": "profile"}]
                   }
                 ]
@@ -11764,7 +11774,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "entryLinks": [
                   {
                     "name": "Banner Enchant",
@@ -11860,7 +11870,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 2}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 95}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 2}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -11969,7 +11979,7 @@
                 "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
             "infoLinks": [
               {"name": "Fly", "id": "9996-08bd-0b2e-6214", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
               {"name": "Swiftstride", "id": "5853-6129-3888-2133", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -12033,7 +12043,7 @@
                   {"name": "HP", "$text": "2", "typeId": "78b5-478f-5615-ac81"},
                   {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
-                  {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
+                  {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "6+", "typeId": "b65c-53d9-5645-341f"},
                   {"name": "Rules", "$text": "Nobility, Shield", "typeId": "d032-8573-dd82-d2a7"}
                 ]
@@ -12232,7 +12242,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "entryLinks": [
                   {
                     "name": "Banner Enchant",
@@ -12311,7 +12321,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 200}],
         "infoLinks": [
           {"name": "War Platform", "id": "5f4d-528b-590e-a1d4", "hidden": false, "targetId": "f9e1-d88c-db1e-983d", "type": "profile"},
           {"name": "Sacred Relic", "id": "ccd6-67f3-852c-8d06", "hidden": false, "targetId": "1e4c-baab-c97b-de01", "type": "profile"},
@@ -12454,7 +12464,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}],
         "infoLinks": [
           {"name": "Emplacement", "id": "e979-7d50-e515-d13f", "hidden": false, "targetId": "10b4-e5a7-97a3-8ae3", "type": "profile"},
           {"name": "Solitary", "id": "fef0-4039-f413-892b", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
@@ -12650,7 +12660,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 115}],
                 "infoLinks": [
                   {
                     "name": "Trebuchet",
@@ -12691,7 +12701,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 122}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 1}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 1}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -12764,7 +12774,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 26}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
             "infoLinks": [
               {"name": "Fly", "id": "f4c4-a151-f794-784c", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
               {"name": "Light Troops", "id": "26c5-9aa3-23a6-4c17", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -13117,7 +13127,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}],
         "modifiers": [
           {
             "comment": "Common",
@@ -13190,7 +13200,7 @@
                 "value": 15
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 9}],
             "infoLinks": [
               {"name": "Feigned Flight", "id": "1f56-291f-48bd-8cf0", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
               {"name": "Vanguard", "id": "c7a9-6038-0ea6-31ba", "hidden": false, "targetId": "f930-f7e6-2b9b-81d7", "type": "profile"},
@@ -13560,7 +13570,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 360}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 1}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 380}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 1}],
         "infoLinks": [
           {"name": "Supernal", "id": "0766-b3b4-2ffc-4f55", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Ghost Step", "id": "5a9e-fce6-3f58-c6e1", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"},
@@ -13884,7 +13894,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "infoLinks": [{"name": "Chosen of the Snow Childe", "id": "4597-5c7e-1b5d-e8ae", "hidden": false, "targetId": "0a0f-2502-0fa7-6b7b", "type": "profile"}]
               },
               {
@@ -13907,7 +13917,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
                 "infoLinks": [{"name": "Champion of the Green Knight", "id": "ed6a-281a-7cc5-87bf", "hidden": false, "targetId": "6091-5190-5bab-562f", "type": "profile"}]
               },
               {
@@ -13931,7 +13941,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "infoLinks": [{"name": "The Fated Hour", "id": "ed5e-c84f-2f80-7439", "hidden": false, "targetId": "2dea-85e0-1edd-9db4", "type": "profile"}]
               }
             ]
@@ -13960,7 +13970,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 88}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -14033,7 +14043,7 @@
                 "value": 4
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 26}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
             "infoLinks": [
               {"name": "Scout", "id": "9553-2dcd-fb4a-e4a1", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
               {"name": "Fearless", "id": "4dbe-fa32-be97-6861", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -14161,7 +14171,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -14234,7 +14244,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
             "infoLinks": [
               {"name": "Fearless", "id": "c625-3ba6-6c2b-ebf3", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Scout", "id": "2953-2a49-173e-c967", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
@@ -14357,7 +14367,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
                 "infoLinks": [{"name": "Wizard Conclave", "id": "3dae-b9e4-9a04-663a", "hidden": false, "targetId": "7ab0-d61d-ca5e-19b8", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
@@ -14514,7 +14524,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 350}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 425}],
         "infoLinks": [
           {"name": "Supernal", "id": "8f6f-0d57-c059-180d", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "50e4-33b1-f2a5-92c2", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -14775,7 +14785,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 2}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Gallantry", "typeId": "90cf-642c-cc19-c9b7", "value": 2}],
                 "infoLinks": [{"name": "Courtier of the Dusk", "id": "fbe3-6163-c566-89d5", "hidden": false, "targetId": "481b-6a56-4623-d3c5", "type": "profile"}],
                 "selectionEntryGroups": [
                   {

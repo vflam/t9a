@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 373,
+    "revision": 374,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -796,13 +796,7 @@
         "typeId": "68f7-9061-a298-f5f8",
         "typeName": "Attack Attribute",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "ea9d-5b65-af01-37be"}],
-        "characteristics": [
-          {
-            "name": "Attack Attribute",
-            "$text": "The model's Shooting Weapon <b>always</b> hits on a roll equal to or greater than its Aim.",
-            "typeId": "bb68-00a7-8cb1-79ba"
-          }
-        ]
+        "characteristics": [{"name": "Attack Attribute", "$text": "The model's Shooting Weapon ignores all negative to-hit modifiers.", "typeId": "bb68-00a7-8cb1-79ba"}]
       },
       {
         "name": "Banner of the Entombed",
@@ -814,7 +808,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "-1. The bearer counts towards Entombed. <br> If taken by a Character, the bearer gains <b>Ambush (Open Terrain)</b>. <br> If taken by a Rank-and-File model, the bearer's unit gains <b>Ambush (Open Terrain)</b>, and additional models cannot be added to the unit during Army List creation.",
+            "$text": "-1. The bearer counts against Entombed. <br> If taken by a Character, the bearer gains <b>Ambush (Open Terrain)</b>. <br> If taken by a Rank-and-File model, the bearer's unit gains <b>Ambush (Open Terrain)</b>, and additional models cannot be added to the unit during Army List creation.",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -829,7 +823,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Models without <b>Ghastly Swarm</b> gain +1 Arm, Ghost Step, Metal Armour, and lose Light Armour (if it has it). <br> A model with Mount cannot benefit from this +1 Arm more than once. <br> If an army includes any model with <b>Barrow Legion</b>, then all models in the Army List <b>must</b> have <b>Barrow Legion</b>. <br> A Barrow Legion does not have access to: Shabti, Shabti Archers, Tomb Cataphracts, Battle Sphinx and Dread Sphinx.",
+            "$text": "An army containing a Pharaoh with <b>Lord of the Barrow Legion</b> becomes a Barrow Legion.<br>All models be upgraded with Barrow Legion. Models without the option to be upgraded to Barrow Legion cannot be included in the army.<br>A model with Barrow Legion gain: +1 Arm, <b>Ghost Step</b>, Metal Armour and loses Light Armour.<br><i>This means a Barrow Legion cannot include: Amuuts, Battle Sphinxes, Dread Sphinxes, Shabti Archers, Shabtis, or Tomb Cataphracts.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -865,7 +859,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The bearer can cast a unique Bound Spell: <br> <i>Unfinished Duty</i>: Casting Value (4+), Range 12\", Augment and Aura. Duration: Instant. <br>Choose one of the following effects for each target: [leftmargin=*] <br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> a number of HP equal to its Resurrected value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> a number of HP equal to its Resurrected value.",
+            "$text": "The bearer can cast a unique Bound Spell: <br> <i>Unfinished Duty</i>: Casting Value (4+), Range 12\", Augment and Aura. Duration: Instant. <br>Select one of the following effects for each target:[leftmargin=*]<br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> a number of HP equal to its Reanimated value. <br>&nbsp;&nbsp;&bull; One model in the target <b>Recovers</b> a number of HP equal to its Reanimated value.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -900,7 +894,7 @@
           {"name": "AP", "$text": "3", "typeId": "bc90-9052-4ad9-d5f7"},
           {
             "name": "Attack Attributes",
-            "$text": "Artillery, Area Attack (2X3), Direct Hit (Multiple Wounds (2)), If this weapon causes any HP loss, the target must immediately take a Panic Test., Flaming Attacks, Magical Attacks",
+            "$text": "Artillery, Flaming Attacks, Magical Attacks, Horrifying Projectiles, Area Attack (2X3), Direct Hit (Multiple Wounds (2))<br>If this weapon causes any HP loss, the target must immediately take a Panic Test.",
             "typeId": "b775-3a93-d8ad-0967"
           }
         ]
@@ -912,13 +906,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "The model gains <b>Terracotta Army</b>, and a Pharaoh <b>must</b> be the General. <br> Other units in the Army List <b>must</b> be upgraded with <b>Terracotta Army</b>.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
+        "characteristics": [{"name": "Rule", "$text": "The army becomes a <b>Terracotta Army</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Crown of the Pharaohs",
@@ -930,7 +918,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "At the start of every friendly Player Turn, the wearer <b>may</b> lose <b>Undying Will</b>. <br> If so, choose a friendly unit within 12\": this unit gains <b>Undying Will</b>, with Duration: One Turn.",
+            "$text": "At the start of Start of Player Turn (step 1 of the Charge Phase, ) the wearer lose <b>Undying Will</b>. <br> If so, select a friendly unit within 12\": this unit gains <b>Undying Will</b>, with Duration: One Turn.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -945,7 +933,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Spells cast by this unit gain +12\" Range. <br> It cannot cast spells during a player turn where it performed a Move Manoeuvre.",
+            "$text": "Spells cast by this unit gain +12\" Range. <br> It cannot cast spells during a Player Turn where it performed a Move Manoeuvre.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -960,7 +948,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Each time this model successfully casts a Learned Spell of Type Augment or Universal, choose one of the following effects, for a single targeted friendly unit: [leftmargin=*] <br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> a number of HP equal to its Resurrected value. <br>&nbsp;&nbsp;&bull; A single model in the target <b>Recovers</b> a number of HP equal to its Resurrected value. This effect cannot be applied more than twice on the same Health Pool in each Magic Phase.",
+            "$text": "Each time this model successfully casts a Learned Spell of Type Augment or Universal, choose one of the following effects, for a single targeted friendly unit:[leftmargin=*]<br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> a number of HP equal to its Reanimated value. <br>&nbsp;&nbsp;&bull; A single model in the target <b>Recovers</b> a number of HP equal to its Reanimated value. This effect cannot be applied more than twice on the same Health Pool in each Magic Phase.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -993,7 +981,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the end of each of your Player Turns, if there are no friendly models with Hierophant on the Battlefield, each unit containing <b>Dust to Dust</b> loses X HP, where X is equal to half their Resurrected value (rounding fractions up). <br> These hits can only be allocated onto models with <b>Dust to Dust</b>.",
+            "$text": "At the end of each of your Player Turns, if there are no friendly models with Hierophant on the Battlefield, each unit containing <b>Dust to Dust</b> loses X HP, where X is equal to half their Reanimated value (rounding fractions up). <br> These hits can only be allocated onto models with <b>Dust to Dust</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1038,7 +1026,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model's Resurrected value is <b>set</b> to 1, and it gains <b>Aegis (3+ against non-Magical Attacks)</b>, <b>Aegis (5+)</b>, <b>Ghost Step</b>, <b>Magical Attacks</b>, <b>Spirit</b>, and loses <b>Hard Target (1)</b> and <b>Skirmisher</b>.<br><i>Cannot be taken with <b>Ambush</b>. <br> Max. 4 models/unit, and Rare.</i>",
+            "$text": "The model's Reanimated value is to 1, and it gains <b>Aegis (3+ against non-Magical Attacks)</b>, <b>Aegis (5+)</b>, <b>Ghost Step</b>, <b>Magical Attacks</b>, <b>Spirit</b>, and loses <b>Hard Target (1)</b> and <b>Skirmisher</b>.<br><i>Cannot be taken with <b>Ambush</b>. <br> Max. 4 models/unit, and Rare.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1069,7 +1057,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "+1 Att, <b>Divine Attacks</b> and <b>Multiple Wounds (2, against Aegis (X+)*)</b>. <br> *<i>Note that the latter also applies towards models with Aegis Saves with conditional applications.</i>",
+            "$text": "+1 Att, <b>Divine Attacks</b> and <b>Multiple Wounds (2, versus Aegis (X+)*)</b>. <br> *<i>Note that the latter also applies versus models with Aegis Saves with conditional applications.</i>",
             "typeId": "0817-5783-f763-200f"
           }
         ],
@@ -1109,7 +1097,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "An Undying Dynasties army <b>must</b> include at least one model with Hierophant.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "An Undying Dynasties army include at least one model with Hierophant.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "In Your Name",
@@ -1172,13 +1160,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "The model gains <b>Barrow Legion</b>, and a Pharaoh <b>must</b> be the General. <br> Other units in the Army List <b>must</b> be upgraded with <b>Barrow Legion</b>.",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ]
+        "characteristics": [{"name": "Rule", "$text": "The army becomes a <b>Barrow Legion</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Petrifying Gaze",
@@ -1193,7 +1175,11 @@
           {"name": "Shots", "$text": "2", "typeId": "1de3-fb36-4d10-cc37"},
           {"name": "Str", "$text": "*", "typeId": "5d01-af22-06d7-f739"},
           {"name": "AP", "$text": "10", "typeId": "bc90-9052-4ad9-d5f7"},
-          {"name": "Attack Attributes", "$text": "Stand and Shoot, Hits Automatically, Unmodifiable, *To-wound rolls are set to 5+", "typeId": "b775-3a93-d8ad-0967"}
+          {
+            "name": "Attack Attributes",
+            "$text": "Stand and Shoot, Hits Automatically, Unmodifiable, *To-wound rolls are to 5+<br>To-wound rolls are <b>set</b> to 5+.",
+            "typeId": "b775-3a93-d8ad-0967"
+          }
         ]
       },
       {
@@ -1221,7 +1207,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "The first time each Magic Phase that the bearer fails a Casting Roll for a Learned Spell that was targeting a friendly unit, the bearer may reroll all Magic Dice for this Casting Roll.",
+            "$text": "The first time each Magic Phase that the bearer fails a Casting Roll for a Learned Spell that was targeting a friendly unit, the bearer re-roll all Magic Dice for this Casting Roll.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -1236,7 +1222,7 @@
         "characteristics": [
           {
             "name": "Armour Enchant",
-            "$text": "The wearer's Mobility is <b>set</b> to 8, and gains <b>Autonomous</b>, <b>Fly</b>, and <b>Sweeping Attack (2D6, Str 2, AP 1)</b>.",
+            "$text": "The wearer's Mob is to 8, and gains <b>Autonomous</b>, <b>Fly</b>, and <b>Sweeping Attack (2D6, Str 2, AP 1)</b>.",
             "typeId": "ddfb-d964-d4d4-ca48"
           }
         ]
@@ -1263,7 +1249,7 @@
         "typeId": "1c2a-3d58-9c7c-a174",
         "typeName": "Weapon Enchant",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "a9f6-5173-bdc5-7a63"}],
-        "characteristics": [{"name": "Weapon Enchant", "$text": "Attack Value is <b>set</b> to 6, <b>Zeal (against Characters)</b>.", "typeId": "0817-5783-f763-200f"}],
+        "characteristics": [{"name": "Weapon Enchant", "$text": "Att is to 6, <b>Zeal (versus Characters)</b>.", "typeId": "0817-5783-f763-200f"}],
         "modifiers": [
           {"affects": "self.profiles.Offensive", "field": "7e95-b3fb-a6d6-4cd9", "position": "1", "scope": "non-upgrade-entry-self", "type": "set", "value": 6},
           {
@@ -1287,7 +1273,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: Permanent. <br> During Pre-game Selections, choose a Field, Forest, or Water Terrain, that has not been placed during Pre-game selections: it ceases to be the Terrain Feature it used to be and loses its Terrain Rules. <br> It becomes a Desert Terrain Feature with <b>Dangerous Terrain (6+)</b> for all enemy units.",
+            "$text": "One use only. Duration: Permanent – Lingering. <br> During Pre-game Selections, select a Field, Forest, or Water Terrain, that has not been placed during Pre-game Selections: it ceases to be the Terrain Feature it used to be and loses its Terrain Rules. <br> It becomes a Desert Terrain Feature with <b>Dangerous Terrain (6+)</b> for all enemy units.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -1311,7 +1297,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Whenever the model successfully casts a Spell of Type Augment or Universal on a friendly unit, you may activate <b>Death is only the Beginning</b> on any friendly unit within Range of the spell instead of one of the units the spell was cast on.",
+            "$text": "Whenever the model successfully casts a Spell of Type Augment or Universal on a friendly unit, you activate <b>Death is only the Beginning</b> on any friendly unit within Range of the spell instead of one of the units the spell was cast on.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1335,7 +1321,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "All models in the army have their Rsr <b>set</b> to 1, gain Statue, +1 Res up to a maximum of Res 6, <b>Ensouled Statue</b>, and lose <b>Dust to Dust</b> and <b>Ambush</b> (if it has it). <br> If an army includes any model with <b>Terracotta Army</b>, then all models in the Army List <b>must</b> have <b>Terracotta Army</b> <br> A Terracotta Army does not have access to: Ambush (from any source), Skeleton Scouts, Great Vultures, Scarab Swarms and Tomb Reapers.",
+            "$text": "An army containing a Pharaoh with <b>Commander of the Terracotta Army</b> becomes a Terracotta Army.<br>All models be upgraded with Terracotta Army. Models without the option to be upgraded to Terracotta Army cannot be included in the army.<br>A model with Terracotta Army: has Rea to 1, gains +1 Res to a maximum of Res 6, gains <b>Ensouled Statue</b>, Statue and loses <b>Dust to Dust</b> as well as <b>Ambush</b>. <br><i>This means a Terracotta Army cannot include: Any models with <b>Ambush</b>, Great Vultures, Scarab Swarms, Skeleton Scouts, or Tomb Reapers.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -1438,7 +1424,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Start of Vanguard Units <i>(Battle Setup, 3.F)</i>, and at the start of each friendly Player Turn, choose a friendly unit containing Statue within 18\": all models with Statue gains <b>Regeneration (5+)</b>. Duration: One Turn.",
+            "$text": "At the Vanguard Units (step 3.F of Battle Preparations), and at the start of each friendly Start of Player Turn (step 1 of the Charge Phase, ), select a friendly unit containing Statue within 18\": all models with Statue in that unit gains <b>Regeneration (5+)</b>. Duration: One Turn.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1568,7 +1554,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 220}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 240}],
         "infoLinks": [
           {"name": "Undead", "id": "c92f-9e6b-be9d-c05c", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "4b11-37ed-81f5-38cb", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -1807,7 +1793,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}]
               },
               {
                 "name": "Skeleton Chariot",
@@ -1830,7 +1816,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 95}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}]
               },
               {
                 "name": "Sha Guardian",
@@ -1853,7 +1839,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 320}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 340}]
               },
               {
                 "name": "Amuut",
@@ -1876,7 +1862,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}]
               }
             ],
             "selectionEntries": [
@@ -2357,7 +2343,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Great Weapon Enchant",
@@ -2931,7 +2917,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "infoLinks": [{"name": "General", "id": "da44-9773-4b0b-b6bd", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"}]
               },
               {
@@ -2955,7 +2941,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "infoLinks": [{"name": "Solitary", "id": "cf3c-b5ed-141e-5894", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"}]
               },
               {
@@ -2983,7 +2969,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
                 "infoLinks": [{"name": "Battle Standard Bearer", "id": "4d51-03fe-8a82-239b", "hidden": false, "targetId": "2050-a3ad-7481-b8bb", "type": "profile"}],
                 "modifiers": [
                   {
@@ -3095,7 +3081,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
                 "infoLinks": [{"name": "Deathless Noble", "id": "c7a0-ee36-0925-5180", "hidden": false, "targetId": "7ab0-5f27-dcd1-3de1", "type": "profile"}]
               },
               {
@@ -3118,7 +3104,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}],
                 "infoLinks": [{"name": "Tomb Architect", "id": "7901-11ce-850d-619f", "hidden": false, "targetId": "de06-0021-9ad1-04a2", "type": "profile"}]
               }
             ]
@@ -3177,7 +3163,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -3220,7 +3206,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}]
               },
               {
                 "name": "Amuut",
@@ -3243,7 +3229,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -3286,7 +3272,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 300}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 320}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -3968,7 +3954,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                     "infoLinks": [{"name": "Terracotta Army", "id": "2918-a19c-a73e-8d6c", "hidden": false, "targetId": "d725-cd72-85fb-ac4d", "type": "profile"}],
                     "modifiers": [
                       {
@@ -4469,7 +4455,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 270}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 295}],
         "infoLinks": [
           {"name": "Undead", "id": "57d5-603c-6014-75a6", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "9f5f-403c-98c6-5279", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -4740,7 +4726,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 125}]
               }
             ],
             "selectionEntries": [
@@ -4847,7 +4833,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                 "infoLinks": [{"name": "Wizard Master", "id": "9080-0760-1db0-f879", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
               }
             ]
@@ -4905,7 +4891,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                 "entryLinks": [
                   {
                     "name": "Cosmology",
@@ -5072,7 +5058,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                 "entryLinks": [
                   {
                     "name": "Divination",
@@ -5239,7 +5225,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "entryLinks": [
                   {
                     "name": "Evocation",
@@ -5612,7 +5598,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
                 "infoLinks": [
                   {"name": "Soul Conduit", "id": "e25b-c338-af23-69a9", "hidden": false, "targetId": "d561-2960-42fb-7254", "type": "profile"},
                   {"name": "Hierophant", "id": "1b7e-5721-2201-ebde", "hidden": false, "targetId": "399b-6478-9203-3814", "type": "profile"}
@@ -7516,7 +7502,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -7607,7 +7593,7 @@
                 "value": 60
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}],
             "infoLinks": [
               {"name": "Undead", "id": "80dc-dc36-58e3-7b55", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "6432-1610-1e6b-bd6a", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -8650,7 +8636,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -8759,7 +8745,7 @@
                 "value": 30
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 9}],
             "infoLinks": [
               {"name": "Undead", "id": "63a4-b7c9-93d9-2f29", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "7731-d7d2-6a46-9b60", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -9132,7 +9118,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
                         "infoLinks": [{"name": "Barrow Legion", "id": "7eb9-476c-8e1d-ff4a", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
                         "modifiers": [
                           {
@@ -9887,7 +9873,7 @@
                 "value": 24
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 11}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
             "infoLinks": [
               {"name": "Undead", "id": "f165-37b7-5912-3c79", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "19e8-bf28-4220-dd5a", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -10212,7 +10198,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
                     "infoLinks": [{"name": "Barrow Legion", "id": "77b8-7fe1-1801-a110", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
                     "modifiers": [
                       {
@@ -10715,7 +10701,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 95}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 105}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -10806,7 +10792,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 9}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 2}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 2}],
             "infoLinks": [
               {"name": "Undead", "id": "0fcd-cf17-77d3-0866", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "f36d-79ad-1ba8-34c2", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -11526,7 +11512,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
         "modifiers": [
           {
             "comment": "Common",
@@ -11617,7 +11603,7 @@
                 "value": 7
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
             "infoLinks": [
               {"name": "Undead", "id": "d025-d4e8-c678-cd94", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unstable", "id": "2bf5-7f61-3c3f-1ed9", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -12188,7 +12174,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 12}],
                         "infoLinks": [{"name": "Terracotta Army", "id": "6583-935a-59d4-ece6", "hidden": false, "targetId": "d725-cd72-85fb-ac4d", "type": "profile"}],
                         "modifiers": [
                           {
@@ -12293,7 +12279,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
                         "infoLinks": [{"name": "Barrow Legion", "id": "4efc-0224-61be-11d8", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
                         "modifiers": [
                           {
@@ -12978,7 +12964,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 230}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 290}],
         "infoLinks": [
           {"name": "Undead", "id": "5ee9-86f1-cfe4-bae3", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "1af9-6f31-9517-e243", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -13857,7 +13843,7 @@
                 "value": 35
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
             "infoLinks": [
               {"name": "Undead", "id": "2810-88b7-0336-b50b", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Dying Blow", "id": "92d4-4434-1069-4295", "hidden": false, "targetId": "2b5c-2b1c-dfe1-6489", "type": "profile"},
@@ -14000,7 +13986,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 4}],
                     "infoLinks": [{"name": "Paired Weapons", "id": "a613-cd3b-8b5b-0c9b", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"}]
                   }
                 ]
@@ -14078,7 +14064,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 6}],
                     "infoLinks": [{"name": "Terracotta Army", "id": "fe91-6f34-8d04-66b0", "hidden": false, "targetId": "d725-cd72-85fb-ac4d", "type": "profile"}],
                     "modifiers": [
                       {
@@ -14705,7 +14691,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -70}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -90}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -14814,7 +14800,7 @@
                 "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}],
             "infoLinks": [
               {"name": "Ensouled Statue", "id": "6279-9fdb-0d61-ebb4", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
               {"name": "Fearless", "id": "9396-3941-7df3-8fab", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -15238,7 +15224,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -60}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -15312,7 +15298,7 @@
                 "value": 8
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
             "infoLinks": [
               {"name": "Ensouled Statue", "id": "371f-ffcf-7e22-723b", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
               {"name": "Fearless", "id": "33d3-edad-b6dd-4d3c", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -16296,7 +16282,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 117}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -16369,7 +16355,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 2}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 26}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 2}],
             "infoLinks": [
               {"name": "Undead", "id": "95a3-8f05-9327-a207", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unruly", "id": "8f89-6291-7ef4-5322", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
@@ -16949,7 +16935,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -17076,7 +17062,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
             "infoLinks": [
               {"name": "Undead", "id": "3dc1-203e-4bbf-e13b", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
               {"name": "Unruly", "id": "f049-eb78-ad36-310e", "hidden": false, "targetId": "910a-e5a9-c228-e1fc", "type": "profile"},
@@ -17354,7 +17340,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "infoLinks": [
                       {"name": "Barrow Legion", "id": "3244-2c2e-e489-5769", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
                       {"name": "Ghastly Swarm", "id": "9192-59ba-12e8-3457", "hidden": false, "targetId": "6dd6-e13b-b962-d4de", "type": "profile"}
@@ -17768,7 +17754,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -55}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -70}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -17842,7 +17828,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 85}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 5}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 5}],
             "infoLinks": [
               {"name": "Ensouled Statue", "id": "8cb8-787c-4cf3-2e59", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
               {"name": "Fearless", "id": "3d74-8015-d20f-638b", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -18722,7 +18708,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -18832,7 +18818,7 @@
                 "value": 4
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 5}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}, {"name": "Aspis Arrows", "typeId": "2800-dfe9-c34e-4324", "value": 5}],
             "infoLinks": [
               {"name": "Autonomous", "id": "9c2f-7a14-38aa-e4fa", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
               {"name": "Ensouled Statue", "id": "9aab-5fe4-9a96-eacc", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
@@ -18948,7 +18934,7 @@
                         "value": 0
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                     "infoLinks": [{"name": "Ambush", "id": "4ee2-3c2e-d2ea-586a", "hidden": false, "targetId": "3bc5-40b3-2dc8-4226", "type": "profile"}],
                     "modifiers": [
                       {
@@ -19765,7 +19751,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 190}],
         "infoLinks": [
           {"name": "Undead", "id": "9735-8424-5364-997a", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Solitary", "id": "dcbf-7129-f0cf-533a", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
@@ -20470,7 +20456,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 440}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 480}],
         "infoLinks": [
           {"name": "Ensouled Statue", "id": "901a-f18c-b82c-559c", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
           {"name": "Fearless", "id": "4c9e-49bb-dd9e-f4c9", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -20797,7 +20783,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 400}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 460}],
         "infoLinks": [
           {"name": "Ensouled Statue", "id": "e287-408a-d931-9a9c", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
           {"name": "Fly", "id": "86d7-c78b-0b83-6309", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
@@ -21066,7 +21052,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -20}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -21140,7 +21126,7 @@
                 "value": 4
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 160}],
             "infoLinks": [
               {"name": "Ensouled Statue", "id": "af2f-2975-8438-5fc1", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
               {"name": "Fly", "id": "6dbc-5f71-b15a-01a4", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
@@ -21966,7 +21952,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 360}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 420}],
         "infoLinks": [
           {"name": "Ensouled Statue", "id": "8bf2-a565-1ffe-7edb", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},
           {"name": "Fearless", "id": "dcb9-f29a-03dd-c5f5", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -22157,7 +22143,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "infoLinks": [{"name": "Paired Weapons", "id": "32d0-1366-7dee-a8e8", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"}]
               },
               {
@@ -22181,7 +22167,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
                 "infoLinks": [
                   {"name": "Scales of Destiny", "id": "31ff-8373-236d-fee5", "hidden": false, "targetId": "c91d-d231-aa4b-4353", "type": "profile"},
                   {
@@ -22343,7 +22329,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
                 "infoLinks": [
                   {
                     "name": "Giant Aspis Bow",
@@ -22904,7 +22890,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 145}],
         "infoLinks": [
           {"name": "Light Troops", "id": "9679-236e-e2fc-c666", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {"name": "Ensouled Statue", "id": "1869-1025-6293-d4c0", "hidden": false, "targetId": "b844-e2fc-fedb-5335", "type": "profile"},

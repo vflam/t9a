@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 372,
+    "revision": 373,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2010,7 +2010,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "During Pre-game Selections, a Dwarven Holds army marks units on the opponent's Army List with Grudge Markers <i>(note that Characters can be marked, too)</i>. <br> The number of Grudge Markers placed is equal to the number of instances of <b>Ancient Grudge</b> on units in your Army List. <br> All model parts with Dwarf in your army gain <b>First Strike (Hatred (towards units containing a Grudge Marker))</b>.",
+            "$text": "Every model with this rule on your army list gives you a Grudge Marker. During Pre-game Selections, place each of your Grudge Markers on a unit on your opponent's Army List <i>(Characters can be marked; a model can have multiple markers)</i>. <br> All model parts with Dwarf in your army gain <b>First Strike (Hatred (versus units containing a Grudge Marker))</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2101,7 +2101,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "All friendly Field Artillery units within 6\" of a model with <b>Entrench</b> benefit from <b>Hard Target (1)</b>.",
+            "$text": "All friendly Field Artillery units within 6\" of one or more models with <b>Entrench</b> benefit from <b>Hard Target (1)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2135,7 +2135,11 @@
           {"name": "Shots", "$text": "1", "typeId": "1de3-fb36-4d10-cc37"},
           {"name": "Str", "$text": "4", "typeId": "5d01-af22-06d7-f739"},
           {"name": "AP", "$text": "0", "typeId": "bc90-9052-4ad9-d5f7"},
-          {"name": "Attack Attributes", "$text": "March and Shoot, Flaming Attacks, Stand and Shoot, Always hits on 3+", "typeId": "b775-3a93-d8ad-0967"}
+          {
+            "name": "Attack Attributes",
+            "$text": "March and Shoot, Flaming Attacks, Stand and Shoot, ignores all negative to-hit modifiers",
+            "typeId": "b775-3a93-d8ad-0967"
+          }
         ]
       },
       {
@@ -2225,7 +2229,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model part gains +1 Att. <br> The extra Melee Attack resulting from <b>Kingsoath</b> can only be allocated towards targets in a unit containing a Grudge Marker.",
+            "$text": "The model part gains +1 Att. <br> This additional attack can only be allocated versus units containing a Grudge Marker.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -2240,7 +2244,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Multiple Wounds (2, towards Height 3--5)</b>. <br> In addition, when a unit containing this rule Charges a unit containing a model with Height 3-5, its Charge Range roll gains <b>Maximised</b>.",
+            "$text": "The model gains <b>Multiple Wounds (2, versus Height 3-5)</b>. <br> In addition, when a unit containing this rule Charges a unit containing a model with Height 3-5, its Charge Range roll gains <b>Maximised</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -3135,7 +3139,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "Models in the target unit gain +1 to Hit. <br> <br> No model can be affected by more than one instance of the same Battle Rune simultaneously.",
+            "$text": "Models in the target unit gain +1 to hit. <br> <br> No model can be affected by more than one instance of the same Battle Rune simultaneously.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -3174,7 +3178,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The target gains <b>Swiftstride</b>. <br> In addition, the target gains <b>Light Troops</b> Duration: End of Phase. <br> It can immediately perform a <b>Magical Move (Mob 4)</b>. <br> <br> No model can be affected by more than one instance of the same Battle Rune simultaneously.",
+            "$text": "The target gains <b>Swiftstride</b>. <br> In addition, the target gains <b>Light Troops</b>, with Duration: End of Phase. <br> It <b>may</b> immediately perform a <b>Magical Move (4\" Mob)</b>. <br> <br> No model can be affected by more than one instance of the same Battle Rune simultaneously.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -3331,7 +3335,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model must select three different Battle Runes. Note which spells are selected on the Army List. <br> The Range of these spells is <b>set</b> to 36\". <br> The model cannot cast Bound Spells in the same Player Turn that it performed a Move Manoeuvre.",
+            "$text": "During Build an Army (step 1.B of Battle Preparations) the model selects four different Battle Runes. <br> The Range each of these spells is <b>set</b> to 36\". <br> The model cannot cast Bound Spells in the same Player Turn that it performed a Move Manoeuvre.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -3376,7 +3380,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Dwarven Holds armies may use Banner Enchantments from the list of Common Banner Enchantments as well as the Runic Banner Enchantments listed below.",
+            "$text": "Dwarven Holds armies can use Banner Enchantments from the list of Common Banner Enchantments as well as the Runic Banner Enchantments listed below.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -3480,7 +3484,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Runic Weapon Enchantments follow the rules for Weapon Enchantments, with the following differences:<br>&nbsp;&nbsp;&bull; All Runic Weapon Enchantments are enchantments for Hand Weapons, Great Weapons and Paired Weapons.<br>&nbsp;&nbsp;&bull; Up to three Runic Weapon Enchantments can be applied to a single weapon.<br>&nbsp;&nbsp;&bull; Each combination of Runic Weapon Enchantments is Legendary.<br>&nbsp;&nbsp;&bull; Multiple instances of the same Runic Weapon Enchantment are cumulative, unless mentioned otherwise.<br>&nbsp;&nbsp;&bull; <i>When noting Runes on the Army List, use the following format: Runic Weapon (Rune A, Rune B, Rune C).</i>",
+            "$text": "Runic Weapon Enchantments follow the rules for Weapon Enchantments, with the following differences: <br>&nbsp;&nbsp;&bull; All Runic Weapon Enchantments are enchantments for Hand Weapons, Great Weapons and Paired Weapons. <br>&nbsp;&nbsp;&bull; Up to three Runic Weapon Enchantments can be applied to a single weapon. <br>&nbsp;&nbsp;&bull; Each combination of Runic Weapon Enchantments is Legendary. <br>&nbsp;&nbsp;&bull; Multiple instances of the same Runic Weapon Enchantment are cumulative, unless mentioned otherwise. <br>&nbsp;&nbsp;&bull; <i>When noting Runes on the Army List, use the following format: Runic Weapon (Rune A, Rune B, Rune C).</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -3495,7 +3499,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Models using a Shield gain <br>&nbsp;&nbsp;&bull; <b>Aegis (5+, against Melee Attacks from charging models engaged in the Front)</b> <br>&nbsp;&nbsp;&bull; <b>Aegis (6+, against Melee Attacks from models engaged in the Front)</b>",
+            "$text": "If a model with this rule is using a Shield, it gains: <br>&nbsp;&nbsp;&bull; <b>Aegis (5+, against Melee Attacks from charging models engaged in the Front)</b>. <br>&nbsp;&nbsp;&bull; <b>Aegis (6+, against Melee Attacks from models engaged in the Front)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -3519,7 +3523,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "One use only. Duration: One Phase. <br> Can be activated in the Movement Phase: the model gains <b>Sweeping Attack (D3, Str 3, AP 1)</b>.",
+            "$text": "One use only. Duration: End of Phase. <br> <b>May</b> be activated in the Movement Phase: the model gains <b>Sweeping Attack (D3, Str 3, AP 1)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -3737,7 +3741,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 200}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 220}],
         "infoLinks": [
           {"name": "Disciplined", "id": "b4c4-9edf-9cdf-8f03", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
           {
@@ -4015,7 +4019,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}]
               },
               {
                 "name": "War Throne",
@@ -4038,7 +4042,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 235}]
               }
             ],
             "selectionEntries": [
@@ -4160,7 +4164,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "infoLinks": [
                   {"name": "Shield Wall", "id": "5945-6735-f78e-f690", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
                   {"name": "Shield", "id": "a263-9f54-d936-f36b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
@@ -4389,7 +4393,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
                     "infoLinks": [{"name": "Great Weapon", "id": "b0a1-80e8-f8f3-be48", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"}]
                   }
                 ]
@@ -4643,7 +4647,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
         "infoLinks": [
           {"name": "Disciplined", "id": "bed8-3244-f83d-efa9", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
           {
@@ -4956,7 +4960,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
                 "infoLinks": [{"name": "Battle Standard Bearer", "id": "a330-e660-d3ed-6fc0", "hidden": false, "targetId": "2050-a3ad-7481-b8bb", "type": "profile"}]
               }
             ]
@@ -5015,7 +5019,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}]
               }
             ],
             "selectionEntries": [
@@ -5201,7 +5205,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                 "infoLinks": [
                   {"name": "Shield Wall", "id": "2b85-c408-4e1f-1ed6", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
                   {"name": "Shield", "id": "df2d-ca23-634b-9a4b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
@@ -5430,7 +5434,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
                     "infoLinks": [{"name": "Great Weapon", "id": "5991-8901-1b62-e9c6", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"}]
                   }
                 ]
@@ -5465,7 +5469,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 270}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 310}],
         "infoLinks": [
           {"name": "Light Troops", "id": "640c-b81c-d398-5d42", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {"name": "Dying Blow", "id": "fd2a-6996-0121-9f35", "hidden": false, "targetId": "2b5c-2b1c-dfe1-6489", "type": "profile"},
@@ -5889,7 +5893,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "infoLinks": [{"name": "Monster Seeker", "id": "087f-f78f-c913-98e3", "hidden": false, "targetId": "2790-4a43-64f4-2bcc", "type": "profile"}]
               }
             ]
@@ -5922,7 +5926,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}],
         "infoLinks": [
           {"name": "Light Troops", "id": "2660-aff2-971d-91f4", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {
@@ -6261,7 +6265,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                 "infoLinks": [
                   {"name": "Shield Wall", "id": "ce74-76c5-61d3-1083", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"},
                   {"name": "Shield", "id": "0fa8-75e4-f43c-af9f", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}
@@ -6405,7 +6409,7 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
                 "selectionEntryGroups": [
                   {
                     "name": "Spells",
@@ -6650,7 +6654,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
         "infoLinks": [
           {"name": "Light Troops", "id": "ba07-04db-5fc6-c96d", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {
@@ -7125,7 +7129,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 5}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 5}],
                     "infoLinks": [
                       {
                         "name": "Forge Repeater",
@@ -7157,7 +7161,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 1}],
                     "infoLinks": [
                       {
                         "name": "Wyrm-Slayer Rocket",
@@ -8190,7 +8194,7 @@
                 "value": 40
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 9}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 12}],
             "infoLinks": [
               {"name": "Shield", "id": "c6f0-4bb1-dceb-4350", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
               {
@@ -8392,7 +8396,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
                     "infoLinks": [{"name": "Spear", "id": "45ab-1c29-007f-9374", "hidden": false, "targetId": "1751-dc92-5392-82ee", "type": "profile"}]
                   }
                 ]
@@ -8576,7 +8580,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
         "modifiers": [
           {
             "comment": "Common",
@@ -8649,7 +8653,7 @@
                 "value": 30
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
             "infoLinks": [
               {"name": "Fearless", "id": "16ec-0452-a745-6d49", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {
@@ -8845,7 +8849,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 0.5}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 4}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 0.5}],
                     "infoLinks": [
                       {
                         "name": "Throwing Weapons",
@@ -8973,7 +8977,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
         "modifiers": [
           {
             "comment": "Common",
@@ -9046,7 +9050,7 @@
                 "value": 20
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 12}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 13}],
             "infoLinks": [
               {"name": "Shield", "id": "e84d-f8ef-5bb9-ad0b", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"},
               {
@@ -9246,7 +9250,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
                     "infoLinks": [
                       {
                         "name": "Crossbow",
@@ -9279,7 +9283,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 6}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
                     "infoLinks": [
                       {
                         "name": "Guild-Crafted Handgun",
@@ -9408,7 +9412,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -5}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
         "modifiers": [
           {
             "comment": "Common",
@@ -9481,7 +9485,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 19}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
             "infoLinks": [
               {
                 "name": "Bodyguard",
@@ -9730,7 +9734,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 210}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 270}],
         "infoLinks": [
           {
             "name": "Channel",
@@ -10064,7 +10068,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
         "modifiers": [
           {
             "comment": "Common",
@@ -10137,7 +10141,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
             "infoLinks": [
               {
                 "name": "Bodyguard",
@@ -10374,7 +10378,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -10447,7 +10451,7 @@
                 "value": 20
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 13}],
             "infoLinks": [
               {
                 "name": "Ambush",
@@ -10645,7 +10649,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "infoLinks": [{"name": "Paired Weapons", "id": "4585-ea2e-4d8f-8a81", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"}]
                   },
                   {
@@ -10799,7 +10803,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -10}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -10872,7 +10876,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 18}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 22}],
             "infoLinks": [
               {"name": "Dying Blow", "id": "d019-fcd3-6ebc-fcaa", "hidden": false, "targetId": "2b5c-2b1c-dfe1-6489", "type": "profile"},
               {"name": "Unstable", "id": "0500-ef0e-e839-8ff4", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
@@ -11175,7 +11179,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 125}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}],
         "infoLinks": [
           {"name": "Unstable", "id": "6cc6-a36c-8f54-fb2f", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
           {"name": "Stubborn", "id": "a44d-adbf-add2-a5e1", "hidden": false, "targetId": "3548-a07b-4078-aea4", "type": "profile"},
@@ -11346,7 +11350,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -11419,7 +11423,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 75}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
             "infoLinks": [
               {"name": "Fearless", "id": "4baa-265a-7694-a66f", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Solitary", "id": "6c89-3f40-bb89-9e79", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
@@ -11602,7 +11606,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 260}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 5}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 300}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 5}],
         "infoLinks": [
           {"name": "Fly", "id": "407f-8c6d-0784-3761", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
           {"name": "Swiftstride", "id": "77c1-0344-4b66-bb8a", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -11792,7 +11796,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -12184,7 +12188,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 6}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 9}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
                     "infoLinks": [
                       {
                         "name": "Crossbow",
@@ -12354,7 +12358,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -12427,7 +12431,7 @@
                 "value": 16
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 18}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 22}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 1}],
             "infoLinks": [
               {"name": "Disciplined", "id": "6505-fd08-6c3b-295e", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
               {
@@ -12662,7 +12666,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -12753,7 +12757,7 @@
                 "value": 2
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 5}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}, {"name": "Clans Thunder", "typeId": "55bd-5671-f4cc-4498", "value": 5}],
             "infoLinks": [
               {"name": "Fly", "id": "439b-3af3-d723-df73", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
               {"name": "Swiftstride", "id": "14be-224c-ce4a-f0a8", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
@@ -12899,7 +12903,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                     "infoLinks": [{"name": "Shrapnel Bombs", "id": "24f0-3909-e6f0-3960", "hidden": false, "targetId": "aef5-5a0e-5aab-ce23", "type": "profile"}]
                   }
                 ]
@@ -12934,7 +12938,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 95}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
         "infoLinks": [
           {"name": "Emplacement", "id": "d2d8-5e08-3f0f-58ea", "hidden": false, "targetId": "10b4-e5a7-97a3-8ae3", "type": "profile"},
           {"name": "Stubborn", "id": "71cb-a68b-02a0-dafe", "hidden": false, "targetId": "3548-a07b-4078-aea4", "type": "profile"},
@@ -13216,7 +13220,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 3}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 3}],
                 "infoLinks": [
                   {
                     "name": "Dwarf Catapult",
@@ -13248,7 +13252,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 2}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 2}],
                 "infoLinks": [
                   {
                     "name": "Flame Cannon",
@@ -13280,7 +13284,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 3}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 160}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 3}],
                 "infoLinks": [
                   {
                     "name": "Organ Gun",
@@ -13312,7 +13316,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 160}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 3}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 180}, {"name": "Engines of War", "typeId": "ef40-233e-dda8-7e5f", "value": 3}],
                 "infoLinks": [
                   {
                     "name": "Dwarf Cannon",

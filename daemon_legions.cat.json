@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 404,
+    "revision": 405,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -913,7 +913,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Each time a model with <b>Acid Blood</b> loses a Health Point due to an enemy Melee Attack, it immediately inflicts 1 hit with <b>Toxic Attacks</b> towards the Health Pool of the attacking model, before any casualties are removed.",
+            "$text": "Each time a model with <b>Acid Blood</b> loses a HP due to an enemy Melee Attack, it immediately inflicts 1 hit with <b>Toxic Attacks</b> versus the Health Pool of the attacking model, before any casualties are removed.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -957,7 +957,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "If the model is in contact with an enemy unit, then during Step 2.b of each Round of Combat (Calculate Static Combat Score), add +1 to Combat Score for each Magic Item in any unit in contact, to a maximum of +3.",
+            "$text": "If the model is Engaged in Combat then during Calculate Static Combat Score (step 2.B of the Round of Combat sequence) add +1 to its side's Combat Score for each Magic Item in every enemy unit in contact, to a maximum of +3.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -969,7 +969,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "<b>Immune (Divine Attacks)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "<b>Negate (Divine Attacks)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Bronze Backbone",
@@ -1017,7 +1017,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "+2 Arm, to a maximum of 3.", "typeId": "5480-0139-15c8-4fe4"}],
+        "characteristics": [{"name": "Abilities", "$text": "+2 Arm, to a maximum of 4+.", "typeId": "5480-0139-15c8-4fe4"}],
         "modifiers": [
           {"affects": "self.profiles.Defensive", "field": "00fe-697b-eb17-c206", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 2},
           {
@@ -1057,7 +1057,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "<b>Impact Hits (+1 hit)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "<b>Impact Hits (+1)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Dark Fire",
@@ -1089,7 +1089,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "Start of Vanguard Units <i>(Battle Setup, 3.F)</i>, you may remove any unit entirely with this Manifestation from the Battlefield and Deploy them again elsewhere, following the general Deployment restrictions.",
+            "$text": "During Vanguard Units (step 3.F of Battle Preparations), you <b>may</b> remove friendly units entirely with Dark Hide from the Battlefield and Deploy them again, following the general Deployment restrictions.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1104,7 +1104,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "For each Health Point loss the model causes with Melee Attacks, roll a D6 at the end of the Agility Step. <br> For each 4+ rolled, the model gains +1 Health Point.<br> If the model's Health Points reach 18 or more, all units within 8\" immediately suffer 2D6 hits with <b>Toxic Attacks</b>, and the model is removed as a casualty.",
+            "$text": "For each HP loss the model causes with Melee Attacks, roll a D6 at the end of the Agility Step. <br> For each 4+ rolled, the model gains +1 HP. <br> If the model's HP reach 18 or more, all units within 8\" immediately suffer 2D6 hits with <b>Toxic Attacks</b>, and the model is removed as a casualty.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1157,7 +1157,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "During Combat Choices, the opponent must choose a Character from one of their units that is in contact with the bearer's unit. The chosen Character and the model with Divine Right count as being in contact with each other. <br> In addition, while the model with Divine Right is in contact with an enemy Character, do not roll for determining its stats: instead, all random characteristics are considered to have rolled the maximum possible value.",
+            "$text": "During Combat Choices, the opponent must choose a Character from one of their units that is in contact with the bearer's unit, if possible. The chosen Character and the model with Divine Right count as being in contact with each other. <br> While the model with Divine Right is in contact with an enemy Character, do not roll for determining its stats: instead, all its random characteristics are considered to have rolled their maximum possible values.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1188,7 +1188,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Extraordinary. <br> The model's base size is changed to 150×100 mm, its Height is changed to 5, its Health Points are <b>set</b> to 9, its Charge Speed is <b>set</b> to 5. <br> In addition, it loses <b>Attached</b>, <b>Exclusive</b>, and <b>War Platform</b>, and it gains <b>Solitary</b>, <b>Stomp Attack (D6 hits, Maximised)</b>, and <b>Terror</b>.",
+            "$text": "Extraordinary. <br> The model's base size is changed to 150×100 mm, its Height is changed to 5, its HP are <b>set</b> to 9, its Cha is <b>set</b> to 5. <br> In addition, it loses <b>Assigned</b>, <b>Exclusive</b>, and <b>War Platform</b>, and it gains <b>Solitary</b>, <b>Stomp Attack (D6, Maximised)</b>, and <b>Terror</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -1245,7 +1245,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the start of Determine Agility Order <i>(Round of Combat, 2.A)</i>, the model's Agility is <b>set</b> to twice the model's current number of Health Points. <br> At the start of each Agility Step, the model's Defensive Skill and Offensive Skill are <b>set</b> to twice the model's current number of Health Points.",
+            "$text": "at the start of Determine Agility Order (step 3.A of a Round of Combat), the model's Agi is <b>set</b> to twice the model's current number of HP. <br> At the start of each Agility Step, the model's Def and Off are <b>set</b> to twice the model's current number of HP.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1275,7 +1275,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Legendary. <br> Can only be taken in an army with a Maw of Akaan as the General.<br> The unit gains <b>Solitary</b> and may select up to two Manifestations instead of one.",
+            "$text": "Legendary. <br> Can only be taken in an army with a Maw of Akaan as the General. <br> The unit gains <b>Solitary</b> and may select up to two Manifestations instead of one.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1305,7 +1305,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Legendary. <br> Can only be taken in an army with a Courtesan of Cibaresh as the General.<br> The unit gains <b>Solitary</b> and may select up to two Manifestations instead of one.",
+            "$text": "Legendary. <br> Can only be taken in an army with a Courtesan of Cibaresh as the General. <br> The unit gains <b>Solitary</b> and may select up to two Manifestations instead of one.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1320,7 +1320,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Legendary. <br> Can only be taken in an army with an Omen of Savar as the General.<br> The unit may select up to two Manifestations instead of one.",
+            "$text": "Legendary. <br> Can only be taken in an army with an Omen of Savar as the General. <br> The unit may select up to two Manifestations instead of one.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1335,7 +1335,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Legendary. <br> Can only be taken in an army with a Sentinel of Nukuja as the General.<br> The unit may select up to two Manifestations instead of one.",
+            "$text": "Legendary. <br> Can only be taken in an army with a Sentinel of Nukuja as the General. <br> The unit may select up to two Manifestations instead of one.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1419,7 +1419,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Daemonic Manifestations that have options for Guiding Manifestations have two point costs: the “Guided version”'s point cost and rules are written with this colour-coding and notation. <br> Guiding versions must be noted on your Army List.<br> Guiding Manifestations affect both the bearer and all Rank-and-File models in the bearer's unit, as if the models themselves had the Daemonic Manifestation. <br> <i>Note that Guiding and non-Guiding Manifestations are considered to be the same Daemonic Manifestation</i>.",
+            "$text": "Daemonic Manifestations that have options for Guiding Manifestations have two point costs: the “Guided version”'s point cost and rules are written with this colour-coding and notation. <br> Guiding versions must be noted on your Army List. <br> Guiding Manifestations affect both the bearer and all Rank-and-File models in the bearer's unit, as if the models themselves had the Daemonic Manifestation. <br> <i>Note that Guiding and non-Guiding Manifestations are considered to be the same Daemonic Manifestation</i>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1452,13 +1452,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [
-          {
-            "name": "Abilities",
-            "$text": "Units with <b>Hell Can Wait</b> reduce by 1 the number of Health Points lost due to <b>Supernal</b>.",
-            "typeId": "5480-0139-15c8-4fe4"
-          }
-        ]
+        "characteristics": [{"name": "Abilities", "$text": "Units with <b>Hell Can Wait</b> reduce theHP lost due to <b>Supernal</b> by 1.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Hellish Larynx",
@@ -1494,7 +1488,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Changes to the model's profile: <br>&nbsp;&nbsp;&bull; Base size changed to <b>100×100mm</b>. <br>&nbsp;&nbsp;&bull; HP <b>set</b> to <b>6</b>. <br>&nbsp;&nbsp;&bull; Number of Tillers and Hellsteeds <b>set</b> to <b>(3)</b>. <br>&nbsp;&nbsp;&bull; Tillers lose <b>Smother (1)</b> and gain <b>Smother (1,2)</b>. <br>&nbsp;&nbsp;&bull; Chassis gains <b>Impact Hits (3D3)</b>. <br>&nbsp;&nbsp;&bull; Single model.",
+            "$text": "Changes to the model's profile: <br>&nbsp;&nbsp;&bull; Base size changed to <b>100×100mm</b>. <br>&nbsp;&nbsp;&bull; HP <b>set</b> to <b>6</b>. <br>&nbsp;&nbsp;&bull; Number of Tillers and Hellsteeds <b>set</b> to <b>(3)</b>. <br>&nbsp;&nbsp;&bull; Tillers lose <b>Smother (1)</b> and gain <b>Smother (1,2)</b>. <br>&nbsp;&nbsp;&bull; Chassis Impact Hits are changed to <b>Impact Hits (3D3)</b>. <br>&nbsp;&nbsp;&bull; Single model.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -1579,7 +1573,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Casting Rolls for Learned Spells made by a model with Daemon in this army using two or three Magic Dice gain a +1 modifier. <br> In games involving one or more Daemon Legions armies, the Active Player gains one additional Magic Dice during their Magic Phase's Siphon the Veil step <i>(i.e. both players gain one additional Magic Dice in their Player Turn)</i>.",
+            "$text": "Casting Rolls for Learned Spells made by friendly models with Daemon using two or three Magic Dice gain a +1 modifier. <br> In games with at least one Daemon Legions army, the Active Player gains one additional Magic Dice during Siphon the Veil (step 2 of the Magic Phase) <i>(i.e. both players gain one additional Magic Dice in their Player Turn)</i>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1618,7 +1612,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the beginning of the Agility Step when the model's Standard Melee Attacks are allocated, select one model part from each enemy model in contact with this model. Add their Attack Value Characteristics, excluding any modifiers, to the Attack Value of the Kuulima's Deceiver. Duration: Round of Combat.",
+            "$text": "At the beginning of the Agility Step when the model's Standard Melee Attacks are allocated, select one model part from each enemy model in contact with this model. Add their Attack Value Characteristics, excluding any modifiers, to the Att of the Kuulima's Deceiver. Duration: Round of Combat.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1633,7 +1627,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Changes to the model's profile: <br>&nbsp;&nbsp;&bull; Base size changed to <b>100×150mm</b>. <br>&nbsp;&nbsp;&bull; HP <b>set</b> to <b>8</b>. <br>&nbsp;&nbsp;&bull; Number of Tillers and Hellsteeds <b>set</b> to <b>(4)</b>. <br>&nbsp;&nbsp;&bull; Tillers lose <b>Smother (1)</b> and gain <b>Smother (1,2,3)</b>. <br>&nbsp;&nbsp;&bull; Chassis gains <b>Impact Hits (4D3)</b>. <br>&nbsp;&nbsp;&bull; Single model.",
+            "$text": "Changes to the model's profile: <br>&nbsp;&nbsp;&bull; Base size changed to <b>100×150mm</b>. <br>&nbsp;&nbsp;&bull; HP <b>set</b> to <b>8</b>. <br>&nbsp;&nbsp;&bull; Number of Tillers and Hellsteeds <b>set</b> to <b>(4)</b>. <br>&nbsp;&nbsp;&bull; Tillers lose <b>Smother (1)</b> and gain <b>Smother (1,2,3)</b>. <br>&nbsp;&nbsp;&bull; Chassis Impact Hits are changed to <b>Impact Hits (4D3)</b>. <br>&nbsp;&nbsp;&bull; Single model.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -1685,7 +1679,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "When casting a spell with type Damage, the model ignores the type Missile and can target units Engaged in Combat and in contact with the Caster's <b>Front Facing</b>.",
+            "$text": "The model's Learned Spells with Type “Damage” or “Missile” <b>may</b> target units Engaged in Combat with it.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1697,7 +1691,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "<b>Afflict (1 Def, 1 Off)</b>", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "<b>Afflict (1 Def, 1 Off)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Mirror Scales",
@@ -1709,7 +1703,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "Each Melee Attack allocated against the model that rolls a '1' to hit is instead allocated to the attacking model's Health Pool, with <b>Automatic Hits</b>.",
+            "$text": "Each Melee Attack allocated against the model that rolls a '1' to hit is instead allocated versus the attacking model's Health Pool, with <b>Automatic Hits</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1724,7 +1718,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "During Pre-game Selections, each unit of Veil Serpents must choose one of the following Manifestations — it gains the chosen Manifestations, with Duration: Permanent: <br> <br/> &bull; Mesmerising Plumage <br/> &bull; Torporous Tendrils <br/> &bull; Venom Sacs",
+            "$text": "During Pre-game Selections, each unit of Veil Serpents must choose one of the following Manifestations — it gains the chosen Manifestation, with Duration: Permanent: <br> <br/> &bull; Mesmerising Plumage <br/> &bull; Torporous Tendrils <br/> &bull; Venom Sacs",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1739,7 +1733,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model's Charge Range rolls towards units containing Height 5 gain <b>Maximised</b>.<br> <b>Impact Hits</b> gain <b>Multiple Wounds (D3, towards Height 5)</b>.",
+            "$text": "The model's Charge Range rolls towards units containing Height 5 gain <b>Maximised</b>. <br> <b>Impact Hits</b> gain <b>Multiple Wounds (D3, versus Height 5)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1754,7 +1748,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "If one or more models with <b>Omniscience</b> have neither Marched nor Charged in this Player Turn, the owner's limit on Excess Magic is increased by 2.",
+            "$text": "If one or more models with <b>Omniscience</b> have neither Marched nor Charged this Player Turn, the owner's limit on Excess Magic is increased by 2.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1811,7 +1805,7 @@
         "typeId": "68f7-9061-a298-f5f8",
         "typeName": "Attack Attribute",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "ea9d-5b65-af01-37be"}],
-        "characteristics": [{"name": "Attack Attribute", "$text": "Melee Attacks towards a model with Height X gain +1 to hit and +1 to wound.", "typeId": "bb68-00a7-8cb1-79ba"}]
+        "characteristics": [{"name": "Attack Attribute", "$text": "Melee Attacks versus a model with Height X gain +1 to hit and +1 to wound.", "typeId": "bb68-00a7-8cb1-79ba"}]
       },
       {
         "name": "Smothering Coils",
@@ -1820,7 +1814,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "<b>Zeal (against Scoring)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "<b>Zeal (versus Scoring)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Sorcerous Antennae",
@@ -1832,7 +1826,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "During the Siphon the Veil step of your Magic Phase, gain one Magic Dice for each unit containing this Manifestation.",
+            "$text": "During your turn's Siphon the Veil (step 2 of the Magic Phase), gain one Magic Dice for each friendly containing Sorcerous Antennae.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1847,7 +1841,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The target suffers one hit with Str 2, AP 0, <b>Area Attack (1×5)</b>, <b>Direct Hit (Str 4, AP 1, Multiple Wounds (2))</b>, and <b>Magical Attacks</b>.<br> The hits from <i>Spear of Infinity</i> gain +1 Str, +1 AP for each successful Casting Roll (regardless whether dispelled or not) for a spell before this spell during the current Magic Phase.",
+            "$text": "The target suffers one hit with Str 2, AP 0, <b>Area Attack (1×5)</b>, <b>Direct Hit (Str 4, AP 1, Multiple Wounds (2))</b>, and <b>Magical Attacks</b>. <br> The hits from <i>Spear of Infinity</i> gain +1 Str and +1 AP for <b>each</b> successful Casting Roll (regardless whether dispelled or not) before this spell during the current Magic Phase.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1862,7 +1856,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model's Height is changed to 5. <br> In addition, its HP are <b>set</b> to 7, its Charge Speed and Mobility are both <b>set</b> to 7\", and it gains <b>Fly</b>, <b>Light Troops</b>, <b>Solitary</b>, <b>Stomp Attack (D6)</b>, and <b>Terror</b>.",
+            "$text": "The model's Height is changed to 5. <br> In addition, its HP are <b>set</b> to 7, its Cha and Mob are both <b>set</b> to 7\", and it gains <b>Fly</b>, <b>Light Troops</b>, <b>Solitary</b>, <b>Stomp Attack (D6)</b>, and <b>Terror</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -1919,7 +1913,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Whenever the model loses a Health Point, it gains +1 Agi. <br> Whenever it <b>Recovers</b> or <b>Raises</b> a Health Point, it suffers -1 Agi",
+            "$text": "Whenever the model loses a HP, it gains +1 Agi. <br> Whenever it <b>Recovers</b> or <b>Raises</b> a HP, it suffers -1 Agi.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1934,7 +1928,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model part gains <b>Grind Attack (X)</b>. <br> After each Round of Combat, X increases by 1 <i>(e.g. <b>Grind Attack (1)</b> becomes <b>Grind Attack (2)</b></i>) <br> When the model is not Engaged in Combat, X is <b>set</b> to 1. <br> When a model part with <b>Tightening Grasp</b> is in the second rank, and not in contact with any enemy model, it can make all its hits from <b>Grind Attack</b> across models directly in front of it in the Front Rank.",
+            "$text": "The model part gains <b>Grind Attack (X)</b>. <br> After each Round of Combat, X increases by 1 <i>(e.g. <b>Grind Attack (1)</b> becomes <b>Grind Attack (2)</b></i>). <br> When the model is not Engaged in Combat, X is <b>set</b> to 1. <br> When a model part with <b>Tightening Grasp</b> is in the second rank, and not in contact with any enemy model, it can make all its hits from <b>Grind Attack</b> across models directly in front of it in the Front Rank.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1973,7 +1967,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "When an enemy Character is removed as a casualty as a result of Melee Attacks from a model part on this model without Construct or Mount, add +3 to the model's side's Combat Score during this Round of Combat.",
+            "$text": "When an enemy Character is removed as a casualty as a result of Melee Attacks from the Character who is mounted on this Throne, add +3 to the latter's side's Combat Score during this Round of Combat.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1985,7 +1979,7 @@
         "typeId": "83b2-3f78-7de5-bc03",
         "typeName": "Abilities",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "9e9b-736e-1741-8c56"}],
-        "characteristics": [{"name": "Abilities", "$text": "<b>Zeal (against Height 3--5)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
+        "characteristics": [{"name": "Abilities", "$text": "<b>Zeal (versus Height 3-5)</b>.", "typeId": "5480-0139-15c8-4fe4"}]
       },
       {
         "name": "Unholy Appetite",
@@ -1997,7 +1991,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "After a Round of Combat in which at least one attack with <b>Unholy Appetite</b> has caused a HP loss, all attacks with <b>Unholy Appetite</b> gain <b>Hatred</b> until the end of the next Player Turn.",
+            "$text": "After a Round of Combat in which at least one attack with <b>Unholy Appetite</b> has caused a HP loss, all models attacks with <b>Unholy Appetite</b> gain <b>Hatred</b> until the end of the next Player Turn.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -2051,7 +2045,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model's Charge Speed and Mobility are both <b>set</b> to 7\", and it gains <b>Fly</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "The model's Cha and Mob are both <b>set</b> to 7\", and it gains <b>Fly</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       }
     ],
     "sharedSelectionEntries": [
@@ -2068,11 +2062,11 @@
         "constraints": [
           {
             "id": "9860-e8f0-3fda-9961",
-            "comment": "Common",
+            "comment": "Uncommon",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Common**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -2080,7 +2074,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 95}],
         "infoLinks": [
           {"name": "Supernal", "id": "bc07-f50a-0e14-7d5b", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "1578-c4f5-9e8a-020f", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -2090,7 +2084,7 @@
         ],
         "modifiers": [
           {
-            "comment": "Common",
+            "comment": "Uncommon",
             "field": "9860-e8f0-3fda-9961",
             "type": "increment",
             "value": 1,
@@ -2105,7 +2099,7 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 1000
+                "value": 1500
               }
             ]
           },
@@ -2296,7 +2290,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
                 "infoLinks": [{"name": "Solitary", "id": "8c9a-f69c-c577-c9e2", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"}]
               },
               {
@@ -2323,7 +2317,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
                 "infoLinks": [{"name": "Battle Standard Bearer", "id": "9f76-2617-e836-805f", "hidden": false, "targetId": "2050-a3ad-7481-b8bb", "type": "profile"}]
               }
             ]
@@ -2382,7 +2376,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}]
               },
               {
                 "name": "Burning Wheel",
@@ -2405,7 +2399,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -2448,7 +2442,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}]
               },
               {
                 "name": "Dark Pulpit",
@@ -2471,7 +2465,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}]
               }
             ],
             "selectionEntries": [
@@ -2916,7 +2910,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                     "infoLinks": [{"name": "Wizard Apprentice", "id": "3201-23d6-8ade-ea1c", "hidden": false, "targetId": "4eab-5bc5-9ea8-1b0c", "type": "profile"}]
                   },
                   {
@@ -2944,7 +2938,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                     "infoLinks": [{"name": "Wizard Adept", "id": "a9cf-8b5a-abaa-782d", "hidden": false, "targetId": "fb1d-b46b-62d7-7427", "type": "profile"}]
                   }
                 ]
@@ -3040,7 +3034,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                     "entryLinks": [
                       {
                         "name": "Divination",
@@ -3209,7 +3203,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                     "entryLinks": [
                       {
                         "name": "Evocation",
@@ -3378,7 +3372,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Thaumaturgy",
@@ -3547,7 +3541,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                     "entryLinks": [
                       {
                         "name": "Witchcraft",
@@ -3715,11 +3709,11 @@
         "constraints": [
           {
             "id": "95ff-04cd-d50e-93d3",
-            "comment": "Uncommon",
+            "comment": "Rare",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -3727,7 +3721,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 340}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 370}],
         "infoLinks": [
           {"name": "Supernal", "id": "541a-029a-f3c8-925b", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "aef1-427f-a64a-c649", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -3740,7 +3734,7 @@
         ],
         "modifiers": [
           {
-            "comment": "Uncommon",
+            "comment": "Rare",
             "field": "95ff-04cd-d50e-93d3",
             "type": "increment",
             "value": 1,
@@ -3755,7 +3749,7 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 1500
+                "value": 2500
               }
             ]
           },
@@ -4532,7 +4526,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 650}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 710}],
         "infoLinks": [
           {"name": "Supernal", "id": "c548-e984-ca18-c4da", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "09f3-d405-8d3f-62fd", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -4813,7 +4807,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
                     "infoLinks": [{"name": "Wizard Adept", "id": "fdf8-6291-a53f-05ef", "hidden": false, "targetId": "fb1d-b46b-62d7-7427", "type": "profile"}]
                   },
                   {
@@ -4837,7 +4831,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 250}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 290}],
                     "infoLinks": [{"name": "Wizard Master", "id": "011d-e781-2a19-7629", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
                   }
                 ]
@@ -4895,7 +4889,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                     "entryLinks": [
                       {
                         "name": "Evocation",
@@ -5062,7 +5056,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Witchcraft",
@@ -5361,7 +5355,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 700}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 720}],
         "infoLinks": [
           {"name": "Supernal", "id": "988a-12e5-fb25-ef7b", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "b855-33fb-9a4f-cf8d", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -5638,7 +5632,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                     "infoLinks": [{"name": "Wizard Master", "id": "a00d-5b7c-3f3f-331e", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
                   }
                 ]
@@ -5696,7 +5690,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Divination",
@@ -5863,7 +5857,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Evocation",
@@ -6030,7 +6024,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Thaumaturgy",
@@ -6329,7 +6323,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 650}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 750}],
         "infoLinks": [
           {"name": "Supernal", "id": "1fce-85f9-0782-8f16", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "a890-e81e-4478-6dc2", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -6625,7 +6619,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
                     "infoLinks": [{"name": "Wizard Adept", "id": "96b1-58c1-c8f8-dae6", "hidden": false, "targetId": "fb1d-b46b-62d7-7427", "type": "profile"}]
                   },
                   {
@@ -6649,7 +6643,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 250}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 290}],
                     "infoLinks": [{"name": "Wizard Master", "id": "0f93-eb05-0e72-01fe", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
                   }
                 ]
@@ -6707,7 +6701,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Divination",
@@ -6874,7 +6868,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Witchcraft",
@@ -7173,7 +7167,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 380}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 415}],
         "infoLinks": [
           {"name": "Supernal", "id": "4e29-145e-b083-c0a1", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "da08-28ee-d3e8-02e0", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -7433,7 +7427,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 115}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 135}]
               }
             ],
             "selectionEntries": [
@@ -7548,7 +7542,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
                     "infoLinks": [{"name": "Wizard Adept", "id": "080f-2857-960e-f304", "hidden": false, "targetId": "fb1d-b46b-62d7-7427", "type": "profile"}]
                   }
                 ]
@@ -7606,7 +7600,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                     "entryLinks": [
                       {
                         "name": "Divination",
@@ -7773,7 +7767,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Thaumaturgy",
@@ -8073,7 +8067,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 580}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 670}],
         "infoLinks": [
           {"name": "Supernal", "id": "c67b-b0c4-ee2a-4ced", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "1764-7331-d5e7-aff6", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -8385,7 +8379,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
                 "infoLinks": [{"name": "Strixian Spirit", "id": "7950-e8dd-9378-2cab", "hidden": false, "targetId": "2645-f0ab-9aca-3341", "type": "profile"}]
               }
             ]
@@ -8451,7 +8445,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
                     "entryLinks": [
                       {
                         "name": "Divination",
@@ -8618,7 +8612,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Evocation",
@@ -8785,7 +8779,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Thaumaturgy",
@@ -8952,7 +8946,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Witchcraft",
@@ -9292,7 +9286,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 600}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 670}],
         "infoLinks": [
           {"name": "Fly", "id": "2589-da9e-747e-77f8", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
           {"name": "Supernal", "id": "34c6-481f-4856-d629", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
@@ -9668,7 +9662,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                     "infoLinks": [{"name": "Wizard Apprentice", "id": "ccae-e2e9-5182-4027", "hidden": false, "targetId": "4eab-5bc5-9ea8-1b0c", "type": "profile"}]
                   },
                   {
@@ -9696,7 +9690,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                     "infoLinks": [{"name": "Wizard Adept", "id": "002e-459e-14f3-ea0d", "hidden": false, "targetId": "fb1d-b46b-62d7-7427", "type": "profile"}]
                   }
                 ]
@@ -9792,7 +9786,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "entryLinks": [
                       {
                         "name": "Evocation",
@@ -9961,7 +9955,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Thaumaturgy",
@@ -11045,7 +11039,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -11088,7 +11082,7 @@
           {
             "field": "ea90-6996-33df-993c",
             "type": "increment",
-            "value": 20,
+            "value": 10,
             "conditions": [
               {
                 "childId": "f289-3c09-0afe-0648",
@@ -11106,7 +11100,7 @@
           {
             "field": "ea90-6996-33df-993c",
             "type": "increment",
-            "value": 40,
+            "value": 45,
             "conditions": [
               {
                 "childId": "de66-b5de-bad0-f608",
@@ -11190,7 +11184,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 12}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
             "infoLinks": [
               {"name": "Supernal", "id": "3342-482b-433f-fcc6", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "6fdf-fd7c-02c7-5977", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -11684,7 +11678,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -11775,7 +11769,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 18}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 22}],
             "infoLinks": [
               {"name": "Supernal", "id": "b9dc-1930-b556-a1f1", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "d019-04b2-bb00-95f7", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -12120,7 +12114,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -12211,7 +12205,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 21}],
             "infoLinks": [
               {"name": "Supernal", "id": "c63f-309a-15b5-78ad", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "41a7-426d-376e-68e0", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -12579,7 +12573,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 21}],
             "infoLinks": [
               {"name": "Supernal", "id": "508d-3d9c-f92f-709b", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "a0fd-29ed-f79c-c635", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -12872,7 +12866,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -12915,7 +12909,7 @@
           {
             "field": "ea90-6996-33df-993c",
             "type": "increment",
-            "value": 30,
+            "value": 35,
             "conditions": [
               {
                 "childId": "0b8c-f382-2426-b5e6",
@@ -12981,7 +12975,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 28}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 3}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 37}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 3}],
             "infoLinks": [
               {"name": "Light Troops", "id": "c609-4bc0-6d8b-8e76", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Skirmisher", "id": "a1a2-b584-400a-cc88", "hidden": false, "targetId": "e6d7-6601-01c8-5b11", "type": "profile"},
@@ -13089,7 +13083,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 6}],
                     "infoLinks": [{"name": "Scout", "id": "5827-ae3d-fa88-0481", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"}]
                   }
                 ]
@@ -13241,7 +13235,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
                 "infoLinks": [{"name": "Wizard Conclave", "id": "6c60-563f-8c70-cece", "hidden": false, "targetId": "7ab0-d61d-ca5e-19b8", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
@@ -13489,7 +13483,7 @@
                 "value": 15
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 18}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 21}],
             "infoLinks": [
               {"name": "Horror", "id": "8bf9-1c4c-ae29-f84d", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
               {"name": "Supernal", "id": "4ad1-d925-d44f-f4e8", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
@@ -13943,7 +13937,7 @@
                 "value": 3
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 180}],
             "infoLinks": [
               {"name": "Swiftstride", "id": "bbde-d051-f9c3-b6d5", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
               {"name": "Supernal", "id": "4018-f56a-b5a3-3141", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
@@ -14403,7 +14397,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
                 "infoLinks": [{"name": "Horde Thresher", "id": "4fd4-072c-62a3-ed18", "hidden": false, "targetId": "c0c1-5a27-c595-a911", "type": "profile"}]
               },
               {
@@ -14426,7 +14420,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 190}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 240}],
                 "infoLinks": [{"name": "Legion Thresher", "id": "5bf8-b3f5-9c49-8fb4", "hidden": false, "targetId": "9289-8aa9-8643-444d", "type": "profile"}]
               }
             ]
@@ -14515,7 +14509,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 210}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 245}],
         "infoLinks": [
           {"name": "Swiftstride", "id": "9e6a-ac14-8b44-4f33", "hidden": false, "targetId": "1ab5-0ba0-b596-ace7", "type": "profile"},
           {"name": "Supernal", "id": "58f1-18cd-b028-2237", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
@@ -14989,11 +14983,11 @@
         "constraints": [
           {
             "id": "eed5-b764-b5bb-a4f3",
-            "comment": "Common",
+            "comment": "Uncommon",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Common**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
@@ -15001,10 +14995,10 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 105}],
         "modifiers": [
           {
-            "comment": "Common",
+            "comment": "Uncommon",
             "field": "eed5-b764-b5bb-a4f3",
             "type": "increment",
             "value": 1,
@@ -15019,7 +15013,7 @@
                 "roundUp": true,
                 "scope": "roster",
                 "shared": true,
-                "value": 1000
+                "value": 1500
               }
             ]
           },
@@ -15092,7 +15086,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
             "infoLinks": [
               {
                 "name": "Ambush",
@@ -15441,7 +15435,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -20}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -15514,7 +15508,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 105}],
             "infoLinks": [
               {"name": "Supernal", "id": "98a9-ec5a-31f4-9cdb", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "63ec-3475-b748-d79e", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -15813,7 +15807,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -60}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -80}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -15922,7 +15916,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
             "infoLinks": [
               {"name": "Supernal", "id": "59f1-a4fe-ae2e-10d7", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "1942-6d0c-699c-d078", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -16341,7 +16335,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -16432,7 +16426,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 18}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 22}],
             "infoLinks": [
               {"name": "Supernal", "id": "970e-1edc-aca5-76c5", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "7ebe-9eb7-2545-876b", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -16901,7 +16895,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 330}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 430}],
         "infoLinks": [
           {"name": "Solitary", "id": "39b1-aa81-61e0-337c", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
           {"name": "Supernal", "id": "270c-a158-a402-4c7d", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
@@ -17380,7 +17374,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 240}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 5}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 345}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 5}],
         "infoLinks": [
           {"name": "Supernal", "id": "a1bc-cec1-cb25-3f7b", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
           {"name": "Fearless", "id": "85c3-62a0-aba6-466a", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -17658,7 +17652,7 @@
                     "value": 0
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 105}],
                 "infoLinks": [{"name": "Engine of Damnation", "id": "71a1-3f98-32b2-ea6a", "hidden": false, "targetId": "6e9a-fcc4-e877-6166", "type": "profile"}],
                 "modifiers": [
                   {
@@ -18302,7 +18296,7 @@
                 "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 125}],
             "infoLinks": [
               {"name": "Supernal", "id": "c64e-5661-9b0b-3981", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "f9fc-20bf-99a6-bf44", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -18852,7 +18846,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 130}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -18943,7 +18937,7 @@
                 "value": 15
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 9}],
             "infoLinks": [
               {"name": "Supernal", "id": "5f31-6d93-66a0-0208", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "0ff3-760f-138e-5038", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -19215,7 +19209,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 135}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -19288,7 +19282,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
             "infoLinks": [
               {"name": "Supernal", "id": "763d-0b8f-b912-e565", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "f641-0ca8-bf6d-493f", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -19398,7 +19392,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}],
                 "infoLinks": [{"name": "Wizard Conclave", "id": "2c8b-ad2d-9be0-07d4", "hidden": false, "targetId": "7ab0-d61d-ca5e-19b8", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
@@ -19555,7 +19549,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -19646,7 +19640,7 @@
                 "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 105}],
             "infoLinks": [
               {"name": "Supernal", "id": "c4d5-b666-1abe-38c4", "hidden": false, "targetId": "ad50-5d09-0885-b709", "type": "profile"},
               {"name": "Fearless", "id": "41c1-1d51-21bc-68d3", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
@@ -20668,7 +20662,7 @@
             "characteristics": [
               {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
-              {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
+              {"name": "Res", "$text": "C", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "C", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}

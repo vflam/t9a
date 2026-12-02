@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 374,
+    "revision": 375,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -550,7 +550,7 @@
         "characteristics": [
           {
             "name": "Banner Enchant",
-            "$text": "Start of Vanguard Units <i>(Battle Setup, 3.F)</i>, the owner may remove the bearer's unit from the Battlefield and redeploy it in a new formation following the usual restrictions.<br> Attached models remain Attached.",
+            "$text": "If the owner has the first Player Turn: At the start of the Vanguard Units step (3.F of Battle Preparations), the owner <b>may</b> remove the bearer's unit from the Battlefield and redeploy it in a new formation following the usual restrictions. <br> Assigned models remain Assigned. Otherwise the unit gains <b>Vanguard (3\" Mob)</b>. <br> <i>Attachable Models cannot leave a unit as part of that Vanguard Move.</i>",
             "typeId": "230e-af1c-f984-b6df"
           }
         ]
@@ -580,7 +580,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The attack gains +1 to hit and <b>always</b> wounds on at least 4+ when allocated towards a Health Pool entirely with Height 4-5.",
+            "$text": "The attack gains +1 to hit and <b>always</b> wounds on at least 4+ when allocated versus a Health Pool entirely with Height 4-5.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -637,7 +637,13 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "defensive", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model gains <b>Hard Target (1)</b>, <b>Light Troops</b>, and <b>Skirmisher</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [
+          {
+            "name": "Rule",
+            "$text": "The model gains <b>Hard Target (1)</b>, <b>Impaling Roots (3+)</b>, <b>Light Troops</b>, and <b>Skirmisher</b>.",
+            "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ]
       },
       {
         "name": "Dance of Bedevilments",
@@ -666,7 +672,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "During Combat Choices, a unit entirely with <b>Dances of Cenyrn</b> must choose one of the following Dances. Model parts with Elf in the unit gain the associated effects, with Duration: Round of Combat. <br>&nbsp;&nbsp;&bull; <i>Dance of Bedevilments:</i> <b>Afflict (−1 Dis)</b>, and enemy units in contact cannot claim Combat Score bonus from their Proper Ranks. <br>&nbsp;&nbsp;&bull; <i>Dance of Biting Wind:</i> +1 AP and <b>Lethal Strike</b> <br>&nbsp;&nbsp;&bull; <i>Dance of the Parting Mists:</i> −1 Str, −1 AP, and <b>Aegis (3+)</b> <br>&nbsp;&nbsp;&bull; <i>Dance of Whirling Blades:</i> +1 Att <br> The unit cannot choose a specific Dance again until after one or both of the following has happened: <br>&nbsp;&nbsp;&bull; The unit is not Engaged in Combat. <br>&nbsp;&nbsp;&bull; The unit has chosen a different Dance.",
+            "$text": "During Combat Choices, a unit entirely with <b>Dances of Cenyrn</b> <b>must</b> select one of the following Dances. Model parts with Elf in the unit gain the associated effects, with Duration: Round of Combat. <br>&nbsp;&nbsp;&bull; <i>Dance of Bedevilments:</i> <b>Afflict (−1 Dis)</b>, and enemy units in contact cannot claim Combat Score bonus from their Proper Ranks <br>&nbsp;&nbsp;&bull; <i>Dance of Biting Wind:</i> +1 AP and <b>Lethal Strike</b> <br>&nbsp;&nbsp;&bull; <i>Dance of the Parting Mists:</i> −1 Str, −1 AP, and <b>Aegis (3+)</b> <br>&nbsp;&nbsp;&bull; <i>Dance of Whirling Blades:</i> +1 Att <br> The unit cannot choose a specific Dance again until after one or both of the following has happened: <br>&nbsp;&nbsp;&bull; The unit is not Engaged in Combat. <br>&nbsp;&nbsp;&bull; The unit has chosen a different Dance.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -681,7 +687,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "For Shooting Attacks allocated against a Health Pool with <b>Elven Cloak</b> a to-hit roll of '1', '2', or '3' is always considered a miss, instead of the usual '1'.",
+            "$text": "Shooting Attacks allocated against a Health Pool with <b>Elven Cloak</b> always count as being at Long Range. <br> <i>Note: Accurate still ignores the Long Range penalty.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -696,7 +702,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model part gains <b>Impaling Roots</b> <i>(if it did not already have it)</i>.<br> In addition, the model gains the following model rule, with Duration: Round of Combat. During Combat Choices, select a single enemy Character model in contact with the wielder: Melee Attacks from the selected model must reroll successful to-hit rolls against the wielder.",
+            "$text": "The bearer can cast <i>Entwining Roots</i> (Druidism) as a Bound Spell (4+). <br> In addition, during Combat Choices, select a single enemy Character model in contact with the wielder: Melee Attacks from the selected model must re-roll successful to-hit rolls against the wielder, with Duration: Round of Combat.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -711,7 +717,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "If a unit entierly with Forest Dweller is within 3\" of a Forest, it benefits from <b>Stubborn</b>. In addition, if the unit already contains <b>Stubborn</b>, the unit is considered <b>Steady</b> when rolling Break Tests.",
+            "$text": "If a unit entirely with Forest Dweller is within 3\" of a Forest, it benefits from <b>Stubborn</b>. In addition, if the unit already contains <b>Stubborn</b>, the unit can never take a Break Test with more than a -1 modifier.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -726,7 +732,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Place a Forest* underneath the target until the last model in the unit is removed as a casualty. This Forest always extends up to the edges of the target's Unit Boundary (even if the unit moves or changes formation). Whenever the target is within 3\" of another Forest or an another unit entirely with Sylvan Spirit, it must reroll to-hit and to-wound rolls of '1' with its Melee Attacks.<br> <i>* You may place a marker next to the unit instead</i>",
+            "$text": "Place a Forest* underneath the target until the last model in the unit is removed as a casualty. This Forest always extends up to the edges of the target's Unit Boundary (even if the unit moves or changes formation). Whenever the target is within 3\" of another Forest or another unit entirely with Sylvan Spirit, it must re-roll to-hit and to-wound rolls of '1' with its Melee Attacks. <br> <i>* You <b>may</b> place a marker next to the unit instead</i>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -741,7 +747,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Vanguard</b>. <br> Moreover, the model, as well as any Elf Rank-and-File model part in its unit, benefits from <b>First Strike (Hatred)</b>.",
+            "$text": "The model gains <b>Vanguard</b>. <br> The model, and all Rank-and-File model parts with Elf in its unit, benefits from <b>First Strike (Hatred)</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -756,7 +762,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "The attack's AP is <b>set</b> to at least 3. This can only be used with a Sylvan Bow.<br><i>Note: the Standard Melee Attacks of a Pathfinder Character with Spirit of the Whirlwind and Paired Weapons have Armour Penetration 3 (<b>Forest's Thorns</b> does not increase it to Armour Penetration 5).</i>",
+            "$text": "The attack's AP is <b>set</b> to at least 3. This can only be used with a Sylvan Bow.<br><i>Note: the Standard Melee Attacks of a Pathfinder Character with Spirit of the Whirlwind and Paired Weapons have AP 3 (<b>Forest's Thorns</b> does not increase it to AP 5).</i>",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -801,7 +807,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "If the target is within 3\" of a Forest, use the Strength and Armour Penetration values in brackets.",
+            "$text": "If the target is within 3\" of a Forest, use the Str and AP values in brackets. <br> If the Shooter is Height 5, it gains an additional 1D6 shots.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -816,7 +822,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "One use only. Duration: One Phase.<br>Can be activated during the Charge Phase or during the Shooting Phase.<br>This is a Shooting Weapon with the following profile: [noitemsep,wide=0pt, leftmargin=+ 2] <br>&nbsp;&nbsp;&bull; Aim 2+, Range 30\", Shots 3D6, Str 4, AP 1, <b>Magical Attacks</b> and <b>Quick to Fire</b>. <i>Hail Shot</i> cannot benefit from <b>Forest's Thorns</b>.",
+            "$text": "One use only. Duration: End of Phase. <br> <b>May</b> be activated during the Charge Phase or during the Shooting Phase. <br> This is a Shooting Weapon with the following profile: [noitemsep,wide=0pt, leftmargin=+ 2] <br>&nbsp;&nbsp;&bull; Aim 2+, Range 30\", Shots 3D6, Str 4, AP 1, <b>Magical Attacks</b> and <b>Quick to Fire</b>. <i>Hail Shot</i> cannot benefit from <b>Forest's Thorns</b>.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -831,7 +837,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "The model gains <b>Feigned Flight</b>, <b>Hit and Run</b>, <b>Light Troops</b>, <b>Vanguard</b>, and the Heath Rider model part gains a Light Lance and a Sylvan Bow (3+).",
+            "$text": "The model gains <b>Feigned Flight</b>, <b>Hit and Run</b>, <b>Light Troops</b>, <b>Rally and Shoot</b>, <b>Vanguard</b>, and the Heath Rider model part gains a Light Lance and a Sylvan Bow (3+).",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -864,7 +870,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "One use only. May be activated when a friendly unit within 8\" fails a Charge Range roll: the Charge Range roll is rerolled.",
+            "$text": "One use only. Duration: End of Turn. <br> <b>May</b> be activated at the beginning of any phase : friendly units within 6\" <b>may</b> re-roll failed Charge Range rolls. In addition, when this item is activated, model parts with Beast and Mount within 6\" gain <b>First Strike (Hatred)</b>, <b>Frenzy</b>, and <b>Fury</b>.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -879,7 +885,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "+1 Str and +1 AP. <br>If the wielder causes any HP loss with this weapon, the wielder and all Rank-and-File models in its unit gain <b>Distracting</b>, with Duration: Round of Combat",
+            "$text": "+1 Str and +1 AP. <br> If the wielder causes any HP loss with this weapon, the wielder and all Rank-and-File models in its unit gain <b>Distracting</b>, with Duration: Round of Combat",
             "typeId": "0817-5783-f763-200f"
           }
         ],
@@ -916,12 +922,12 @@
         "characteristics": [
           {"name": "Aim", "$text": "3+", "typeId": "ac5e-bed6-2a99-99d3"},
           {"name": "Range", "$text": "12\"", "typeId": "62d1-7a86-4af8-4171"},
-          {"name": "Shots", "$text": "D6+1", "typeId": "1de3-fb36-4d10-cc37"},
+          {"name": "Shots", "$text": "1", "typeId": "1de3-fb36-4d10-cc37"},
           {"name": "Str", "$text": "4[5]", "typeId": "5d01-af22-06d7-f739"},
           {"name": "AP", "$text": "1[2]", "typeId": "bc90-9052-4ad9-d5f7"},
           {
             "name": "Attack Attributes",
-            "$text": "Gnarled and Knotted, March and Shoot, Quick to Fire, ignores to-hit modifiers from Cover.<br><table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Impaling Roots</td><td>3</td><td>12\"</td><td>D6+1</td><td>4 <br></td><td>1 <br></td><td> <b>Gnarled and Knotted</b>, March and Shoot, Quick to Fire, ignores to-hit modifiers from Cover.</td></tr></table><br> <br> <b>Gnarled and Knotted</b><br>If the target is within 3\" of a Forest, use the Strength and Armour Penetration values in brackets.",
+            "$text": "Gnarled and Knotted, March and Shoot, Quick to Fire, ignores to-hit modifiers from Cover<br><table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Impaling Roots</td><td>3</td><td>12\"</td><td>1</td><td>4 <br> [5]</td><td>1 <br> [2]</td><td> <b>Gnarled and Knotted</b>, March and Shoot, Quick to Fire, ignores to-hit modifiers from Cover.</td></tr></table><br> <br> <b>Gnarled and Knotted</b> <br> If the target is within 3\" of a Forest, use the Str and AP values in brackets. <br> If the Shooter is Height 5, it gains an additional 1D6 shots.",
             "typeId": "b775-3a93-d8ad-0967"
           }
         ]
@@ -933,7 +939,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "The model gains <b>Tree Singing</b>, and <b>Elven Cloak</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "The model gains <b>Elven Cloak</b> and <b>Tree Singing</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Mist Walker's Mirror",
@@ -945,7 +951,7 @@
         "characteristics": [
           {
             "name": "Artefact",
-            "$text": "One use only. May be activated at the end of any friendly Movement Phase if the bearer's unit is Unengaged, consists entirely of Height 1 models, and is fully inside a Forest that is not in contact with any enemy model: [noitemsep,wide=0pt, leftmargin=+ 2] <br>&nbsp;&nbsp;&bull; Remove the bearer's unit from the Battlefield. <br>&nbsp;&nbsp;&bull; Immediately place it back using <b>Ambush (centre of Forest)</b>. If the unit cannot be placed, it is removed as a casualty where it was removed.",
+            "$text": "One use only. <b>May</b> be activated at the end of any friendly Movement Phase if the bearer's unit is Unengaged, consists entirely of Height 1 models, and is fully inside a Forest that is not in contact with any enemy model: [noitemsep,wide=0pt, leftmargin=+ 2] <br>&nbsp;&nbsp;&bull; Remove the bearer's unit from the Battlefield. <br>&nbsp;&nbsp;&bull; Immediately place it back using <b>Ambush (centre of Forest)</b>. If the unit cannot be placed, it is removed as a casualty where it was removed.",
             "typeId": "d5ea-130f-c160-2568"
           }
         ]
@@ -990,7 +996,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Forest's Thorns</b>, <b>Scout</b>, <b>Stand and Shoot</b>, and <b>Vanguard</b>.<br>A Sylvan Bow wielded by the model has its number of Shots <b>set</b> to 3 if the wielder is a Chieftain with <b>Captain</b>, to 5 otherwise.",
+            "$text": "The model gains <b>Forest's Thorns</b>, <b>Scout</b>, <b>Stand and Shoot</b>, and <b>Vanguard</b>. <br> A Sylvan Bow wielded by the model has its number of Shots <b>set</b> to the model's base Att value. <br> In addition, while joined to a unit of Pathfinders, the model gains <b>Tree Traps</b>. <br> <br> <b>Tree Traps</b>: At the start of your opponent's Charge Phase, if a non-Shaken unit containing <b>Tree Traps</b> is in contact with a Forest, that Forest increases its Dangerous Terrain value to <b>Dangerous Terrain (5+)</b>. <br> If multiple Forests are in contact with the same unit containing <b>Tree Traps</b>, the owner of that unit must select which Forest is affected.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1006,8 +1012,8 @@
           {"name": "Aim", "$text": "3+", "typeId": "ac5e-bed6-2a99-99d3"},
           {"name": "Range", "$text": "12\"", "typeId": "62d1-7a86-4af8-4171"},
           {"name": "Shots", "$text": "1", "typeId": "1de3-fb36-4d10-cc37"},
-          {"name": "Str", "$text": "3", "typeId": "5d01-af22-06d7-f739"},
-          {"name": "AP", "$text": "1", "typeId": "bc90-9052-4ad9-d5f7"},
+          {"name": "Str", "$text": "User", "typeId": "5d01-af22-06d7-f739"},
+          {"name": "AP", "$text": "User", "typeId": "bc90-9052-4ad9-d5f7"},
           {"name": "Attack Attributes", "$text": "Poison Attacks, Quick to Fire, Stand and Shoot", "typeId": "b775-3a93-d8ad-0967"}
         ]
       },
@@ -1030,7 +1036,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: Permanent. <br>May be activated at the end of any friendly Movement Phase, if the bearer is Unengaged: place a Forest, in contact with the bearer and at least 1\" away from enemy units and other Terrain Features. <br>This Forest has the dimensions of a 10\"×6\" rectangle. It follows the normal Forest rules, except it is <b>Dangerous Terrain (6+)</b> instead of any other instance of Dangerous Terrain.",
+            "$text": "One use only. Duration: Permanent – Lingering. <br> <b>May</b> be activated at the end of any friendly Movement Phase, if the bearer is Unengaged: place a Forest in contact with the bearer, not in contact with any other Terrain Feature, and at least 1\" away from any enemy unit. <br> This Forest has the dimensions of a 10\"×6\" rectangle. It follows the normal Forest rules.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -1097,7 +1103,7 @@
         "characteristics": [
           {
             "name": "Armour Enchant",
-            "$text": "+1 HP, <b>Aegis (5+)</b>, <b>Fearless</b>, <b>Tree Singing</b>, and <b>Weakness (Flaming Attacks)</b>. <br>The Armour value is <b>set</b> to 3+ and can <b>never</b> be improved beyond this.",
+            "$text": "+1 HP, <b>Aegis (5+)</b>, <b>Fearless</b>, <b>Tree Singing</b>, and <b>Weakness (Flaming Attacks)</b>. <br> The Arm value is <b>set</b> to 3+ and can <b>never</b> be improved beyond this.",
             "typeId": "ddfb-d964-d4d4-ca48"
           }
         ],
@@ -1144,7 +1150,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: One Phase. <br>May be activated when the bearer's unit Declares a Charge: the target of the Charge can only declare <b>Hold!</b> as its Charge Reaction, unless it is <b>Shaken</b>. <br> The enemy unit may still declare Charge Reactions as normal if charged by other units.",
+            "$text": "<b>May</b> be activated when the bearer or bearers's unit Declares a Charge: unless <b>Shaken</b>, the target unit can only declare <b>Hold!</b> as its Charge Reaction against the bearer's unit. <br> Moreover, if the Charge is successful, the target unit cannot use <b>Stand and Shoot</b>.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -1159,7 +1165,7 @@
         "characteristics": [
           {
             "name": "Weapon Enchant",
-            "$text": "When attacking with this weapon, before rolling to hit, choose one model with <b>Channel</b> in the target unit. <br>The chosen model replaces its rule <b>Channel (X)</b> with <b>Channel (X–1)</b>. Duration: One Turn.",
+            "$text": "Before rolling to hit with this weapon, choose a model with <b>Channel (X)</b> in the target unit: its <b>Channel (X)</b> is replaced with <b>Channel (X−1)</b>, and it suffers −1 to Casting Rolls, with Duration: One Turn.",
             "typeId": "0817-5783-f763-200f"
           }
         ]
@@ -1293,7 +1299,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "During Pre-game Selections, you may place a single Forest on the Battlefield, so that it is not inside either Deployment Zone and not in contact with any other Terrain Feature. This Forest has the dimensions of a 10\"×6\" rectangle. In addition to the normal Forest rules, it is <b>Dangerous Terrain (6+)</b> instead of any other instance of Dangerous Terrain, and can never be chosen for Primary or Secondary Objectives.",
+            "$text": "During Pre-game Selections, you <b>may</b> place a single Forest on the Battlefield, so that it is not inside either Deployment Zone and not in contact with any other Terrain Feature. This Forest has the dimensions of a 10\"×6\" rectangle. In addition, it can never be chosen for Primary or Secondary Objectives.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1323,7 +1329,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Once in your Magic Phase, immediately after Excess Magic, a single model with <b>Tree Singing</b> can move a Forest following the steps below. The owner <b>may</b> discard a Magic Dice to increase the range to the distances written in square brackets [X\"]. <br>&nbsp;&nbsp;&bull; Choose a Forest not in contact with any unit and within 8\" [24\"] of a friendly model with <b>Tree Singing</b>. <br>&nbsp;&nbsp;&bull; Move this Forest in a straight line up to 4\" [12\"], or until just before moving into contact with any unit or Terrain Feature.",
+            "$text": "Once per friendly Movement Phase, a single model with <b>Tree Singing</b> <b>may</b> select a single Forest on the battlefield to gain <b>Dangerous Terrain (6+)</b> with Duration: One Turn – Lingering. <br> If the selected Forest is not in contact with any unit, it <b>may</b> be moved in a straight line up to X\", where X is twice the number of friendly models with <b>Tree Singing</b> on the Battlefield. <br> During this move, the Forest cannot move into contact (but can be within 1\") of any unit or other Terrain Feature. It <b>must</b> end its movement at least 1\" away from any unit and any other Terrain Feature.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1338,7 +1344,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model <b>Recovers</b> 1 HP the first time each Magic Phase that it successfully casts a Learned Spell targetting a friendly unit. <br> It cannot <b>Recover</b> more than 1 HP in total per Magic Phase from this spell or <i>Fountain of Youth</i> (Druidism).",
+            "$text": "The model <b>Recovers</b> 1 HP the first time each Magic Phase that it successfully casts a Learned Spell targeting a friendly unit. <br> It cannot <b>Recover</b> more than 1 HP in total per Magic Phase from this spell or <i>Fountain of Youth</i> (Druidism).",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1353,7 +1359,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "The model gains <b>Fearless</b>, <b>Frenzy</b>, <b>Light Troops</b>, and <b>Unruly</b>. <br>In addition, the model part gains <b>Devastating Charge (+1 Att)</b>, <b>Fury</b>, and <b>Lethal Strike</b>.",
+            "$text": "The model gains <b>Fearless</b>, <b>Frenzy</b>, <b>Light Troops</b>, and <b>Unruly</b>. <br> In addition, the model part gains <b>Devastating Charge (+1 Att)</b>, <b>Fury</b>, and <b>Lethal Strike</b>.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -1385,7 +1391,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 190}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 220}],
         "entryLinks": [
           {
             "name": "Kindred",
@@ -1707,7 +1713,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 400}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 420}]
               }
             ],
             "selectionEntries": [
@@ -2420,7 +2426,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
         "entryLinks": [
           {
             "name": "Kindred",
@@ -2658,7 +2664,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "infoLinks": [{"name": "General", "id": "0c83-ba46-2215-3248", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"}]
               },
               {
@@ -2682,7 +2688,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 35}],
                 "infoLinks": [{"name": "Solitary", "id": "7d11-8869-8566-4582", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"}]
               },
               {
@@ -2710,7 +2716,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
                 "infoLinks": [{"name": "Battle Standard Bearer", "id": "37f2-0bf9-c996-2cc6", "hidden": false, "targetId": "2050-a3ad-7481-b8bb", "type": "profile"}]
               }
             ]
@@ -2846,7 +2852,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 90}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -3634,7 +3640,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 270}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 300}],
         "infoLinks": [
           {
             "name": "Strider",
@@ -3877,7 +3883,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}]
               },
               {
                 "name": "Forest Eagle",
@@ -3923,7 +3929,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}]
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}]
               },
               {
                 "name": "Forest Dragon",
@@ -3946,7 +3952,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 340}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 350}],
                 "modifiers": [
                   {
                     "field": "hidden",
@@ -4073,7 +4079,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                 "infoLinks": [{"name": "Wizard Master", "id": "0d69-2923-84ae-f9c3", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
               }
             ]
@@ -4131,7 +4137,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "entryLinks": [
                   {
                     "name": "Cosmology",
@@ -4298,7 +4304,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "entryLinks": [
                   {
                     "name": "Druidism",
@@ -4465,7 +4471,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "entryLinks": [
                   {
                     "name": "Shamanism",
@@ -5024,7 +5030,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 540}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 560}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1}],
         "entryLinks": [
           {
             "name": "Aspect of Nature",
@@ -5170,7 +5176,7 @@
               {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "4", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "7", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "Aegis (5+), Weakness (Flaming Attacks)", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -5182,7 +5188,7 @@
             "typeId": "462e-145c-42af-7edc",
             "typeName": "Offensive",
             "characteristics": [
-              {"name": "Att", "$text": "3", "typeId": "7e95-b3fb-a6d6-4cd9"},
+              {"name": "Att", "$text": "4", "typeId": "7e95-b3fb-a6d6-4cd9"},
               {"name": "Off", "$text": "4", "typeId": "a8e8-7a43-565f-29b5"},
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
@@ -5377,7 +5383,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                         "infoLinks": [{"name": "Wizard Master", "id": "44f1-916c-31ff-5659", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"}]
                       }
                     ]
@@ -5435,7 +5441,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                         "entryLinks": [
                           {
                             "name": "Divination",
@@ -5602,7 +5608,7 @@
                             "value": 1
                           }
                         ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                         "entryLinks": [
                           {
                             "name": "Druidism",
@@ -5840,7 +5846,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 480}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 2}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 540}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 2}],
         "entryLinks": [
           {
             "name": "Aspect of Nature",
@@ -5986,7 +5992,7 @@
               {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "6", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "7", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "Aegis (5+), Weakness (Flaming Attacks)", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -6155,7 +6161,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 65}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
         "entryLinks": [
           {
             "name": "Aspect of Nature",
@@ -6420,7 +6426,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
                 "infoLinks": [{"name": "General", "id": "743f-adb9-ad19-30d5", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"}]
               }
             ]
@@ -6535,7 +6541,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                     "infoLinks": [{"name": "Wizard Apprentice", "id": "20b8-7063-4467-60a6", "hidden": false, "targetId": "4eab-5bc5-9ea8-1b0c", "type": "profile"}]
                   },
                   {
@@ -6563,7 +6569,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 170}],
                     "infoLinks": [{"name": "Wizard Adept", "id": "6eb5-6788-55eb-9e63", "hidden": false, "targetId": "fb1d-b46b-62d7-7427", "type": "profile"}]
                   }
                 ]
@@ -6659,7 +6665,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Divination",
@@ -6828,7 +6834,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 99}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                     "entryLinks": [
                       {
                         "name": "Druidism",
@@ -7008,7 +7014,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 200}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 240}],
         "entryLinks": [
           {
             "name": "Aspect of Nature",
@@ -7257,7 +7263,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
                 "infoLinks": [{"name": "Battle Standard Bearer", "id": "5ceb-7679-e772-f80b", "hidden": false, "targetId": "2050-a3ad-7481-b8bb", "type": "profile"}]
               }
             ]
@@ -7881,7 +7887,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -7954,7 +7960,7 @@
                 "value": 35
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 12}],
             "infoLinks": [
               {
                 "name": "Strider",
@@ -8177,7 +8183,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 80}],
         "modifiers": [
           {
             "comment": "Regular",
@@ -8250,7 +8256,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 1}],
             "infoLinks": [
               {
                 "name": "Strider",
@@ -8439,7 +8445,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 70}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -8766,7 +8772,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 1}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 1}],
                     "infoLinks": [{"name": "Heath Hunters", "id": "f952-e497-dd00-83b5", "hidden": false, "targetId": "5bdb-97f5-3254-f33a", "type": "profile"}],
                     "modifiers": [
                       {
@@ -9103,7 +9109,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
         "modifiers": [
           {
             "comment": "Common",
@@ -9176,7 +9182,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 14}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
             "infoLinks": [
               {"name": "Fearless", "id": "0409-b11b-104b-8c99", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Forest Dweller", "id": "ab72-418b-328d-53e0", "hidden": false, "targetId": "5f58-8f6b-cf74-94f0", "type": "profile"},
@@ -9434,7 +9440,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
         "modifiers": [
           {
             "comment": "Common",
@@ -9507,7 +9513,7 @@
                 "value": 25
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 17}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
             "infoLinks": [
               {"name": "Disciplined", "id": "ced2-f95d-1bb7-8e7d", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
               {
@@ -9728,7 +9734,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -90}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -110}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -9801,7 +9807,7 @@
                 "value": 6
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 95}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
             "infoLinks": [
               {
                 "name": "Bodyguard",
@@ -9998,7 +10004,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 105}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -10071,7 +10077,7 @@
                 "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
             "infoLinks": [
               {"name": "Fly", "id": "00ea-1310-ca37-3cdb", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
               {"name": "Light Troops", "id": "c64e-bffc-5a1c-e0fe", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -10180,7 +10186,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 52}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 56}],
         "modifiers": [
           {
             "comment": "Uncommon",
@@ -10253,7 +10259,7 @@
                 "value": 15
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 19}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 22}],
             "infoLinks": [
               {"name": "Fearless", "id": "fce9-15dc-66e4-406e", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
               {"name": "Light Troops", "id": "cede-e732-fd17-993e", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -10575,7 +10581,7 @@
               {"name": "HP", "$text": "5", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "7", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "3", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "Aegis (5+), Weakness (Flaming Attacks)", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -10709,7 +10715,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 38}],
             "infoLinks": [
               {"name": "Frenzy", "id": "e0da-13bb-526d-bddb", "hidden": false, "targetId": "3b14-58e5-3c19-fac2", "type": "profile"},
               {"name": "Light Troops", "id": "2fea-7112-f338-3878", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -10920,7 +10926,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 4}],
                     "infoLinks": [{"name": "Shield", "id": "c11c-f9d3-8fe2-b796", "hidden": false, "targetId": "cfbb-118b-629b-24b9", "type": "profile"}]
                   }
                 ]
@@ -11000,7 +11006,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 7}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
                     "infoLinks": [{"name": "Lance", "id": "1fde-2fa4-7d5e-61ba", "hidden": false, "targetId": "7732-8bec-981c-6371", "type": "profile"}]
                   }
                 ]
@@ -11120,7 +11126,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 150}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -11190,10 +11196,10 @@
                 "scope": "parent",
                 "shared": true,
                 "type": "max",
-                "value": 4
+                "value": 5
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
             "infoLinks": [
               {"name": "Disciplined", "id": "7555-aa81-4db7-9d7a", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
               {"name": "Feigned Flight", "id": "c103-669f-db89-b70b", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
@@ -11580,7 +11586,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 60}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -11653,7 +11659,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 26}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 0.5}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 34}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 0.5}],
             "infoLinks": [
               {"name": "Solitary", "id": "f1d7-0e3c-1958-ae64", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
               {"name": "Light Troops", "id": "d8bc-a362-198c-bef3", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -11688,7 +11694,7 @@
                 "characteristics": [
                   {"name": "Adv", "$text": "9", "typeId": "0b36-bfc8-41dc-6db8"},
                   {"name": "Mar", "$text": "9", "typeId": "11fe-c01b-c45c-fcf8"},
-                  {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
+                  {"name": "Dis", "$text": "9", "typeId": "e412-d143-2a9a-61e0"},
                   {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
                   {"name": "Rules", "$text": "Solitary, Light Troops, Strider (Forest), Swiftstride", "typeId": "e392-8a7b-7124-ec0d"}
                 ]
@@ -11701,7 +11707,7 @@
                 "typeName": "Defensive",
                 "characteristics": [
                   {"name": "HP", "$text": "1", "typeId": "78b5-478f-5615-ac81"},
-                  {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
+                  {"name": "Def", "$text": "6", "typeId": "5db0-f74c-6a2c-a250"},
                   {"name": "Res", "$text": "3", "typeId": "29f8-d428-4518-3108"},
                   {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
                   {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
@@ -11716,10 +11722,10 @@
                 "typeName": "Offensive",
                 "characteristics": [
                   {"name": "Att", "$text": "1", "typeId": "7e95-b3fb-a6d6-4cd9"},
-                  {"name": "Off", "$text": "5", "typeId": "a8e8-7a43-565f-29b5"},
-                  {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
-                  {"name": "AP", "$text": "0", "typeId": "5b66-2cef-4a23-a567"},
-                  {"name": "Agi", "$text": "5", "typeId": "7a92-d09f-2671-cf10"},
+                  {"name": "Off", "$text": "6", "typeId": "a8e8-7a43-565f-29b5"},
+                  {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
+                  {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
+                  {"name": "Agi", "$text": "6", "typeId": "7a92-d09f-2671-cf10"},
                   {"name": "Rules", "$text": "Poison Attacks, Poisoned Thorn", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Elf, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
@@ -11834,7 +11840,7 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 120}],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 140}],
                 "infoLinks": [{"name": "Wizard Conclave", "id": "534e-7c17-7d83-c787", "hidden": false, "targetId": "7ab0-d61d-ca5e-19b8", "type": "profile"}],
                 "selectionEntryGroups": [
                   {
@@ -12048,7 +12054,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -12265,7 +12271,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 28}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 2}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 32}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 2}],
             "infoLinks": [
               {"name": "Light Troops", "id": "f694-7800-38b4-2105", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Skirmisher", "id": "d117-a58e-2f87-97d0", "hidden": false, "targetId": "e6d7-6601-01c8-5b11", "type": "profile"},
@@ -12401,7 +12407,7 @@
                         "value": 1
                       }
                     ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 4}],
                     "infoLinks": [{"name": "Scout", "id": "6f46-d640-4483-ef06", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"}]
                   }
                 ]
@@ -12432,7 +12438,7 @@
             "value": 0
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": -10}],
         "modifiers": [
           {
             "comment": "Rare",
@@ -12505,7 +12511,7 @@
                 "value": 10
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 42}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 2}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 50}, {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 2}],
             "infoLinks": [
               {"name": "Light Troops", "id": "8880-70e2-a64d-6c8e", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
               {"name": "Scout", "id": "4097-7aad-94e7-5b79", "hidden": false, "targetId": "dc62-e346-c5c3-de7c", "type": "profile"},
@@ -12835,7 +12841,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "5", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
