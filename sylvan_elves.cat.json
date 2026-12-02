@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 376,
+    "revision": 377,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1107,43 +1107,6 @@
             "name": "Abilities",
             "$text": "Every model part with Sylvan Spirit in the model's unit benefit from <b>First Strike (Hatred)</b>.",
             "typeId": "5480-0139-15c8-4fe4"
-          }
-        ]
-      },
-      {
-        "name": "Shapeshifter",
-        "id": "c628-fe60-9163-f03d",
-        "hidden": false,
-        "typeId": "7b22-b208-93b8-3077",
-        "typeName": "Rule",
-        "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [
-          {
-            "name": "Rule",
-            "$text": "The model gains +2\" Cha and +2\" Mob, as well as <b>Devastating Charge (Height is set to 3)</b>, <b>Solitary</b>, and <b>Vanguard</b>. <br> The model part gains Multiple Wounds (2, versus Height 4-5).",
-            "typeId": "5e36-ea13-a37c-73d0"
-          }
-        ],
-        "modifiers": [
-          {"affects": "self.profiles.Global", "field": "11fe-c01b-c45c-fcf8", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 2},
-          {
-            "affects": "entries.recursive.profiles.Global",
-            "field": "11fe-c01b-c45c-fcf8",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 2,
-            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
-          },
-          {"affects": "self.profiles.Global", "field": "0b36-bfc8-41dc-6db8", "position": "1", "scope": "non-upgrade-entry-self", "type": "increment", "value": 2},
-          {
-            "affects": "entries.recursive.profiles.Global",
-            "field": "0b36-bfc8-41dc-6db8",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "increment",
-            "value": 2,
-            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
       },
@@ -7904,7 +7867,11 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 600}, {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1}],
+        "costs": [
+          {"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 600},
+          {"name": "Sylvan Beasts", "typeId": "dbb0-2dfd-5e26-354d", "value": 1},
+          {"name": "Sylvan Shooting", "typeId": "9bf7-8f86-a1ac-3be3", "value": 0.5}
+        ],
         "infoLinks": [
           {"name": "Fearless", "id": "6d28-9a3e-fb66-9fa9", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Forest Dweller", "id": "b263-40b1-77b8-72c9", "hidden": false, "targetId": "5f58-8f6b-cf74-94f0", "type": "profile"},
