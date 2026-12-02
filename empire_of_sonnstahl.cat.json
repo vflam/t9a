@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 385,
+    "revision": 386,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -4354,6 +4354,59 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 260}],
+        "entryLinks": [
+          {
+            "name": "Spells",
+            "id": "a388-14a1-420e-3252",
+            "collective": true,
+            "comment": "Liberal Magics: Magical Heirloom gives the Hereditary Spell",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 6,
+            "targetId": "1c25-29b1-17c9-3cec",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "comment": "<conditional> Liberal Magics: only with Magical Heirloom",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "b06b-10c4-6704-ea6e",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "root-entry-self",
+                    "shared": true,
+                    "type": "atMost",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "<conditional> Liberal Magics: only with Magical Heirloom",
+                "field": "719d-15b5-8fe4-e44e",
+                "type": "set",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "b06b-10c4-6704-ea6e",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "root-entry-self",
+                    "shared": true,
+                    "type": "atMost",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [{"name": "Hand Weapon", "id": "cabd-7c99-d37a-24b4", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}],
         "modifiers": [
           {
@@ -4478,254 +4531,36 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
-            "infoLinks": [{"name": "Liberal Magics", "id": "7cf2-82eb-3f64-581b", "hidden": false, "targetId": "9d50-3a6e-bdbc-6688", "type": "profile"}],
-            "selectionEntryGroups": [
+            "entryLinks": [
               {
                 "name": "Spells",
-                "id": "1c25-29b1-17c9-3cec",
+                "id": "72da-807e-77d5-2878",
                 "collective": true,
                 "hidden": false,
+                "import": true,
                 "sortIndex": 1,
-                "constraints": [
+                "targetId": "1c25-29b1-17c9-3cec",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "infoLinks": [{"name": "Liberal Magics", "id": "7cf2-82eb-3f64-581b", "hidden": false, "targetId": "9d50-3a6e-bdbc-6688", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "Magical Heirloom: cannot select the Hereditary Spell",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
                   {
-                    "id": "719d-15b5-8fe4-e44e",
+                    "childId": "b06b-10c4-6704-ea6e",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": true,
                     "percentValue": false,
-                    "scope": "parent",
+                    "scope": "root-entry-self",
                     "shared": true,
-                    "type": "min",
+                    "type": "atLeast",
                     "value": 1
-                  },
-                  {
-                    "id": "3931-712d-0578-2102",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "percentValue": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Alchemy",
-                    "id": "6c46-6f9e-98e9-09e4",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "selectionEntries": [
-                      {
-                        "name": "Living Steel",
-                        "id": "766e-8141-fc60-663b",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 1,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "4981-197e-8998-bb35",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [{"name": "Living Steel", "id": "38a2-47b6-89e6-fa2f", "hidden": false, "targetId": "f5f2-977a-5484-0424", "type": "profile"}],
-                        "modifiers": [
-                          {
-                            "comment": "Liberal Magics: Path chosen by the Caster",
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "1b79-b4e2-5639-5b39",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Cosmology",
-                    "id": "431c-07e8-286a-53ed",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 2,
-                    "selectionEntries": [
-                      {
-                        "name": "Altered Sight",
-                        "id": "e8d2-c1fd-2565-0b95",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 1,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "1bea-bce8-1470-7410",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [{"name": "Altered Sight", "id": "f217-9797-0496-9772", "hidden": false, "targetId": "c004-fce0-d138-de91", "type": "profile"}],
-                        "modifiers": [
-                          {
-                            "comment": "Liberal Magics: Path chosen by the Caster",
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "76cc-a07e-7f10-b4b3",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Divination",
-                    "id": "ba43-ee53-166e-7220",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 3,
-                    "selectionEntries": [
-                      {
-                        "name": "Foresight",
-                        "id": "92f5-784f-c05b-6147",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 1,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "382d-e35b-3895-1828",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [{"name": "Foresight", "id": "e94a-03ae-a70f-6b38", "hidden": false, "targetId": "15e4-f139-43d5-6357", "type": "profile"}],
-                        "modifiers": [
-                          {
-                            "comment": "Liberal Magics: Path chosen by the Caster",
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "9f06-01ba-3ab6-253b",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Pyromancy",
-                    "id": "38e4-c78f-340d-e6c3",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 4,
-                    "selectionEntries": [
-                      {
-                        "name": "Fireball",
-                        "id": "6eb3-433f-bb6b-0ace",
-                        "collective": true,
-                        "hidden": false,
-                        "import": true,
-                        "sortIndex": 1,
-                        "type": "upgrade",
-                        "constraints": [
-                          {
-                            "id": "97e5-7731-f8b4-eb25",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
-                        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [{"name": "Fireball", "id": "2c5d-4983-6c80-b1fc", "hidden": false, "targetId": "93b4-a2ca-b04d-d7bf", "type": "profile"}],
-                        "modifiers": [
-                          {
-                            "comment": "Liberal Magics: Path chosen by the Caster",
-                            "field": "hidden",
-                            "type": "set",
-                            "value": true,
-                            "conditions": [
-                              {
-                                "childId": "eb45-71e4-0d05-fff4",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": true,
-                                "percentValue": false,
-                                "scope": "root-entry-self",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ]
-                      }
-                    ]
                   }
                 ]
               }
@@ -16009,7 +15844,28 @@
             "sortIndex": 6,
             "targetId": "b06b-10c4-6704-ea6e",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "2f42-7c98-c1b1-cfb3", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "2f42-7c98-c1b1-cfb3", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "modifiers": [
+              {
+                "comment": "Magical Heirloom: cannot select the Hereditary Spell (Liberal Magics)",
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "db1e-88ab-d55f-70ee",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "root-entry-self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Crown of the Wizard King",
@@ -16154,6 +16010,255 @@
             "targetId": "de99-1ad7-6a95-412a",
             "type": "selectionEntry",
             "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "b2c9-a53b-ebf5-7686", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+          }
+        ]
+      },
+      {
+        "name": "Spells",
+        "id": "1c25-29b1-17c9-3cec",
+        "collective": true,
+        "hidden": false,
+        "sortIndex": 1,
+        "constraints": [
+          {
+            "id": "719d-15b5-8fe4-e44e",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "3931-712d-0578-2102",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Alchemy",
+            "id": "6c46-6f9e-98e9-09e4",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "selectionEntries": [
+              {
+                "name": "Living Steel",
+                "id": "766e-8141-fc60-663b",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "4981-197e-8998-bb35",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Living Steel", "id": "38a2-47b6-89e6-fa2f", "hidden": false, "targetId": "f5f2-977a-5484-0424", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "comment": "Liberal Magics: Path chosen by the Caster",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "1b79-b4e2-5639-5b39",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cosmology",
+            "id": "431c-07e8-286a-53ed",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 2,
+            "selectionEntries": [
+              {
+                "name": "Altered Sight",
+                "id": "e8d2-c1fd-2565-0b95",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "1bea-bce8-1470-7410",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Altered Sight", "id": "f217-9797-0496-9772", "hidden": false, "targetId": "c004-fce0-d138-de91", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "comment": "Liberal Magics: Path chosen by the Caster",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "76cc-a07e-7f10-b4b3",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Divination",
+            "id": "ba43-ee53-166e-7220",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 3,
+            "selectionEntries": [
+              {
+                "name": "Foresight",
+                "id": "92f5-784f-c05b-6147",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "382d-e35b-3895-1828",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Foresight", "id": "e94a-03ae-a70f-6b38", "hidden": false, "targetId": "15e4-f139-43d5-6357", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "comment": "Liberal Magics: Path chosen by the Caster",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "9f06-01ba-3ab6-253b",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Pyromancy",
+            "id": "38e4-c78f-340d-e6c3",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 4,
+            "selectionEntries": [
+              {
+                "name": "Fireball",
+                "id": "6eb3-433f-bb6b-0ace",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "97e5-7731-f8b4-eb25",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Fireball", "id": "2c5d-4983-6c80-b1fc", "hidden": false, "targetId": "93b4-a2ca-b04d-d7bf", "type": "profile"}],
+                "modifiers": [
+                  {
+                    "comment": "Liberal Magics: Path chosen by the Caster",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "eb45-71e4-0d05-fff4",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
