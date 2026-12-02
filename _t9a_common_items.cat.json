@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [{"name": "T9A Spells", "id": "5d27-fb56-12ef-b301", "importRootEntries": false, "targetId": "a537-9001-2890-1713", "type": "catalogue"}],
@@ -2399,20 +2399,42 @@
         "constraints": [
           {
             "id": "bb09-2e44-79c4-65cd",
-            "comment": "Legendary",
+            "comment": "Extraordinary",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Legendary**)",
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Extraordinary**)",
             "percentValue": false,
             "scope": "roster",
             "shared": true,
             "type": "max",
-            "value": 1
+            "value": 0
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-        "infoLinks": [{"name": "Banner of Courage", "id": "4bad-5ea6-31f2-fad8", "hidden": false, "targetId": "818f-90eb-fa43-e4d2", "type": "profile"}]
+        "infoLinks": [{"name": "Banner of Courage", "id": "4bad-5ea6-31f2-fad8", "hidden": false, "targetId": "818f-90eb-fa43-e4d2", "type": "profile"}],
+        "modifiers": [
+          {
+            "comment": "Extraordinary",
+            "field": "bb09-2e44-79c4-65cd",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 5000
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Banner of Speed",
