@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "sharedProfiles": [
@@ -2558,10 +2558,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "1580-f735-4e63-b90c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Living Steel", "id": "932a-a17f-31f4-489b", "hidden": false, "targetId": "f5f2-977a-5484-0424", "type": "profile"}]
+            "infoLinks": [{"name": "Living Steel", "id": "932a-a17f-31f4-489b", "hidden": false, "targetId": "f5f2-977a-5484-0424", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "1580-f735-4e63-b90c",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Corruption of Tin",
@@ -2581,6 +2640,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "d9ab-caef-64b8-eb0b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -2614,6 +2684,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "d9ab-caef-64b8-eb0b",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2635,6 +2740,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "732d-740d-56b4-2b4f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -2668,6 +2784,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "732d-740d-56b4-2b4f",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2689,6 +2840,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "b634-0e8a-5d49-0677",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -2722,6 +2884,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "b634-0e8a-5d49-0677",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2743,6 +2940,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "c2e5-3d2f-ce5e-bacd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -2763,6 +2971,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "c2e5-3d2f-ce5e-bacd",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -2786,6 +3018,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "b301-bb5e-f983-df5c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -2806,6 +3049,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "b301-bb5e-f983-df5c",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -2837,10 +3104,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "4288-f588-6974-38ea",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Altered Sight", "id": "8eaf-36da-b21e-f247", "hidden": false, "targetId": "c004-fce0-d138-de91", "type": "profile"}]
+            "infoLinks": [{"name": "Altered Sight", "id": "8eaf-36da-b21e-f247", "hidden": false, "targetId": "c004-fce0-d138-de91", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "4288-f588-6974-38ea",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Truth of Time",
@@ -2860,6 +3186,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "9c36-9ca4-97e8-5bc2",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -2893,6 +3230,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "9c36-9ca4-97e8-5bc2",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2914,6 +3286,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "eef0-4509-b5a0-b152",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -2947,6 +3330,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "eef0-4509-b5a0-b152",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -2968,6 +3386,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "f0cf-ab81-225e-840e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3001,6 +3430,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "f0cf-ab81-225e-840e",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3022,6 +3486,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "a7c3-fe3d-c694-51cc",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3042,6 +3517,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "a7c3-fe3d-c694-51cc",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3065,6 +3564,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "657b-c2bc-5487-31f2",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3085,6 +3595,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "657b-c2bc-5487-31f2",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3116,10 +3650,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "6308-21de-1b98-6348",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Foresight", "id": "7495-e594-81af-7088", "hidden": false, "targetId": "15e4-f139-43d5-6357", "type": "profile"}]
+            "infoLinks": [{"name": "Foresight", "id": "7495-e594-81af-7088", "hidden": false, "targetId": "15e4-f139-43d5-6357", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "6308-21de-1b98-6348",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Immortal's Bane",
@@ -3139,6 +3732,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "4aaa-37ac-16ef-45c1",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3172,6 +3776,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "4aaa-37ac-16ef-45c1",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3193,6 +3832,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "27aa-02e8-fe82-fc22",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3226,6 +3876,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "27aa-02e8-fe82-fc22",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3247,6 +3932,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "bf43-ee2e-58f7-1f72",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3280,6 +3976,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "bf43-ee2e-58f7-1f72",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3301,6 +4032,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "8983-2f8d-2fb7-716b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3321,6 +4063,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "8983-2f8d-2fb7-716b",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3344,6 +4110,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "d3bd-42f0-0469-43e3",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3364,6 +4141,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "d3bd-42f0-0469-43e3",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3395,10 +4196,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "12f5-d41a-c405-d52b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Fountain of Youth", "id": "63cb-d4ea-4b66-f2c2", "hidden": false, "targetId": "8d83-ef4e-e9c1-5f8d", "type": "profile"}]
+            "infoLinks": [{"name": "Fountain of Youth", "id": "63cb-d4ea-4b66-f2c2", "hidden": false, "targetId": "8d83-ef4e-e9c1-5f8d", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "12f5-d41a-c405-d52b",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Entwining Roots",
@@ -3418,6 +4278,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "a167-9f7d-7778-5f4c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3451,6 +4322,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "a167-9f7d-7778-5f4c",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3472,6 +4378,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "acb2-eb70-2b5f-28f4",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3505,6 +4422,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "acb2-eb70-2b5f-28f4",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3526,6 +4478,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "a400-e80c-4bca-a9bf",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3546,6 +4509,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "a400-e80c-4bca-a9bf",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3569,6 +4556,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "da91-40d1-1fef-6f8b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3602,6 +4600,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "da91-40d1-1fef-6f8b",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3623,6 +4656,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "2e66-86ee-9521-d367",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3643,6 +4687,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "2e66-86ee-9521-d367",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3674,10 +4742,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "5fef-81ee-f678-d8e5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Whispers of the Veil", "id": "2622-8896-67f1-fbc1", "hidden": false, "targetId": "6d62-d131-6798-ba17", "type": "profile"}]
+            "infoLinks": [{"name": "Whispers of the Veil", "id": "2622-8896-67f1-fbc1", "hidden": false, "targetId": "6d62-d131-6798-ba17", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "5fef-81ee-f678-d8e5",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Danse Macabre",
@@ -3697,6 +4824,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "290b-c293-33c8-2249",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3730,6 +4868,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "290b-c293-33c8-2249",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3751,6 +4924,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "97d4-099c-2fe3-f447",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3784,6 +4968,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "97d4-099c-2fe3-f447",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3805,6 +5024,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "442b-37e4-bf9c-4dab",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3838,6 +5068,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "442b-37e4-bf9c-4dab",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -3859,6 +5124,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "2a14-1a09-e658-7092",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3879,6 +5155,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "2a14-1a09-e658-7092",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3902,6 +5202,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "54b7-db97-9c07-a23f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -3922,6 +5233,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "54b7-db97-9c07-a23f",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -3953,10 +5288,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "89ce-be3b-c670-20d3",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "The Devouring Dark", "id": "3b06-fed4-2108-d9b7", "hidden": false, "targetId": "1358-f3b9-5529-d81f", "type": "profile"}]
+            "infoLinks": [{"name": "The Devouring Dark", "id": "3b06-fed4-2108-d9b7", "hidden": false, "targetId": "1358-f3b9-5529-d81f", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "89ce-be3b-c670-20d3",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Blood Curse",
@@ -3976,6 +5370,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "dfd8-5dbd-bc85-3dce",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4009,6 +5414,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "dfd8-5dbd-bc85-3dce",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4030,6 +5470,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "1425-165e-698e-539a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4063,6 +5514,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "1425-165e-698e-539a",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4084,6 +5570,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "880b-c530-c872-c003",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4117,6 +5614,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "880b-c530-c872-c003",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4138,6 +5670,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "86b3-ab98-9af4-c994",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4158,6 +5701,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "86b3-ab98-9af4-c994",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -4181,6 +5748,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "cd4e-85d5-e2ab-374a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4201,6 +5779,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "cd4e-85d5-e2ab-374a",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -4232,10 +5834,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "5cc8-740e-788a-996d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Fireball", "id": "a622-105e-7f84-78b3", "hidden": false, "targetId": "93b4-a2ca-b04d-d7bf", "type": "profile"}]
+            "infoLinks": [{"name": "Fireball", "id": "a622-105e-7f84-78b3", "hidden": false, "targetId": "93b4-a2ca-b04d-d7bf", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "5cc8-740e-788a-996d",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Flaming Swords",
@@ -4255,6 +5916,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "f727-8fd3-0506-c06e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4288,6 +5960,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "f727-8fd3-0506-c06e",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4309,6 +6016,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "286c-225e-315b-f032",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4342,6 +6060,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "286c-225e-315b-f032",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4363,6 +6116,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "87c0-dcd4-3f4e-a3ce",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4396,6 +6160,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "87c0-dcd4-3f4e-a3ce",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4417,6 +6216,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "4f7a-3a95-8b2d-7fe8",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4437,6 +6247,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "4f7a-3a95-8b2d-7fe8",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -4460,6 +6294,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "caa0-6962-093c-f637",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4480,6 +6325,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "caa0-6962-093c-f637",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -4511,10 +6380,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "0503-2f1a-ffe9-0136",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Swarm of Insects", "id": "fffa-2cb7-aff2-1479", "hidden": false, "targetId": "270c-d5bd-1312-30b2", "type": "profile"}]
+            "infoLinks": [{"name": "Swarm of Insects", "id": "fffa-2cb7-aff2-1479", "hidden": false, "targetId": "270c-d5bd-1312-30b2", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "0503-2f1a-ffe9-0136",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Savage Fury",
@@ -4534,6 +6462,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "d4fa-e318-e46d-7734",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4567,6 +6506,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "d4fa-e318-e46d-7734",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4588,6 +6562,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "bdee-4ca7-7059-14c9",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4621,6 +6606,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "bdee-4ca7-7059-14c9",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4642,6 +6662,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "3f09-6558-f887-66a7",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4675,6 +6706,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "3f09-6558-f887-66a7",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4696,6 +6762,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "2495-1812-e76f-dddc",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4716,6 +6793,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "2495-1812-e76f-dddc",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -4739,6 +6840,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "a7aa-c750-e411-e0f9",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4759,6 +6871,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "a7aa-c750-e411-e0f9",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -4790,10 +6926,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "abca-8165-9c90-e18c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Smite the Unbeliever", "id": "274a-cee2-b6e2-27f5", "hidden": false, "targetId": "cff2-4a02-13fe-fa4b", "type": "profile"}]
+            "infoLinks": [{"name": "Smite the Unbeliever", "id": "274a-cee2-b6e2-27f5", "hidden": false, "targetId": "cff2-4a02-13fe-fa4b", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "abca-8165-9c90-e18c",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Light of Faith",
@@ -4813,6 +7008,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "5737-0fed-f154-99b6",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4846,6 +7052,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "5737-0fed-f154-99b6",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4867,6 +7108,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "793c-a4a5-33e9-5b74",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4900,6 +7152,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "793c-a4a5-33e9-5b74",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4921,6 +7208,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "41ee-806e-6920-5fba",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4954,6 +7252,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "41ee-806e-6920-5fba",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -4975,6 +7308,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "65bc-c943-3493-83cc",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -4995,6 +7339,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "65bc-c943-3493-83cc",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -5018,6 +7386,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "6302-2da1-1810-0de4",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -5038,6 +7417,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "6302-2da1-1810-0de4",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -5069,10 +7472,69 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "ee9d-d102-30ef-1193",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-            "infoLinks": [{"name": "Mind Fog", "id": "cd4e-1bf2-97fa-3caa", "hidden": false, "targetId": "63b8-33e1-ce14-4f9f", "type": "profile"}]
+            "infoLinks": [{"name": "Mind Fog", "id": "cd4e-1bf2-97fa-3caa", "hidden": false, "targetId": "63b8-33e1-ce14-4f9f", "type": "profile"}],
+            "modifiers": [
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "ee9d-d102-30ef-1193",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a71d-a1c0-93ae-9ac5",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Mirror Image",
@@ -5092,6 +7554,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "dfeb-43c2-966c-e0fa",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -5125,6 +7598,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "dfeb-43c2-966c-e0fa",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -5146,6 +7654,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "56b7-c0a4-b0fa-d9e8",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -5179,6 +7698,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "56b7-c0a4-b0fa-d9e8",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -5200,6 +7754,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "8968-213a-3bb4-5cf7",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -5233,6 +7798,41 @@
                     "value": 0
                   }
                 ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "8968-213a-3bb4-5cf7",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "0eb6-4350-a18a-a9bf",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -5254,6 +7854,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "4dbc-eaaf-947f-5a71",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -5274,6 +7885,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "4dbc-eaaf-947f-5a71",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -5297,6 +7932,17 @@
                 "shared": true,
                 "type": "max",
                 "value": 1
+              },
+              {
+                "id": "eb00-f0e2-a463-f4a5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
               }
             ],
             "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
@@ -5317,6 +7963,30 @@
                     "shared": true,
                     "type": "atMost",
                     "value": 0
+                  }
+                ]
+              },
+              {
+                "comment": "3.1: known by this Wizard level, no Spell Selection",
+                "field": "eb00-f0e2-a463-f4a5",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c04d-1882-6246-277c",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
