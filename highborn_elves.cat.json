@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 391,
+    "revision": 392,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -13504,7 +13504,7 @@
               {"name": "HP", "$text": "C", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "C", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "C", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "C+2", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -13638,7 +13638,7 @@
               {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "C", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "C+1", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -13899,7 +13899,7 @@
               {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "C", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "C+2", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -14051,7 +14051,7 @@
               {"name": "HP", "$text": "3", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "C", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "C+2", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -14206,7 +14206,7 @@
               {"name": "HP", "$text": "4", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "C", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "4", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "C", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Arm", "$text": "C+1", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "Hard Target (1)", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -17761,7 +17761,146 @@
             "sortIndex": 7,
             "targetId": "af6d-ec4e-aae4-3452",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "98ca-21e9-15a6-b7e9", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "98ca-21e9-15a6-b7e9", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "constraints": [
+              {
+                "id": "4628-b273-eeb1-9e81",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "message": "{self}: Rank-and-File units without additional models only",
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "comment": "restriction: Rank-and-File units without additional models only",
+                "field": "4628-b273-eeb1-9e81",
+                "type": "set",
+                "value": 0,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1b6d-3443-6cb9-1694",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 10
+                      },
+                      {
+                        "childId": "39a1-7496-7c43-e281",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "9f2d-d414-bef2-f3e7",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 10
+                      },
+                      {
+                        "childId": "1e18-5ac9-d669-dc48",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 10
+                      },
+                      {
+                        "childId": "7307-3ad6-7eec-768b",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 10
+                      },
+                      {
+                        "childId": "6042-ccd8-0ec7-8c11",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "cc6d-9788-341e-7f38",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "d94b-b412-210b-911f",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "2cf9-8407-ec94-b92f",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "d2a7-c1b9-149d-c8f2",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Aether Icon",
