@@ -4,7 +4,7 @@
     "id": "3552-6259-4b66-3788",
     "authorName": "NR t9a->bs converter",
     "battleScribeVersion": "2.03",
-    "revision": 18,
+    "revision": 19,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -2235,7 +2235,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "If the attack hits with a to-hit roll of '6', it causes one additional hit <i>(usually this means it causes two hits instead of one)</i>. This additional hit is allocated versus the same target.",
+            "$text": "If the attack hits with a to-hit roll of '6', it causes one additional hit <i>(usually this means it causes two hits instead of one)</i>. This additional hit is allocated to the same target.",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -2350,7 +2350,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "A model part with a <b>Grind Attack</b> can make a Special Attack which is resolved at the model part's Agility, and inflicts X hits, using the model part's Strength, Armour Penetration, and Attack Attributes, but not Weapons. <br> <i>Remember that attacks multiplied into several hits are allocated after establishing how many hits are scored (i.e. after the attack has hit)</i>. <br> If a model part has both <b>Grind Attack</b> and <b>Impact Hits</b>, each time it allocates attacks, it <b>must</b> select one of the two: the other is not used. <br> If X is given as a modifier (+X), the model part gains this as a modifier to rolls for the number of hits it causes with its other <b>Grind Attack</b> instances. If the model part does not have <b>Grind Attack</b>, it gains <b>Grind Attack</b> (X hits) instead.",
+            "$text": "A model part with a <b>Grind Attack</b> can make a Special Attack which is resolved at the model part's Agility, and inflicts X hits, using the model part's Strength, Armour Penetration, and Attack Attributes, but not Weapons. <br> <i>Remember that attacks multiplied into several hits are allocated after establishing how many hits are scored (i.e. after the attack has hit)</i>. <br> A model part that has used <b>Impact Hits</b> during a Round of Combat cannot use <b>Grind Attacks</b> during the same Round of Combat. <br> If X is given as a modifier (+X), the model part gains this as a modifier to rolls for the number of hits it causes with its other <b>Grind Attack</b> instances. If the model part does not have <b>Grind Attack</b>, it gains <b>Grind Attack</b> (X hits) instead.",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -2581,7 +2581,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "If Charging, the model part <b>may</b> make a Special Attack which is resolved at Agility Step 10, and inflicts X hits, using the model part's Strength, Armour Penetration, and Attack Attributes, but not Weapons. Impact hits can only be allocated to units in the model part's front facing. <br> <i>Remember that attacks multiplied into several hits are allocated after establishing how many hits are scored (i.e. after the attack has hit)</i>. If more than one model part of a combined model has <b>Impact Hits</b>, only a single model part <i>(chosen by the model's owner)</i> can perform its <b>Impact Hits</b> in a Round of Combat. <br> If a model part has both <b>Grind Attack</b> and <b>Impact Hits</b>, each time it allocates attacks, it <b>must</b> select one of the two: the other is not used. <br> If X is given as a modifier (+X), the model part gains this as a modifier to rolls for the number of hits it causes with its other <b>Impact Hits</b> instances. If the model part does not have <b>Impact Hits</b>, it gains <b>Impact Hits</b> (X hits) instead..",
+            "$text": "If Charging, the model part <b>may</b> make a Special Attack which is resolved at Agility Step 10, and inflicts X hits, using the model part's Strength, Armour Penetration, and Attack Attributes, but not Weapons. <br> <i>Remember that attacks multiplied into several hits are allocated after establishing how many hits are scored (i.e. after the attack has hit)</i>. Impact hits can only be allocated versus units enganged with the model part's front facing. <br> If more than one model part of a combined model has <b>Impact Hits</b>, only a single model part <i>(chosen by the model's owner)</i> can perform its <b>Impact Hits</b> in a Round of Combat. <br> A model part that has used <b>Impact Hits</b> during a Round of Combat cannot use <b>Grind Attacks</b> during the same Round of Combat. <br> If X is given as a modifier (+X), the model part gains this as a modifier to rolls for the number of hits it causes with its other <b>Impact Hits</b> instances. If the model part does not have <b>Impact Hits</b>, it gains <b>Impact Hits</b> (X hits) instead..",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -2860,7 +2860,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "A unit entirely with <b>Light Troops</b> can perform Reform Move Manoeuvres up to twice its Mobility <i>(instead of the normal half Mobility)</i>. <br> If, while doing a Reform Move Manoeuvre, its centre moves further than its Mobility, the move is considered a March Move for the purpose of rules triggered due to Marching <i>(e.g. Dangerous Terrain Test and, if <b>Undead</b>, being restricted from performing a March Move, etc.)</i>. <br> For the purpose of shooting, this is still a Reform Move <i>(i.e. the unit can shoot if moving further than its Mobility)</i>. <br> <i>Note: this rule has no effect on other Move Manoeuvres, including March Moves.</i> <br> A unit containing <b>Light Troops</b> is <b>always</b> considered to have zero Proper Ranks; ignore Attachable Models with <b>Light Troops</b> joined to a unit for this purpose, unless the unit consists of only Attachable Models.",
+            "$text": "A unit entirely with <b>Light Troops</b> can perform Reform Move Manoeuvres up to twice its Mobility <i>(instead of the normal half Mobility)</i>. <br> If, while doing a Reform Move Manoeuvre, any corner of the unit ends further than its Mobility value away from at least one of the corner's starting position, the move is considered a March Move for the purpose of rules triggered due to Marching <i>(e.g. Dangerous Terrain Test and, if <b>Undead</b>, being restricted from performing a March Move, etc.)</i>. <br> For the purpose of shooting, this is still a Reform Move <i>(i.e. the unit can shoot if moving further than its Mobility)</i>. <br> <i>Note: this rule has no effect on other Move Manoeuvres, including March Moves.</i> <br> A unit containing <b>Light Troops</b> is <b>always</b> considered to have zero Proper Ranks; ignore Attachable Models with <b>Light Troops</b> joined to a unit for this purpose, unless the unit consists of only Attachable Models.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ],
@@ -4369,7 +4369,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "Once during each enemy Charge Phase, a unit including model parts with <b>Stand and Shoot</b> may perform an out of sequence Shooting Attack towards an enemy unit that has successfully performed a Charge Move against it, if the following conditions are met:<br>&nbsp;&nbsp;&bull; The model part's unit is unengaged at the start of the phase. <br>&nbsp;&nbsp;&bull; The enemy unit Charges the model part's unit in its Front Facing.<br>&nbsp;&nbsp;&bull; The enemy unit started the Charge further away than its Charge Speed (using the lowest Charge Speed in the unit). <br>&nbsp;&nbsp;&bull; The Charge was not done as part of a Pursue Move. This is a Shooting Attack that does not require Line of Sight, can be done even if the enemy unit is not in the shooter's Front Arc, and is always resolved against the target unit's <i>(i.e., the Charging unit's)</i> Front Facing.",
+            "$text": "Once during each enemy Charge Phase, each unit including model parts with <b>Stand and Shoot</b> may perform an out of sequence Shooting Attack towards an enemy unit that has successfully performed a Charge Move against it, if the following conditions are met:<br>&nbsp;&nbsp;&bull; The model part's unit is unengaged at the start of the phase. <br>&nbsp;&nbsp;&bull; The enemy unit Charges the model part's unit in its Front Facing.<br>&nbsp;&nbsp;&bull; The enemy unit started the Charge further away than its Charge Speed (using the lowest Charge Speed in the unit). <br>&nbsp;&nbsp;&bull; The Charge was not done as part of a Pursue Move. This is a Shooting Attack that does not require Line of Sight, can be done even if the enemy unit is not in the shooter's Front Arc, and is always resolved against the target unit's <i>(i.e., the Charging unit's)</i> Front Facing.",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -4921,7 +4921,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Whenever a unit entirely with <b>Unstable</b> would take a Break Test, it suffers instead a number of Health Point losses equal to the amount by which the Combat was lost <i>(with no saves of any kind allowed)</i>. These Health Point losses are first allocated towards Rank-and-File models. If enough Health Points losses are suffered to remove all Rank-and-File models, the owner evenly distributes the remaining losses amongst the Attachable Models. Health Point losses can be reduced in the in this order: <br>&nbsp;&nbsp;&bull; If the unit contains <b>Stubborn</b>, the Health Point losses are halved, rounding fractions up. <br>&nbsp;&nbsp;&bull; If the unit contains <b>Courageous</b> or is benefitting from <b>Beacon of Courage</b>, the Health Point losses are reduced by 1. <br>&nbsp;&nbsp;&bull; If the unit contains <b>Courageous</b> or is benefitting from <b>Beacon of Courage</b> AND has more Proper Ranks than each enemy unit Engaged in contact with it, reduce the Health Points losses by 1 for each Proper Rank that the unit has after the first, up to a maximum of 3. Attachable Models with <b>Unstable</b> can only join units containing <b>Unstable</b>, and units containing <b>Unstable</b> can only be joined by Attachable Models with <b>Unstable</b>.",
+            "$text": "Whenever a unit entirely with <b>Unstable</b> would take a Break Test, it suffers instead a number of Health Point losses equal to the amount by which the Combat was lost <i>(with no saves of any kind allowed)</i>. These Health Point losses are first allocated towards Rank-and-File models. If enough Health Points losses are suffered to remove all Rank-and-File models, the owner evenly distributes the remaining losses amongst the Attachable Models. Health Point losses can be reduced in the in this order: <br>&nbsp;&nbsp;&bull; If the unit contains <b>Stubborn</b>, the Health Point losses are halved, rounding fractions up. <br>&nbsp;&nbsp;&bull; If the unit contains <b>Courageous</b> or is affected by <b>Beacon of Courage</b>, reduce its Health Point losses as follows: If the unit has more Proper Ranks than each enemy unit in contact with it, reduce the losses by its number of Proper Ranks, up to a maximum of 4. Otherwise, reduce the losses by 1. <br>&nbsp;&nbsp;&bull; <font color='green!60!black'>If the unit contains <b>Courageous</b> or is benefitting from <b>Beacon of Courage</b>, the Health Point losses are reduced by 1.</font> <br>&nbsp;&nbsp;&bull; <font color='green!60!black'>If the unit contains <b>Courageous</b> or is benefitting from <b>Beacon of Courage</b> AND has more Proper Ranks than each enemy unit Engaged in contact with it, reduce the Health Points losses by 1 for each Proper Rank that the unit has after the first, up to a maximum of 3.</font> Attachable Models with <b>Unstable</b> can only join units containing <b>Unstable</b>, and units containing <b>Unstable</b> can only be joined by Attachable Models with <b>Unstable</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -5531,7 +5531,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the start of each friendly Player Turn, select one of the following options. Mraven gains that rule with <b>Duration: Game Round</b>. You cannot select the same option twice in a row.<br>&nbsp;&nbsp;&bull; <b>False Hydra</b>: Mraven gains <b>Breath Attack (Str 3, AP 1)</b>, <b>Rage</b>, and <b>Regeneration (4+)</b>. <br>&nbsp;&nbsp;&bull; <b>Giant Yeti</b>: Mraven <b>sets</b> his Height to 5, gains +1 Res, and <b>Stomp Attack (D6)</b> and <b>Touch of Frost</b>. <br>&nbsp;&nbsp;&bull; <b>Wasteland Spearback</b>: Mraven gains <b>Channel (1)</b>, and the following shooting weapon: <table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Shoot Spikes</td><td>3</td><td>12\"</td><td>2D3+2</td><td>5</td><td>2</td><td>March and Shoot</td></tr></table><br><br>&nbsp;&nbsp;&bull; <b>Debauched Gortach</b>: Mraven gains <b>Hatred</b>, <b>Lethal Strike</b>, <b>Strength from Flesh</b>.",
+            "$text": "At the start of each friendly Player Turn, select one of the following options. Mraven gains that rule with <b>Duration: One Game Round</b>. You cannot select the same option twice in a row.<br>&nbsp;&nbsp;&bull; <b>False Hydra</b>: Mraven gains <b>Breath Attack (Str 3, AP 1)</b>, <b>Rage</b>, and <b>Regeneration (4+)</b>. <br>&nbsp;&nbsp;&bull; <b>Giant Yeti</b>: Mraven <b>sets</b> his Height to 5, gains +1 Res, and <b>Stomp Attack (D6)</b> and <b>Touch of Frost</b>. <br>&nbsp;&nbsp;&bull; <b>Wasteland Spearback</b>: Mraven gains <b>Channel (1)</b>, and the following shooting weapon: <table><tr><th>Name</th><th>Aim</th><th>Range</th><th>Shots</th><th>Str</th><th>AP</th><th>Attack Attributes</th></tr><tr><td>Shoot Spikes</td><td>3</td><td>12\"</td><td>2D3+2</td><td>5</td><td>2</td><td>March and Shoot</td></tr></table><br><br>&nbsp;&nbsp;&bull; <b>Debauched Gortach</b>: Mraven gains <b>Hatred</b>, <b>Lethal Strike</b>, <b>Strength from Flesh</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -5555,7 +5555,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Add the following Offensive Model Part to Ancient Dawael:<br><table><thead><tr><th></th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th><th></th></tr></thead><tbody><tr><td>Frog (6)</td><td>1</td><td>2</td><td>2</td><td>0</td><td>4</td><td>Toxic Attacks</td></tr></tbody></table>.<br>Ancient Dawael gains <b>Strider (Water Terrain)</b>.<br><b>One use only. Duration: Game Round.</b> <b>May</b> be activated at the start of any Player Turn. Friendly units entirely with Sylvan Spirit within 12\" of Ancient Dawael gain <b>Negate (Flaming Attacks)</b>.",
+            "$text": "Add the following Offensive Model Part to Ancient Dawael:<br><table><thead><tr><th></th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th><th></th></tr></thead><tbody><tr><td>Frog (6)</td><td>1</td><td>2</td><td>2</td><td>0</td><td>4</td><td>Toxic Attacks</td></tr></tbody></table>.<br>Ancient Dawael gains <b>Strider (Water Terrain)</b>.<br><b>One use only. Duration: One Game Round.</b> <b>May</b> be activated at the start of any Player Turn. Friendly units entirely with Sylvan Spirit within 12\" of Ancient Dawael gain <b>Negate (Flaming Attacks)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -5570,7 +5570,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the start of each friendly Start of Player Turn (step 1 of the Charge Phase, ), you <b>may</b> select a friendly unit within 12\" of Tergon Khan entirely with Mount. The selected unit gains <b>Extra Support (+1)</b> and <b>Strider</b>. Duration: <b>Game Round</b>.",
+            "$text": "At the start of each friendly Start of Player Turn (step 1 of the Charge Phase), you <b>may</b> select a friendly unit within 12\" of Tergon Khan entirely with Mount. The selected unit gains <b>Extra Support (+1)</b> and <b>Strider</b>. Duration: <b>One Game Round</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -5645,7 +5645,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Each time this model successfully casts a Learned Spell of Type Augment or Universal, choose one of the following effects, for a single targeted friendly unit:[leftmargin=*]<br>&nbsp;&nbsp;&bull; The Rank-and-File part of the target <b>Raises</b> a number of HP equal to its Reanimated value. <br>&nbsp;&nbsp;&bull; A single model in the target <b>Recovers</b> a number of HP equal to its Reanimated value. This effect cannot be applied more than twice on the same Health Pool in each Magic Phase.",
+            "$text": "Each time the bearer successfully casts a Learned Spell of Type Augment or Universal (whether the Dispell Roll was successful or not), choose one of the following effects, for a single friendly unit that was a target of that spell: [leftmargin=*] <br>&nbsp;&nbsp;&bull; The target's Rank-and-File Health Pool <b>Raises</b> a number of HP equal to its Reanimated value. <br>&nbsp;&nbsp;&bull; A single model in the target <b>Recovers</b> a number of HP equal to its Reanimated value. This effect cannot be applied more than twice on the same Health Pool in each Magic Phase.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -5666,7 +5666,7 @@
         "typeId": "7b22-b208-93b8-3077",
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "global", "typeId": "0198-7eff-d424-0bf6"}],
-        "characteristics": [{"name": "Rule", "$text": "<b>Afflict (−2 Off)</b>, versus model parts with Beast or Magnasaur.", "typeId": "5e36-ea13-a37c-73d0"}]
+        "characteristics": [{"name": "Rule", "$text": "<b>Afflict (−2 Off) versus model parts with Beast or Magnasaur</b>.", "typeId": "5e36-ea13-a37c-73d0"}]
       },
       {
         "name": "Divine Jurisdiction",
@@ -5717,7 +5717,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the start of each friendly Player Turn, select one of the following to affect the Chefling's unit. Duration: Game Round - Lingering. <br>&nbsp;&nbsp;&bull; <b>Bluehoove Goat Stew</b>: +2 Mob, <b>Strider</b> <br>&nbsp;&nbsp;&bull; <b>Trollbear Goulash</b>: <b>Regeneration (6+)</b>, <b>Recover</b> a single HP on a Rank-and-File model in the Chefling's unit.<br>&nbsp;&nbsp;&bull; <b>Stonecold Soup</b>: <b>Channel (1)</b>, <b>Courageous</b>, and <b>Disciplined</b>",
+            "$text": "At the start of each friendly Player Turn, select one of the following to affect the Chefling's unit. Duration: One Game Round - Lingering. <br>&nbsp;&nbsp;&bull; <b>Bluehoove Goat Stew</b>: +2 Mob, <b>Strider</b> <br>&nbsp;&nbsp;&bull; <b>Trollbear Goulash</b>: <b>Regeneration (6+)</b>, <b>Recover</b> a single HP on a Rank-and-File model in the Chefling's unit.<br>&nbsp;&nbsp;&bull; <b>Stonecold Soup</b>: <b>Channel (1)</b>, <b>Courageous</b>, and <b>Disciplined</b>",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -5849,7 +5849,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Duration: <b>Permanent – Lingering</b>. <br> During Pre-game Selections, you <b>may</b> select any Terrain (X) from: Field, Forest, Ruins, or Water Terrain. <br> All Terrain Features following the rules for X are <b>Dangerous Terrain (6+)</b> instead of any other instance of Dangerous Terrain. <br> In addition, friendly models with Goblin gain <b>Strider (X)</b>.",
+            "$text": "Duration: <b>Permanent – Lingering</b>. <br> During Pre-game Selections, you <b>may</b> choose any Terrain (X) from: Field, Forest, Ruins, or Water Terrain. <br> All Terrain Features following the rules for X are <b>Dangerous Terrain (6+)</b> instead of any other instance of Dangerous Terrain. <br> In addition, friendly models with Goblin gain <b>Strider (X)</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -6088,7 +6088,7 @@
         "characteristics": [
           {
             "name": "Attack Attribute",
-            "$text": "When models in a unit make a dice roll of the type defined in brackets (X), after seeing the result(s) of all simultaneous rolls for X, and after resolving any re-rolls, it may add 2 to X for all simultaneous rolls with this attribute. <br> If this modifier is used, immediately roll a D6 and consult the table below: <br>&nbsp;&nbsp;&bull; <b>1-2 Oops:</b> Change the target of all simultaneous Attacks or a spell with <b>Maniacal Enthusiasm</b> to a friendly unit within range chosen by the controlling player <i>(the model's own unit is always an eligible target)</i>.<br>&nbsp;&nbsp;&bull; <b>3-4 Room for Improvement:</b> After fully resolving the simultaneous attacks or a spell that triggered the roll on this table, the model's unit suffers 3 hits with Str 4, AP 10 and <b>Unmodifiable</b>. <br>&nbsp;&nbsp;&bull; <b>5+ Glorious Success!:</b> No additional effect. If a roll that used Maniacal Enthusiasm was part of a Melee Attack, add +2 to the roll on this table.",
+            "$text": "When models in a unit make a dice roll of the type defined in brackets (X), after seeing the result(s) of all simultaneous rolls for X, and after resolving any re-rolls, it may add 2 to X for all simultaneous rolls with this attribute. <br> If this modifier is used, immediately roll a D6 and consult the table below: <br>&nbsp;&nbsp;&bull; <b>1-2 Oops:</b> Change the target of all simultaneous attacks or spell with <b>Maniacal Enthusiasm</b> to a friendly unit within range, chosen by the controlling player <i>(note: the model's own unit is always an eligible target)</i>. <br>&nbsp;&nbsp;&bull; <b>3-4 Room for Improvement:</b> After fully resolving the simultaneous attacks or spell that triggered the roll on this table, the model's unit suffers 3 hits with Str 4, AP 10, and <b>Unmodifiable</b>. <br>&nbsp;&nbsp;&bull; <b>5+ Glorious Success!:</b> No additional effect. If a roll that used <b>Maniacal Enthusiasm</b> was part of a Melee Attack, add +2 to the roll on this table.",
             "typeId": "bb68-00a7-8cb1-79ba"
           }
         ]
@@ -6148,7 +6148,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Add the following Offensive Model Part to Ancient Dawael:<br><table><thead><tr><th></th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th><th></th></tr></thead><tbody><tr><td>Crow (6)</td><td>1</td><td>2</td><td>2</td><td>0</td><td>4</td><td>Afflict (−1 Combat Resolution)</td></tr></tbody></table>.<br>Ancient Dawael gains <b>Hatred (versus Flying)</b> and <b>Afflict (−1 Def)</b>.<br><b>One use only. Duration: Game Round.</b> <b>May</b> be activated at the start of any Player Turn. Select an enemy unit within 24\" of Ancient Dawael. All models with <b>Fly</b> in the selected unit halve their Charge Range and Mobility, rounding fractions up.",
+            "$text": "Add the following Offensive Model Part to Ancient Dawael:<br><table><thead><tr><th></th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th><th></th></tr></thead><tbody><tr><td>Crow (6)</td><td>1</td><td>2</td><td>2</td><td>0</td><td>4</td><td>Afflict (−1 Combat Resolution)</td></tr></tbody></table>.<br>Ancient Dawael gains <b>Hatred (versus Flying)</b> and <b>Afflict (−1 Def)</b>.<br><b>One use only. Duration: One Game Round.</b> <b>May</b> be activated at the start of any Player Turn. Select an enemy unit within 24\" of Ancient Dawael. All models with <b>Fly</b> in the selected unit halve their Charge Range and Mobility, rounding fractions up.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -6163,7 +6163,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Add the following Offensive Model Part to Ancient Dawael:<br><table><thead><tr><th></th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th><th></th></tr></thead><tbody><tr><td>Viper (6)</td><td>1</td><td>2</td><td>2</td><td>0</td><td>4</td><td>Poison Attacks</td></tr></tbody></table>.<br>Ancient Dawael gains <b>Negate (Poison Attacks)</b>.<br><b>One use only. Duration: Game Round.</b> <b>May</b> be activated at the start of any Player Turn. Friendly units entirely with Sylvan Spirit within 12\" of Ancient Dawael gain: Enemy units in contact with this unit lose <b>Devastating Charge</b>.",
+            "$text": "Add the following Offensive Model Part to Ancient Dawael:<br><table><thead><tr><th></th><th>Att</th><th>Off</th><th>Str</th><th>AP</th><th>Agi</th><th></th></tr></thead><tbody><tr><td>Viper (6)</td><td>1</td><td>2</td><td>2</td><td>0</td><td>4</td><td>Poison Attacks</td></tr></tbody></table>.<br>Ancient Dawael gains <b>Negate (Poison Attacks)</b>.<br><b>One use only. Duration: One Game Round.</b> <b>May</b> be activated at the start of any Player Turn. Friendly units entirely with Sylvan Spirit within 12\" of Ancient Dawael gain: Enemy units in contact with this unit lose <b>Devastating Charge</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -6419,7 +6419,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Whenever the model successfully casts a Spell of Type Augment or Universal on a friendly unit, you <b>may</b> activate <b>Death is only the Beginning</b> on any friendly unit within Range of the spell instead of one of the units the spell was cast on.",
+            "$text": "Whenever the bearer successfully casts a spell of Type Augment or Universal on a friendly unit (whether the Dispell Roll was successful or not), you <b>may</b> activate <b>Death is only the Beginning</b> on any friendly unit within Range of the spell instead of on one of the units that the spell was cast on.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -6615,7 +6615,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the start of each friendly Player Turn, Joulgrim <b>may</b> choose a single friendly unit within 12\" to gain one of the following abilities, with Duration: Game Round. <br>&nbsp;&nbsp;&bull; <b>Supernal Shield:</b> the chosen unit suffers −3 Arm and gains <b>Aegis (5+)</b>. <br>&nbsp;&nbsp;&bull; <b>Unholy Edge:</b> the chosen unit always strikes at Agility Step 0 and gains +1 AP. <br>&nbsp;&nbsp;&bull; <b>The Eight-Point Crown:</b> the chosen unit suffers −1 Str and −1 AP, and gains <b>Stubborn</b> and <b>Unstable</b>.",
+            "$text": "At the start of each friendly Player Turn, Joulgrim <b>may</b> choose a single friendly unit within 12\" to gain one of the following abilities, with Duration: One Game Round. <br>&nbsp;&nbsp;&bull; <b>Supernal Shield:</b> the chosen unit suffers −3 Arm and gains <b>Aegis (5+)</b>. <br>&nbsp;&nbsp;&bull; <b>Unholy Edge:</b> the chosen unit always strikes at Agility Step 0 and gains +1 AP. <br>&nbsp;&nbsp;&bull; <b>The Eight-Point Crown:</b> the chosen unit suffers −1 Str and −1 AP, and gains <b>Stubborn</b> and <b>Unstable</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -6729,7 +6729,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the start of each Melee Phase all models in the Only King's unit gain <b>Dying Blow</b> with duration End of Turn – Lingering. <br> If The Only King is removed as a casualty, all friendly units lose <b>Brood Rivalry</b> with duration Game Round - Lingering.",
+            "$text": "At the start of each Melee Phase all models in the Only King's unit gain <b>Dying Blow</b> with duration End of Turn – Lingering. <br> If The Only King is removed as a casualty, all friendly units lose <b>Brood Rivalry</b> with duration One Game Round - Lingering.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -6868,7 +6868,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "One use only. <b>May</b> be activated at the start of the opponent's Player Turn. For each friendly unit within 12\" and entirely with Sylvan Spirit, any enemy unit in contact with it loses <b>Devastating Charge</b>. Duration: Game Round.",
+            "$text": "One use only. <b>May</b> be activated at the start of the opponent's Player Turn. For each friendly unit within 12\" and entirely with Sylvan Spirit, any enemy unit in contact with it loses <b>Devastating Charge</b>. Duration: One Game Round.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
