@@ -4,7 +4,7 @@
     "id": "3552-6259-4b66-3788",
     "authorName": "NR t9a->bs converter",
     "battleScribeVersion": "2.03",
-    "revision": 19,
+    "revision": 20,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -228,7 +228,25 @@
             "field": "ddef-e0e0-47d7-8268",
             "type": "set",
             "value": 1,
-            "conditions": [{"childId": "f0e4-d463-91d0-6b26", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1}]
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {"childId": "f0e4-d463-91d0-6b26", "field": "selections", "scope": "primary-catalogue", "shared": true, "type": "instanceOf", "value": 1},
+                  {
+                    "childId": "any",
+                    "field": "limit::ea90-6996-33df-993c",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 2000
+                  }
+                ]
+              }
+            ]
           },
           {
             "field": "ddef-e0e0-47d7-8268",
