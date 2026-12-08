@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 474,
+    "revision": 475,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -5299,7 +5299,8 @@
           {"name": "Wizard Master", "id": "e0a9-aa79-0c1b-67df", "hidden": true, "primary": false, "targetId": "c04d-1882-6246-277c"},
           {"name": "General", "id": "1673-84e3-34eb-8a6b", "hidden": true, "primary": false, "targetId": "bf19-2ae3-58d2-5ff5"},
           {"name": "⟨Hgt:1⟩", "id": "c807-5049-4ac6-5f0a", "hidden": true, "primary": false, "targetId": "8ae7-fb8a-bebd-4980"},
-          {"name": "⟨Character⟩", "id": "bea7-842f-5f28-b9d7", "hidden": true, "primary": false, "targetId": "a0c5-3ac0-4d3e-d8a7"}
+          {"name": "⟨Character⟩", "id": "bea7-842f-5f28-b9d7", "hidden": true, "primary": false, "targetId": "a0c5-3ac0-4d3e-d8a7"},
+          {"name": "Battle Standard", "id": "5598-9dc3-9b9c-963d", "hidden": true, "primary": false, "targetId": "7227-7a7f-4b51-86d7"}
         ],
         "constraints": [
           {
@@ -5325,6 +5326,45 @@
             "shared": true,
             "type": "max",
             "value": 820
+          },
+          {
+            "id": "6480-bbd3-5e27-eb6c",
+            "childId": "461c-f192-5e67-6cae",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "An Army List containing {self} cannot include any other Character",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "ab4c-b492-cabb-4cbb",
+            "childId": "0b49-44a3-4bba-69c0",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "An Army List containing {self} cannot include the Monolith of Vitalism",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          },
+          {
+            "id": "5163-7bc5-d872-a3c3",
+            "childId": "7356-6180-6dfe-2458",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "An Army List containing {self} cannot include a Koru Stone",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 820}],

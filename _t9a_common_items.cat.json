@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 11,
+    "revision": 12,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [{"name": "T9A Spells", "id": "5d27-fb56-12ef-b301", "importRootEntries": false, "targetId": "a537-9001-2890-1713", "type": "catalogue"}],
@@ -598,7 +598,7 @@
         "characteristics": [
           {
             "name": "Potions and Scrolls",
-            "$text": "One use only. Duration: End of Phase. <br> <b>May</b> be activated before Draw Flux Card (step 1 of the Magic Phase): the bearer loses all its Learned Spells from its selected Magic Path granted by <b>Wizard Apprentice</b>, <b>Wizard Adept</b>, <b>Wizard Master</b> (the Hereditary Spell, as well as spells granted by other sources, are unaffected). <br> Select a Path of Magic that the bearer could have taken during Build an Army (step 1.B of Battle Preparations): they gain spells from this Path depending on its Wizard level: <br>&nbsp;&nbsp;&bull; Wizard Apprentice: spell #1. <br>&nbsp;&nbsp;&bull; Wizard Adept: spells #1-4. <br>&nbsp;&nbsp;&bull; Wizard Master: spells #1-6. <br> This does not change the bearer's initially chosen Magic Path.",
+            "$text": "One use only. Duration: End of Phase. <br> <b>May</b> be activated before Draw Flux Card (step 1 of the Magic Phase): the bearer replaces all Learned Spells granted by its Wizard level with those it would know if it had chosen another Path of Magic available to it during Build an Army (step 1.B of Battle Preparations). This does not change its chosen Path of Magic.",
             "typeId": "787f-4507-5a22-ddb0"
           }
         ]
@@ -4184,7 +4184,29 @@
             "value": true,
             "conditions": [
               {
-                "childId": "6c7e-be70-e418-112c",
+                "childId": "a71d-a1c0-93ae-9ac5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
+              },
+              {
+                "childId": "0eb6-4350-a18a-a9bf",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
+              },
+              {
+                "childId": "c04d-1882-6246-277c",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
