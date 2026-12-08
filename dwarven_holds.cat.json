@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 377,
+    "revision": 380,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1849,7 +1849,7 @@
         "characteristics": [
           {
             "name": "Abilities",
-            "$text": "Models in the target unit gain +1 to hit. <br> <br> No model can be affected by more than one instance of the same Battle Rune simultaneously.",
+            "$text": "Melee Attacks by models in the target unit gain +1 to hit. <br> <br> No model can be affected by more than one instance of the same Battle Rune simultaneously.",
             "typeId": "5480-0139-15c8-4fe4"
           }
         ]
@@ -2954,7 +2954,7 @@
                         "value": 5000
                       }
                     ]
-                  }
+                  }, {"field":"hidden","type":"set","value":true,"conditions":[{"childId":"aa43-742d-39cd-c25e","field":"selections","includeChildForces":false,"includeChildSelections":true,"percentValue":false,"scope":"roster","shared":true,"type":"atLeast","value":1}]}
                 ]
               }
             ],
@@ -4076,7 +4076,7 @@
                         "value": 5000
                       }
                     ]
-                  }
+                  }, {"field":"hidden","type":"set","value":true,"conditions":[{"childId":"168e-2c83-6402-2e42","field":"selections","includeChildForces":false,"includeChildSelections":true,"percentValue":false,"scope":"roster","shared":true,"type":"atLeast","value":1}]}
                 ]
               }
             ],
@@ -6402,7 +6402,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 520}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 570}],
         "infoLinks": [
           {"name": "Disciplined", "id": "b7fe-3b52-11a1-1521", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
           {"name": "Wonders of the Age", "id": "33c0-66e5-ded6-4db1", "hidden": false, "targetId": "c4e6-204f-b275-4ecf", "type": "profile"},
@@ -6724,7 +6724,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 210}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 230}],
         "infoLinks": [
           {"name": "Light Troops", "id": "d5bc-9eb6-2a00-9307", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
           {
@@ -6806,7 +6806,7 @@
           },
           {"name": "Hand-and-a-Half", "id": "6c55-9458-d6ac-3801", "hidden": false, "targetId": "d3d1-d7f9-db9c-2445", "type": "profile"},
           {"name": "Great Weapon", "id": "1680-fabd-b9cc-d970", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"},
-          {"name": "Hand Weapon", "id": "7d9e-bcc5-38b7-4389", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Shield Wall", "id": "7d9e-bcc5-38b7-4389", "hidden": false, "targetId": "ffdd-c097-445b-6c32", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -6855,7 +6855,7 @@
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
-              {"name": "Rules", "$text": "Shield, The Aleward Crew, Aegis (3+, against Flaming Attacks)", "typeId": "d032-8573-dd82-d2a7"}
+              {"name": "Rules", "$text": "Shield, The Aleward Crew, Aegis (3+, against Flaming Attacks), Shield Wall", "typeId": "d032-8573-dd82-d2a7"}
             ]
           },
           {
@@ -7641,7 +7641,7 @@
                   {"name": "Height", "$text": "1", "typeId": "7606-12ef-d609-88b4"},
                   {"name": "Type", "$text": "Dwarf,\n\t\tMetal Armour", "typeId": "9b0f-0212-9927-48e3"},
                   {"name": "Base", "$text": "20×20", "typeId": "a8c6-520e-1327-a8bc"},
-                  {"name": "Rarity", "$text": "Regular", "typeId": "117e-0987-cb97-4ccc"}
+                  {"name": "Rarity", "$text": "Common", "typeId": "117e-0987-cb97-4ccc"}
                 ]
               }
             ],
@@ -9487,7 +9487,7 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "min",
-                    "value": 1
+                    "value": 0
                   },
                   {
                     "id": "e2ac-45d9-1e25-fdbe",
@@ -10517,13 +10517,13 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Grind Attack (3D3)"}]
           },
           {
-            "name": "Devastating Charge",
+            "name": "Impact Hits",
             "id": "05c4-a215-c160-843a",
             "hidden": false,
-            "targetId": "e052-9518-2b65-26d1",
+            "targetId": "dea2-4563-ee71-4004",
             "type": "profile",
             "modifiers": [
-              {"field": "name", "type": "set", "value": "Devastating Charge (10 Ag)"},
+              {"field": "name", "type": "set", "value": "Impact Hits (3D3)"},
               {
                 "affects": "self.profiles.8866-c1db-bbd4-c13e",
                 "comment": "<conditional> Charging (Devastating Charge)",
@@ -10531,7 +10531,7 @@
                 "position": "1",
                 "scope": "non-upgrade-entry-self",
                 "type": "increment",
-                "value": 10
+                "value": 0
               },
               {
                 "affects": "entries.recursive.profiles.8866-c1db-bbd4-c13e",
@@ -10540,7 +10540,7 @@
                 "position": "1",
                 "scope": "non-upgrade-entry-self",
                 "type": "increment",
-                "value": 10,
+                "value": 0,
                 "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
               }
             ]
@@ -10648,7 +10648,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Grind Attack (3D3), Devastating Charge (10 Ag), Forge Repeater", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Grind Attack (3D3), Impact Hits (3D3), Forge Repeater", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Construct", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -11017,7 +11017,7 @@
                     "scope": "parent",
                     "shared": true,
                     "type": "min",
-                    "value": 1
+                    "value": 0
                   },
                   {
                     "id": "f0b6-3512-c160-b615",
@@ -12665,7 +12665,7 @@
         "name": "Dinaz Betegoz, Master of the Guild of Lorekeepers",
         "id": "6c3d-df2c-bd18-cee0",
         "collective": true,
-        "hidden": false,
+        "hidden": true,
         "type": "mount",
         "categoryLinks": [
           {"name": "⟨Hgt:1⟩", "id": "9222-d6ba-6ec7-c8e7", "hidden": true, "primary": false, "targetId": "8ae7-fb8a-bebd-4980"},
@@ -13750,7 +13750,7 @@
         "name": "Runic Standard of Swiftness",
         "id": "59cd-5dbb-aece-0642",
         "collective": true,
-        "hidden": false,
+        "hidden": true,
         "type": "upgrade",
         "constraints": [
           {
@@ -15159,7 +15159,7 @@
             "name": "Runic Standard of Swiftness",
             "id": "564f-d1df-b37c-536d",
             "collective": true,
-            "hidden": false,
+            "hidden": true,
             "sortIndex": 3,
             "targetId": "59cd-5dbb-aece-0642",
             "type": "selectionEntry",

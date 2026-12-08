@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 410,
+    "revision": 415,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2721,7 +2721,6 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Commanding Presence (6”, Insignificant)"}]
           },
           {"name": "Disciplined", "id": "4d72-3475-9f64-765f", "hidden": false, "targetId": "4d3f-19f0-b319-2c54", "type": "profile"},
-          {"name": "Keys to the Citadel", "id": "7382-a8c0-d104-30cc", "hidden": false, "targetId": "25e0-fb6a-c098-9782", "type": "profile"},
           {"name": "Infernal Armour", "id": "a1d6-b955-b1c4-424e", "hidden": false, "targetId": "a18d-888e-f8fb-bc49", "type": "profile"},
           {
             "name": "First Strike",
@@ -3252,7 +3251,7 @@
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "5+"}]
                   }
                 ]
-              }
+              }, {"name": "Keys to the Citadel", "id": "0207-0a7b-4ed0-17bd", "collective": true, "hidden": false, "sortIndex": 3, "type": "upgrade", "constraints": [{"id":"4e39-0c86-958a-980b","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Keys to the Citadel","id":"99b8-7361-7f38-2980","hidden":false,"targetId":"25e0-fb6a-c098-9782","type":"profile"}]}
             ],
             "selectionEntryGroups": [
               {
@@ -9172,10 +9171,10 @@
             "scope": "parent",
             "shared": true,
             "type": "max",
-            "value": 700
+            "value": 770
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 700}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 770}],
         "infoLinks": [
           {"name": "Fearless", "id": "7532-2e53-b8c2-96d4", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Full Steam Ahead!", "id": "c6f8-993d-303f-5015", "hidden": false, "targetId": "4fa7-2dc0-b986-7025", "type": "profile"},
@@ -9193,7 +9192,7 @@
             "targetId": "e052-9518-2b65-26d1",
             "type": "profile",
             "modifiers": [
-              {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP, 10 Ag)"},
+              {"field": "name", "type": "set", "value": "Devastating Charge (1 St, 1 AP)"},
               {
                 "affects": "self.profiles.199a-bbff-b7b1-7b2a",
                 "comment": "<conditional> Charging (Devastating Charge)",
@@ -9239,7 +9238,7 @@
                 "position": "1",
                 "scope": "non-upgrade-entry-self",
                 "type": "increment",
-                "value": 10
+                "value": 0
               },
               {
                 "affects": "entries.recursive.profiles.199a-bbff-b7b1-7b2a",
@@ -9248,7 +9247,7 @@
                 "position": "1",
                 "scope": "non-upgrade-entry-self",
                 "type": "increment",
-                "value": 10,
+                "value": 0,
                 "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
               }
             ]
@@ -9261,8 +9260,8 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Grind Attack (3D3)"}]
           },
-          {"name": "Hand Weapon", "id": "2900-ee7b-f8a9-ee89", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
-          {"name": "Innate Weapons", "id": "bb04-03ce-bdec-e658", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}
+          {"name": "Impact Hits (3D3)", "id": "2900-ee7b-f8a9-ee89", "hidden": false, "targetId": "dea2-4563-ee71-4004", "type": "profile"},
+          {"name": "Innate Weapons", "id": "bb04-03ce-bdec-e658", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}, {"name":"Courageous","id":"24ad-7dba-66b3-3568","hidden":false,"targetId":"1920-25d1-8372-a182","type":"profile"}, {"name":"Quick to Fire","id":"314d-8433-6b01-7980","hidden":false,"targetId":"2345-dbae-7e58-bba2","type":"profile"}
         ],
         "modifiers": [
           {
@@ -9298,7 +9297,7 @@
               {"name": "Rsr", "$text": "", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Fearless, Full Steam Ahead!, The Riddle of Peace, Solitary, Stubborn, Terror, Unstable, Wizard Master",
+                "$text": "Fearless, Full Steam Ahead!, The Riddle of Peace, Solitary, Stubborn, Terror, Unstable, Wizard Master, Courageous",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -9310,10 +9309,10 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "8", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "6", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "1", "typeId": "5db0-f74c-6a2c-a250"},
-              {"name": "Res", "$text": "8", "typeId": "29f8-d428-4518-3108"},
-              {"name": "Arm", "$text": "4", "typeId": "00fe-697b-eb17-c206"},
+              {"name": "Res", "$text": "6", "typeId": "29f8-d428-4518-3108"},
+              {"name": "Arm", "$text": "6", "typeId": "00fe-697b-eb17-c206"},
               {"name": "Aeg", "$text": "", "typeId": "b65c-53d9-5645-341f"},
               {"name": "Rules", "$text": "", "typeId": "d032-8573-dd82-d2a7"}
             ]
@@ -9346,7 +9345,7 @@
               {"name": "Str", "$text": "5", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "2", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Devastating Charge (1 St, 1 AP, 10 Ag), Grind Attack (3D3)", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Devastating Charge (1 St, 1 AP), Grind Attack (3D3), Impact Hits (3D3), Quick to Fire", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Construct, Metal Armour", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           },
@@ -9620,7 +9619,7 @@
                 "infoLinks": [{"name": "Hand Weapon", "id": "e510-a1d1-2661-8692", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
-          }
+          }, {"name": "Magic Options", "id": "2735-d49c-2234-e694", "collective": true, "hidden": false, "sortIndex": 0, "constraints": [{"id":"5718-a4b9-bfa2-d075","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}, {"id":"09de-a6f5-2d7c-159c","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"min","value":1}], "selectionEntries": [{"name": "Curse of Nezibkesh (Hereditary Spell)", "id": "c218-4446-6052-afd7", "collective": true, "hidden": false, "sortIndex": 1, "type": "upgrade", "constraints": [{"id":"a637-069d-4233-a2bd","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Curse of Nezibkesh","id":"f0d4-6e4b-281b-6e4e","hidden":false,"targetId":"f14a-f13a-3882-f41f","type":"profile"}]}]}
         ]
       },
       {
@@ -9652,7 +9651,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 540}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 620}],
         "infoLinks": [
           {"name": "Fly", "id": "4b7b-509a-8a3a-b2e7", "hidden": false, "targetId": "1c37-18a9-53c1-2636", "type": "profile"},
           {"name": "Light Troops", "id": "94da-b907-9f26-dc45", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"},
@@ -10043,7 +10042,7 @@
               {
                 "field": "e0c2-9268-af55-d94c",
                 "type": "set",
-                "value": 25,
+                "value": 40,
                 "conditions": [
                   {
                     "childId": "98c5-a3b6-2183-3fba",
@@ -10472,7 +10471,7 @@
               {
                 "field": "7b9c-dd4c-e353-63ab",
                 "type": "set",
-                "value": 20,
+                "value": 25,
                 "conditions": [
                   {
                     "childId": "aa1f-b8c5-e299-b5f8",
@@ -10490,7 +10489,7 @@
               {
                 "field": "7b9c-dd4c-e353-63ab",
                 "type": "set",
-                "value": 20,
+                "value": 25,
                 "conditions": [
                   {
                     "childId": "38ce-9713-5b78-f2f2",
@@ -13985,7 +13984,7 @@
                 "value": 15
               }
             ],
-            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 14}, {"name": "Black Powder", "typeId": "1bd0-da8e-8993-9602", "value": 0.5}],
+            "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 14}, {"name": "Black Powder", "typeId": "1bd0-da8e-8993-9602", "value": 1}],
             "infoLinks": [
               {"name": "Feigned Flight", "id": "3e21-0968-b1fc-67b0", "hidden": false, "targetId": "4d61-e27e-f944-3047", "type": "profile"},
               {"name": "Hit and Run", "id": "c9ad-83a7-3d1e-b9e7", "hidden": false, "targetId": "080c-0df2-52c0-2099", "type": "profile"},
@@ -14004,7 +14003,7 @@
               },
               {"name": "Oil Flasks", "id": "057c-44f9-bd75-c624", "hidden": false, "targetId": "b63b-f3a0-26e9-9f66", "type": "profile"},
               {
-                "name": "Cavalry Bow",
+                "name": "Cavalry Shortbow",
                 "id": "1faf-02e4-71d9-84b8",
                 "hidden": false,
                 "targetId": "9dcd-5d4a-3d24-8d0a",
@@ -14057,7 +14056,7 @@
                   {"name": "Str", "$text": "4", "typeId": "12ea-f281-a7e1-3e1f"},
                   {"name": "AP", "$text": "1", "typeId": "5b66-2cef-4a23-a567"},
                   {"name": "Agi", "$text": "3", "typeId": "7a92-d09f-2671-cf10"},
-                  {"name": "Rules", "$text": "Oil Flasks, Rally and Shoot, Cavalry Bow, Light Lance", "typeId": "b4ba-0abc-3bab-171b"},
+                  {"name": "Rules", "$text": "Oil Flasks, Rally and Shoot, Cavalry Shortbow, Light Lance", "typeId": "b4ba-0abc-3bab-171b"},
                   {"name": "Tags", "$text": "Vassal, Light Armour", "typeId": "6079-9ce5-90ed-8c32"}
                 ]
               }
@@ -21460,7 +21459,7 @@
             "name": "Magical Heirloom",
             "id": "3a1c-a205-637b-93bb",
             "collective": true,
-            "hidden": false,
+            "hidden": true,
             "sortIndex": 7,
             "targetId": "b06b-10c4-6704-ea6e",
             "type": "selectionEntry",

@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 442,
+    "revision": 447,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -899,7 +899,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "When the model part allocates Attacks in Melee, it <b>may</b> choose to exchange all of its Standard Melee Attacks for a<br> <b>Grind Attack (HP*, Str 10, AP 10, Magical Attacks, Psychic Attacks, and Unmodifiable)</b> <br> *The number of hits is equal to the model's current number of HP",
+            "$text": "At the model part's Agility Step, it <b>may</b> choose to exchange all of its Standard Melee Attacks for a single<br> <b>Grind Attack (HP* hits, Str 10, AP 10, Magical Attacks, Psychic Attacks, Unmodifiable)</b> <br> *The number of hits is equal to the model's current number of HP",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1024,7 +1024,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Uncommon. <b>Must</b> include at least 1.<br> Whenever the model successfully casts <i>Arise!</i>, after resolving the spell's effect, select a friendly unit within 18\" of the Caster. A single Health Pool in the target <b>Raises</b> 1 HP. <br>Attachable Models and Height 4-5 models with Solitary can only <b>Recover</b> 1 HP from Gates of the Netherworld each Magic Phase.",
+            "$text": "Uncommon. <b>Must</b> include at least 1.<br> Whenever the model successfully casts <i>Arise!</i> (Hereditary Spell) without it being dispelled, after resolving the spell's effect, select a friendly unit within 18\" of the Caster: the selected unit's Rank-and-File Health Pool <b>Raises</b> 1 HP, or any Health Pool in the selected unit <b>Recovers</b> 1 HP. <br>Attachable Models and Height 4-5 models with Solitary can only <b>Recover</b> 1 HP from Gates of the Netherworld each Magic Phase.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -8139,7 +8139,6 @@
         "hidden": false,
         "type": "model",
         "categoryLinks": [
-          {"name": "General", "id": "4e20-7f46-8e19-25d9", "hidden": true, "primary": false, "targetId": "bf19-2ae3-58d2-5ff5"},
           {"name": "Vampire", "id": "9df9-0c02-fff8-4cd3", "hidden": true, "primary": false, "targetId": "2722-c79b-f893-b573"},
           {"name": "⟨Hgt:1⟩", "id": "89e0-9786-5e44-90d0", "hidden": true, "primary": false, "targetId": "8ae7-fb8a-bebd-4980"},
           {"name": "⟨Character⟩", "id": "9418-59f2-bb46-54ed", "hidden": true, "primary": false, "targetId": "a0c5-3ac0-4d3e-d8a7"}
@@ -8159,16 +8158,16 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 330}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 345}],
         "infoLinks": [
           {"name": "Autonomous", "id": "966e-1b30-8a31-96b1", "hidden": false, "targetId": "3a50-4b2b-0ecb-9edb", "type": "profile"},
           {"name": "Fearless", "id": "aac1-3ffc-fcaf-aeca", "hidden": false, "targetId": "1828-bd11-103d-91e1", "type": "profile"},
           {"name": "Undead", "id": "4a95-4b78-3c56-aed3", "hidden": false, "targetId": "2168-fbbf-3b09-e0bd", "type": "profile"},
           {"name": "Unstable", "id": "e98e-dd7b-137a-4d7c", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
           {"name": "Sangreal", "id": "6ad6-573d-be84-7796", "hidden": false, "targetId": "bbcc-83db-ad36-7be2", "type": "profile"},
-          {"name": "General", "id": "214a-b889-c148-f3a7", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"},
-          {"name": "The Dead Arise", "id": "6cf0-ab25-8445-3c37", "hidden": false, "targetId": "4993-61b2-4078-ce2a", "type": "profile"},
-          {"name": "Gates of the Netherworld", "id": "50e9-8d66-9391-c735", "hidden": false, "targetId": "3199-215a-a517-f3e1", "type": "profile"},
+          {"name": "General", "id": "214a-b889-c148-f3a7", "hidden": true, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"},
+          {"name": "The Dead Arise", "id": "6cf0-ab25-8445-3c37", "hidden": true, "targetId": "4993-61b2-4078-ce2a", "type": "profile"},
+          {"name": "Gates of the Netherworld", "id": "50e9-8d66-9391-c735", "hidden": true, "targetId": "3199-215a-a517-f3e1", "type": "profile"},
           {
             "name": "Distracting",
             "id": "f172-24ad-c468-bcd1",
@@ -8216,7 +8215,7 @@
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Autonomous, Fearless, Undead, Unstable, Sangreal, General, The Dead Arise, Gates of the Netherworld",
+                "$text": "Autonomous, Fearless, Undead, Unstable, Sangreal",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -8360,7 +8359,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 600}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 640}],
         "infoLinks": [
           {"name": "Coven of Skulls", "id": "20e2-89b9-ef0a-9794", "hidden": false, "targetId": "920b-30ca-d928-02a6", "type": "profile"},
           {"name": "Ever Growing", "id": "3418-1a99-df1c-9f53", "hidden": false, "targetId": "347f-3517-c833-9b32", "type": "profile"},
@@ -8378,7 +8377,7 @@
           {"name": "Unstable", "id": "6e06-e88b-8014-d984", "hidden": false, "targetId": "27a0-dd7f-eb46-2ae8", "type": "profile"},
           {"name": "Solitary", "id": "cadf-75b0-ee7d-d4b7", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"},
           {"name": "Terror", "id": "a837-d2b1-a2c0-42f1", "hidden": false, "targetId": "a9bd-bc07-942c-44c3", "type": "profile"},
-          {"name": "Horror", "id": "bf14-53a3-49d3-9d2a", "hidden": false, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
+          {"name": "Horror", "id": "bf14-53a3-49d3-9d2a", "hidden": true, "targetId": "4ed8-d540-95a8-0d61", "type": "profile"},
           {"name": "Gates of the Netherworld", "id": "9e55-822f-1aa0-09e0", "hidden": false, "targetId": "3199-215a-a517-f3e1", "type": "profile"},
           {"name": "Wizard Master", "id": "9788-4180-f0a9-010a", "hidden": false, "targetId": "d9b2-b78b-6ad9-6d70", "type": "profile"},
           {
@@ -8434,7 +8433,7 @@
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Coven of Skulls, Ever Growing, Awaken (Skeletons, Zombies), Autonomous, Fearless, Undead, Unstable, Solitary, Terror, Horror, Gates of the Netherworld, Wizard Master",
+                "$text": "Coven of Skulls, Ever Growing, Awaken (Skeletons, Zombies), Autonomous, Fearless, Undead, Unstable, Solitary, Terror, Gates of the Netherworld, Wizard Master",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -8446,7 +8445,7 @@
             "typeId": "14a5-b185-3b44-763b",
             "typeName": "Defensive",
             "characteristics": [
-              {"name": "HP", "$text": "8", "typeId": "78b5-478f-5615-ac81"},
+              {"name": "HP", "$text": "7", "typeId": "78b5-478f-5615-ac81"},
               {"name": "Def", "$text": "3", "typeId": "5db0-f74c-6a2c-a250"},
               {"name": "Res", "$text": "5", "typeId": "29f8-d428-4518-3108"},
               {"name": "Arm", "$text": "1", "typeId": "00fe-697b-eb17-c206"},
@@ -8455,7 +8454,7 @@
             ]
           },
           {
-            "name": "The Collective of Varyag the Sainted",
+            "name": "Varyag",
             "id": "6a1e-d0e1-462c-6753",
             "hidden": false,
             "typeId": "462e-145c-42af-7edc",
@@ -8740,7 +8739,7 @@
                 "infoLinks": [{"name": "Hand Weapon", "id": "7fc2-f0ad-5ddf-609a", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
-          }
+          }, {"name": "Magic Options", "id": "4752-2d68-7c75-dc55", "collective": true, "hidden": false, "sortIndex": 0, "constraints": [{"id":"796b-f8b0-6a47-ccd0","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}, {"id":"c23a-bc52-629d-a638","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"min","value":1}], "selectionEntries": [{"name": "Arise! (Hereditary Spell)", "id": "d6e8-1995-31b6-d7e6", "collective": true, "hidden": false, "sortIndex": 1, "type": "upgrade", "constraints": [{"id":"d1c7-b0fb-bd46-2d38","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Arise!","id":"b820-8a73-1c14-1a8b","hidden":false,"targetId":"304d-84e6-dc7d-fe5a","type":"profile"}]}]}
         ]
       },
       {
@@ -12214,7 +12213,7 @@
           },
           {"name": "Hand Weapon", "id": "e51d-4c72-9d1a-8837", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
           {"name": "Stubborn", "id": "f724-3438-7da6-1cda", "hidden": false, "targetId": "3548-a07b-4078-aea4", "type": "profile"},
-          {"name": "Magical Attacks", "id": "a53e-d49e-f614-e71c", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"}
+          {"name": "Magical Attacks", "id": "a53e-d49e-f614-e71c", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"}, {"name":"Great Weapon","id":"f2c8-0e49-84a8-73ae","hidden":false,"targetId":"404b-7330-b333-3778","type":"profile"}
         ],
         "modifiers": [
           {
@@ -12334,7 +12333,7 @@
               {"name": "Str", "$text": "3", "typeId": "12ea-f281-a7e1-3e1f"},
               {"name": "AP", "$text": "4", "typeId": "5b66-2cef-4a23-a567"},
               {"name": "Agi", "$text": "2", "typeId": "7a92-d09f-2671-cf10"},
-              {"name": "Rules", "$text": "Magical Attacks", "typeId": "b4ba-0abc-3bab-171b"},
+              {"name": "Rules", "$text": "Magical Attacks, Great Weapon", "typeId": "b4ba-0abc-3bab-171b"},
               {"name": "Tags", "$text": "Spirit", "typeId": "6079-9ce5-90ed-8c32"}
             ]
           }
@@ -16046,7 +16045,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 110}],
+        "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 100}],
         "infoLinks": [{"name": "Necromantic Staff", "id": "34f6-9d85-2a0f-a776", "hidden": false, "targetId": "11f0-b30f-541b-6ffa", "type": "profile"}],
         "modifiers": [
           {
@@ -17958,7 +17957,7 @@
           {
             "field": "hidden",
             "type": "set",
-            "value": true,
+            "value": false,
             "conditions": [
               {
                 "childId": "db21-6ca1-547b-551a",
@@ -18631,7 +18630,7 @@
             "name": "Magical Heirloom",
             "id": "5a46-966b-07f6-0c1e",
             "collective": true,
-            "hidden": false,
+            "hidden": true,
             "sortIndex": 8,
             "targetId": "b06b-10c4-6704-ea6e",
             "type": "selectionEntry",
