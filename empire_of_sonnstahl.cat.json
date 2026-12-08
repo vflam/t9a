@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 391,
+    "revision": 392,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -5997,7 +5997,7 @@
             ],
             "entryLinks": [
               {
-                "name": "Horse and Light Troops",
+                "name": "Horse",
                 "id": "6305-a4e3-70a8-35f9",
                 "collective": true,
                 "hidden": false,
@@ -6018,8 +6018,10 @@
                     "value": 1
                   }
                 ],
-                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}]
-              , "infoLinks": [{"name":"Light Troops","id":"f433-1fa4-b983-1a99","hidden":false,"targetId":"dd07-03b5-b815-4b63","type":"profile"}]}
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
+                "infoLinks": [{"name": "Light Troops", "id": "f433-1fa4-b983-1a99", "hidden": false, "targetId": "dd07-03b5-b815-4b63", "type": "profile"}],
+                "modifiers": [{"field": "name", "type": "set", "value": "Horse and Light Troops"}]
+              }
             ],
             "selectionEntries": [
               {
@@ -7538,7 +7540,56 @@
                 "infoLinks": [{"name": "Hand Weapon", "id": "dcc3-988e-c4ce-7a76", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
-          }, {"name": "Leadership Options", "id": "f4c3-8721-5fb5-e6af", "collective": true, "hidden": false, "sortIndex": 0, "constraints": [{"id":"702d-e1a1-141d-5b03","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "selectionEntries": [{"name": "General", "id": "011b-77d9-a3d8-cb82", "collective": true, "hidden": false, "sortIndex": 1, "type": "upgrade", "constraints": [{"id":"cf7e-27fb-4c21-fdcb","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"General","id":"137e-60bf-c22f-b866","hidden":false,"targetId":"1afe-86a1-0e4a-a285","type":"profile"}], "categoryLinks": [{"name":"General","id":"351c-1940-f938-f516","hidden":true,"primary":false,"targetId":"fffd-0772-fb48-80fb"}, {"name":"General","id":"2c2d-a195-4350-7368","hidden":true,"primary":false,"targetId":"bf19-2ae3-58d2-5ff5"}]}]}
+          },
+          {
+            "name": "Leadership Options",
+            "id": "f4c3-8721-5fb5-e6af",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 0,
+            "constraints": [
+              {
+                "id": "702d-e1a1-141d-5b03",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "General",
+                "id": "011b-77d9-a3d8-cb82",
+                "collective": true,
+                "hidden": false,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "categoryLinks": [
+                  {"name": "General", "id": "351c-1940-f938-f516", "hidden": true, "primary": false, "targetId": "fffd-0772-fb48-80fb"},
+                  {"name": "General", "id": "2c2d-a195-4350-7368", "hidden": true, "primary": false, "targetId": "bf19-2ae3-58d2-5ff5"}
+                ],
+                "constraints": [
+                  {
+                    "id": "cf7e-27fb-4c21-fdcb",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "General", "id": "137e-60bf-c22f-b866", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -12875,7 +12926,15 @@
           },
           {"name": "Steam Cannon", "id": "0a45-9774-7c08-fbd4", "hidden": false, "targetId": "2156-c180-55b8-71b4", "type": "profile"},
           {"name": "Innate Weapons", "id": "afe7-ad3b-fb73-4ae8", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
-          {"name": "Courageous", "id": "c6f3-a5f2-849e-e7db", "hidden": false, "targetId": "1920-25d1-8372-a182", "type": "profile"}, {"name":"Impact Hits","id":"637f-549e-21fb-c81a","hidden":false,"targetId":"dea2-4563-ee71-4004","type":"profile","modifiers":[{"field":"name","type":"set","value":"Impact Hits (3D3)"}]}
+          {"name": "Courageous", "id": "c6f3-a5f2-849e-e7db", "hidden": false, "targetId": "1920-25d1-8372-a182", "type": "profile"},
+          {
+            "name": "Impact Hits",
+            "id": "637f-549e-21fb-c81a",
+            "hidden": false,
+            "targetId": "dea2-4563-ee71-4004",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (3D3)"}]
+          }
         ],
         "modifiers": [
           {

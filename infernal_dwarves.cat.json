@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 415,
+    "revision": 416,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3251,7 +3251,30 @@
                     "modifiers": [{"field": "ac5e-bed6-2a99-99d3", "type": "set", "value": "5+"}]
                   }
                 ]
-              }, {"name": "Keys to the Citadel", "id": "0207-0a7b-4ed0-17bd", "collective": true, "hidden": false, "sortIndex": 3, "type": "upgrade", "constraints": [{"id":"4e39-0c86-958a-980b","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Keys to the Citadel","id":"99b8-7361-7f38-2980","hidden":false,"targetId":"25e0-fb6a-c098-9782","type":"profile"}]}
+              },
+              {
+                "name": "Keys to the Citadel",
+                "id": "0207-0a7b-4ed0-17bd",
+                "collective": true,
+                "hidden": false,
+                "sortIndex": 3,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "4e39-0c86-958a-980b",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Keys to the Citadel", "id": "99b8-7361-7f38-2980", "hidden": false, "targetId": "25e0-fb6a-c098-9782", "type": "profile"}]
+              }
             ],
             "selectionEntryGroups": [
               {
@@ -9260,8 +9283,17 @@
             "type": "profile",
             "modifiers": [{"field": "name", "type": "set", "value": "Grind Attack (3D3)"}]
           },
-          {"name": "Impact Hits (3D3)", "id": "2900-ee7b-f8a9-ee89", "hidden": false, "targetId": "dea2-4563-ee71-4004", "type": "profile"},
-          {"name": "Innate Weapons", "id": "bb04-03ce-bdec-e658", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"}, {"name":"Courageous","id":"24ad-7dba-66b3-3568","hidden":false,"targetId":"1920-25d1-8372-a182","type":"profile"}, {"name":"Quick to Fire","id":"314d-8433-6b01-7980","hidden":false,"targetId":"2345-dbae-7e58-bba2","type":"profile"}
+          {
+            "name": "Impact Hits",
+            "id": "2900-ee7b-f8a9-ee89",
+            "hidden": false,
+            "targetId": "dea2-4563-ee71-4004",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Impact Hits (3D3)"}]
+          },
+          {"name": "Innate Weapons", "id": "bb04-03ce-bdec-e658", "hidden": false, "targetId": "9938-bd60-6310-69d8", "type": "profile"},
+          {"name": "Courageous", "id": "24ad-7dba-66b3-3568", "hidden": false, "targetId": "1920-25d1-8372-a182", "type": "profile"},
+          {"name": "Quick to Fire", "id": "314d-8433-6b01-7980", "hidden": false, "targetId": "2345-dbae-7e58-bba2", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -9619,7 +9651,63 @@
                 "infoLinks": [{"name": "Hand Weapon", "id": "e510-a1d1-2661-8692", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
-          }, {"name": "Magic Options", "id": "2735-d49c-2234-e694", "collective": true, "hidden": false, "sortIndex": 0, "constraints": [{"id":"5718-a4b9-bfa2-d075","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}, {"id":"09de-a6f5-2d7c-159c","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"min","value":1}], "selectionEntries": [{"name": "Curse of Nezibkesh (Hereditary Spell)", "id": "c218-4446-6052-afd7", "collective": true, "hidden": false, "sortIndex": 1, "type": "upgrade", "constraints": [{"id":"a637-069d-4233-a2bd","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Curse of Nezibkesh","id":"f0d4-6e4b-281b-6e4e","hidden":false,"targetId":"f14a-f13a-3882-f41f","type":"profile"}]}]}
+          },
+          {
+            "name": "Magic Options",
+            "id": "2735-d49c-2234-e694",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 0,
+            "constraints": [
+              {
+                "id": "5718-a4b9-bfa2-d075",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "09de-a6f5-2d7c-159c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Curse of Nezibkesh (Hereditary Spell)",
+                "id": "c218-4446-6052-afd7",
+                "collective": true,
+                "hidden": false,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "a637-069d-4233-a2bd",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Curse of Nezibkesh", "id": "f0d4-6e4b-281b-6e4e", "hidden": false, "targetId": "f14a-f13a-3882-f41f", "type": "profile"}]
+              }
+            ]
+          }
         ]
       },
       {

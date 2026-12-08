@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 468,
+    "revision": 469,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2967,7 +2967,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                "infoLinks": [{"name": "Skink Mentor", "id": "7f39-91e7-2525-00bc", "hidden": false, "targetId": "963a-abd7-2508-10a5", "type": "profile"}, {"name":"Halberd","id":"d590-02f3-4f37-a1ea","hidden":false,"targetId":"42b4-4d10-2466-39ce","type":"profile"}]
+                "infoLinks": [
+                  {"name": "Skink Mentor", "id": "7f39-91e7-2525-00bc", "hidden": false, "targetId": "963a-abd7-2508-10a5", "type": "profile"},
+                  {"name": "Halberd", "id": "d590-02f3-4f37-a1ea", "hidden": false, "targetId": "42b4-4d10-2466-39ce", "type": "profile"}
+                ]
               },
               {
                 "name": "Tegu Mentor",
@@ -7090,7 +7093,14 @@
             "modifiers": [{"field": "name", "type": "set", "value": "Grind Attack (D3+1, 6 St, 2 AP, Unmodifiable, Lightning Attacks)"}]
           },
           {"name": "Storm Crystal", "id": "8ead-6c38-5478-caaa", "hidden": false, "targetId": "adf0-f427-c273-7839", "type": "profile"},
-          {"name": "Channel (1)", "id": "7070-e332-e6fb-b8df", "hidden": false, "targetId": "567f-791d-630b-f1d6", "type": "profile"}
+          {
+            "name": "Channel",
+            "id": "7070-e332-e6fb-b8df",
+            "hidden": false,
+            "targetId": "567f-791d-630b-f1d6",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Channel (1)"}]
+          }
         ],
         "modifiers": [
           {
@@ -7432,7 +7442,63 @@
                 "infoLinks": [{"name": "Hand Weapon", "id": "5187-82d5-67f2-c2eb", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
-          }, {"name": "Magic Options", "id": "5ad0-395d-a084-f3b2", "collective": true, "hidden": false, "sortIndex": 0, "constraints": [{"id":"b63f-3e4a-4a83-e52a","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}, {"id":"3690-d8f4-e6e4-b607","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"min","value":1}], "selectionEntries": [{"name": "Life Finds a Way (Hereditary Spell)", "id": "2939-14ae-500b-14a1", "collective": true, "hidden": false, "sortIndex": 1, "type": "upgrade", "constraints": [{"id":"bd4a-0674-7b32-890e","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Life Finds a Way","id":"b5fb-553c-78b2-ba7b","hidden":false,"targetId":"5cea-c820-6a7d-418e","type":"profile"}]}]}
+          },
+          {
+            "name": "Magic Options",
+            "id": "5ad0-395d-a084-f3b2",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 0,
+            "constraints": [
+              {
+                "id": "b63f-3e4a-4a83-e52a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "3690-d8f4-e6e4-b607",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Life Finds a Way (Hereditary Spell)",
+                "id": "2939-14ae-500b-14a1",
+                "collective": true,
+                "hidden": false,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "bd4a-0674-7b32-890e",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Life Finds a Way", "id": "b5fb-553c-78b2-ba7b", "hidden": false, "targetId": "5cea-c820-6a7d-418e", "type": "profile"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7443,7 +7509,8 @@
         "type": "model",
         "categoryLinks": [
           {"name": "⟨Hgt:3⟩", "id": "843d-40a6-9f2c-c051", "hidden": true, "primary": false, "targetId": "8425-1339-fedd-7297"},
-          {"name": "⟨Character⟩", "id": "d300-013f-8bfd-dbcd", "hidden": true, "primary": false, "targetId": "a0c5-3ac0-4d3e-d8a7"}, {"name":"Wizard","id":"b3f4-7e64-763b-a900","hidden":true,"primary":false,"targetId":"6c7e-be70-e418-112c"}
+          {"name": "⟨Character⟩", "id": "d300-013f-8bfd-dbcd", "hidden": true, "primary": false, "targetId": "a0c5-3ac0-4d3e-d8a7"},
+          {"name": "Wizard", "id": "b3f4-7e64-763b-a900", "hidden": true, "primary": false, "targetId": "6c7e-be70-e418-112c"}
         ],
         "constraints": [
           {
@@ -7486,7 +7553,14 @@
           },
           {"name": "Violence of the Storm", "id": "cc03-5a17-0df3-746f", "hidden": false, "targetId": "5104-c0fb-66c0-b430", "type": "profile"},
           {"name": "Tooth and Claw", "id": "d299-e6a3-280d-6c92", "hidden": false, "targetId": "8e23-b4f4-7933-d5a7", "type": "profile"},
-          {"name": "Life Finds a Way (Hereditary Spell)", "id": "840a-b9a2-6de3-490e", "hidden": true, "targetId": "5cea-c820-6a7d-418e", "type": "profile"}
+          {
+            "name": "Life Finds a Way",
+            "id": "840a-b9a2-6de3-490e",
+            "hidden": true,
+            "targetId": "5cea-c820-6a7d-418e",
+            "type": "profile",
+            "modifiers": [{"field": "name", "type": "set", "value": "Life Finds a Way (Hereditary Spell)"}]
+          }
         ],
         "modifiers": [
           {
@@ -7999,7 +8073,41 @@
                     ]
                   }
                 ]
-              }, {"name": "Life Finds a Way (Hereditary Spell)", "id": "7644-8c7f-02df-2494", "collective": true, "hidden": false, "sortIndex": 0, "type": "upgrade", "constraints": [{"id":"6d55-9ad9-0b17-80e0","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"min","value":1}, {"id":"64ed-6636-6099-adf1","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Life Finds a Way","id":"0f42-22f5-4065-a2e8","hidden":false,"targetId":"5cea-c820-6a7d-418e","type":"profile"}]}
+              },
+              {
+                "name": "Life Finds a Way (Hereditary Spell)",
+                "id": "7644-8c7f-02df-2494",
+                "collective": true,
+                "hidden": false,
+                "sortIndex": 0,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "6d55-9ad9-0b17-80e0",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "64ed-6636-6099-adf1",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Life Finds a Way", "id": "0f42-22f5-4065-a2e8", "hidden": false, "targetId": "5cea-c820-6a7d-418e", "type": "profile"}]
+              }
             ]
           }
         ]
@@ -11300,7 +11408,8 @@
                 "type": "profile",
                 "modifiers": [{"field": "name", "type": "set", "value": "Extra Support (3)"}]
               },
-              {"name": "Hand Weapon", "id": "2d12-ca6e-63cf-3900", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}, {"name":"Solitary","id":"5cfa-4527-d453-51bc","hidden":false,"targetId":"8793-b53c-382d-3a4d","type":"profile"}
+              {"name": "Hand Weapon", "id": "2d12-ca6e-63cf-3900", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+              {"name": "Solitary", "id": "5cfa-4527-d453-51bc", "hidden": false, "targetId": "8793-b53c-382d-3a4d", "type": "profile"}
             ],
             "profiles": [
               {
