@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 447,
+    "revision": 448,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -899,7 +899,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "At the model part's Agility Step, it <b>may</b> choose to exchange all of its Standard Melee Attacks for a single<br> <b>Grind Attack (HP* hits, Str 10, AP 10, Magical Attacks, Psychic Attacks, Unmodifiable)</b> <br> *The number of hits is equal to the model's current number of HP",
+            "$text": "At the model part's Agility Step, it <b>may</b> choose to exchange all of its Standard Melee Attacks for a single <b>Grind Attack (HP*, Str 10, AP 10, Magical Attacks, Psychic Attacks, Unmodifiable)</b> <br> *The number of hits is equal to the model's current number of HP",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -1024,7 +1024,7 @@
         "characteristics": [
           {
             "name": "Rule",
-            "$text": "Uncommon. <b>Must</b> include at least 1.<br> Whenever the model successfully casts <i>Arise!</i> (Hereditary Spell) without it being dispelled, after resolving the spell's effect, select a friendly unit within 18\" of the Caster: the selected unit's Rank-and-File Health Pool <b>Raises</b> 1 HP, or any Health Pool in the selected unit <b>Recovers</b> 1 HP. <br>Attachable Models and Height 4-5 models with Solitary can only <b>Recover</b> 1 HP from Gates of the Netherworld each Magic Phase.",
+            "$text": "Uncommon. <b>Must</b> include at least 1. <br> Whenever the model successfully casts <i>Arise!</i> (Hereditary Spell) without it being dispelled, after resolving the spell's effect, select a friendly unit within 18\" of the Caster: the selected unit's Rank-and-File Health Pool <b>Raises</b> 1 HP, or any Health Pool in the selected unit <b>Recovers</b> 1 HP. <br> Attachable Models and Height 4-5 models with <b>Solitary</b> can only <b>Recover</b> 1 HP from <b>Gates of the Netherworld</b> each Magic Phase.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
         ]
@@ -8213,11 +8213,7 @@
               {"name": "Mar", "$text": "6", "typeId": "11fe-c01b-c45c-fcf8"},
               {"name": "Dis", "$text": "8", "typeId": "e412-d143-2a9a-61e0"},
               {"name": "Rsr", "$text": "1", "typeId": "01ba-a347-5794-7730"},
-              {
-                "name": "Rules",
-                "$text": "Autonomous, Fearless, Undead, Unstable, Sangreal",
-                "typeId": "e392-8a7b-7124-ec0d"
-              }
+              {"name": "Rules", "$text": "Autonomous, Fearless, Undead, Unstable, Sangreal", "typeId": "e392-8a7b-7124-ec0d"}
             ]
           },
           {
@@ -8739,7 +8735,63 @@
                 "infoLinks": [{"name": "Hand Weapon", "id": "7fc2-f0ad-5ddf-609a", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
               }
             ]
-          }, {"name": "Magic Options", "id": "4752-2d68-7c75-dc55", "collective": true, "hidden": false, "sortIndex": 0, "constraints": [{"id":"796b-f8b0-6a47-ccd0","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}, {"id":"c23a-bc52-629d-a638","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"min","value":1}], "selectionEntries": [{"name": "Arise! (Hereditary Spell)", "id": "d6e8-1995-31b6-d7e6", "collective": true, "hidden": false, "sortIndex": 1, "type": "upgrade", "constraints": [{"id":"d1c7-b0fb-bd46-2d38","field":"selections","includeChildForces":false,"includeChildSelections":false,"percentValue":false,"scope":"parent","shared":true,"type":"max","value":1}], "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}], "infoLinks": [{"name":"Arise!","id":"b820-8a73-1c14-1a8b","hidden":false,"targetId":"304d-84e6-dc7d-fe5a","type":"profile"}]}]}
+          },
+          {
+            "name": "Magic Options",
+            "id": "4752-2d68-7c75-dc55",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 0,
+            "constraints": [
+              {
+                "id": "796b-f8b0-6a47-ccd0",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "c23a-bc52-629d-a638",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Arise! (Hereditary Spell)",
+                "id": "d6e8-1995-31b6-d7e6",
+                "collective": true,
+                "hidden": false,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "d1c7-b0fb-bd46-2d38",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [{"name": "Arise!", "id": "b820-8a73-1c14-1a8b", "hidden": false, "targetId": "304d-84e6-dc7d-fe5a", "type": "profile"}]
+              }
+            ]
+          }
         ]
       },
       {
@@ -12213,7 +12265,8 @@
           },
           {"name": "Hand Weapon", "id": "e51d-4c72-9d1a-8837", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
           {"name": "Stubborn", "id": "f724-3438-7da6-1cda", "hidden": false, "targetId": "3548-a07b-4078-aea4", "type": "profile"},
-          {"name": "Magical Attacks", "id": "a53e-d49e-f614-e71c", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"}, {"name":"Great Weapon","id":"f2c8-0e49-84a8-73ae","hidden":false,"targetId":"404b-7330-b333-3778","type":"profile"}
+          {"name": "Magical Attacks", "id": "a53e-d49e-f614-e71c", "hidden": false, "targetId": "4cae-8942-e006-f5f9", "type": "profile"},
+          {"name": "Great Weapon", "id": "f2c8-0e49-84a8-73ae", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"}
         ],
         "modifiers": [
           {
