@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 396,
+    "revision": 397,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -15246,7 +15246,135 @@
             "sortIndex": 7,
             "targetId": "af6d-ec4e-aae4-3452",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "cf78-11ca-974a-52fd", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "cf78-11ca-974a-52fd", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "constraints": [
+              {
+                "id": "af0d-ea0e-e935-9be3",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "message": "{self}: Rank-and-File units without additional models only",
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "comment": "restriction: Rank-and-File units without additional models only",
+                "field": "af0d-ea0e-e935-9be3",
+                "type": "set",
+                "value": 0,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "1b5b-6d24-17a6-b942",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "4b5d-46c9-f320-88b0",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 3
+                      },
+                      {
+                        "childId": "020f-cb3d-981f-5b67",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "cd8a-4398-6c52-56ba",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "fb4f-bc43-d98f-d5f4",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "1965-3566-9274-4520",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 8
+                      },
+                      {
+                        "childId": "16a4-27d0-aa0e-f4b0",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 12
+                      },
+                      {
+                        "childId": "f678-7bab-389a-8aa3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "3961-83d3-614d-6a5d",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Aether Icon",

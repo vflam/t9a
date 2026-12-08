@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 419,
+    "revision": 420,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -21042,7 +21042,124 @@
             "sortIndex": 6,
             "targetId": "af6d-ec4e-aae4-3452",
             "type": "selectionEntry",
-            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "5e85-bb7f-c2f2-1495", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}]
+            "categoryLinks": [{"name": "⟨Special Equipment⟩", "id": "5e85-bb7f-c2f2-1495", "hidden": true, "primary": false, "targetId": "5432-a3ba-dba4-9098"}],
+            "constraints": [
+              {
+                "id": "df2b-f770-7ea6-a417",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "message": "{self}: Rank-and-File units without additional models only",
+                "percentValue": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "comment": "restriction: Rank-and-File units without additional models only",
+                "field": "df2b-f770-7ea6-a417",
+                "type": "set",
+                "value": 0,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "127f-0d31-4fc9-5a30",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "2a05-0680-3d20-e68e",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 3
+                      },
+                      {
+                        "childId": "5f3e-2438-894d-0989",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "bdf9-966f-e9e1-2556",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "4e89-f76a-d0ff-a508",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "bc10-d465-3fbb-9957",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 20
+                      },
+                      {
+                        "childId": "f65f-1509-7004-a8c9",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "d754-c987-99b7-12e9",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "root-entry-self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 20
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           },
           {
             "name": "Banner of Courage",
