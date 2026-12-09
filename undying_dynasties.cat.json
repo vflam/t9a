@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 393,
+    "revision": 394,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1030,6 +1030,26 @@
             "$text": "At the end of each of your Player Turns, if there are no friendly models with Hierophant on the Battlefield, each unit containing <b>Dust to Dust</b> loses X HP, where X is equal to half their Reanimated value (rounding fractions up). <br> These hits can only be allocated onto models with <b>Dust to Dust</b>.",
             "typeId": "5e36-ea13-a37c-73d0"
           }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "393f-7dbe-d919-38a4",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "root-entry",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -1410,6 +1430,36 @@
             "scope": "non-upgrade-entry-self",
             "type": "set",
             "value": 1,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {"affects": "self.profiles.Global", "arg": ", Dust to Dust", "field": "e392-8a7b-7124-ec0d", "scope": "non-upgrade-entry-self", "type": "replace", "value": ""},
+          {
+            "affects": "entries.recursive.profiles.Global",
+            "arg": ", Dust to Dust",
+            "field": "e392-8a7b-7124-ec0d",
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {"affects": "self.profiles.Global", "arg": "Dust to Dust, ", "field": "e392-8a7b-7124-ec0d", "scope": "non-upgrade-entry-self", "type": "replace", "value": ""},
+          {
+            "affects": "entries.recursive.profiles.Global",
+            "arg": "Dust to Dust, ",
+            "field": "e392-8a7b-7124-ec0d",
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {"affects": "self.profiles.Global", "arg": "Dust to Dust", "field": "e392-8a7b-7124-ec0d", "scope": "non-upgrade-entry-self", "type": "replace", "value": ""},
+          {
+            "affects": "entries.recursive.profiles.Global",
+            "arg": "Dust to Dust",
+            "field": "e392-8a7b-7124-ec0d",
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
             "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
@@ -2594,6 +2644,7 @@
                     "import": true,
                     "sortIndex": 1,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "65f4-9afc-e6c6-5f09", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                     "constraints": [
                       {
                         "id": "c06c-5592-94d8-576c",
@@ -4828,6 +4879,7 @@
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "590d-35a6-4d84-a60a", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                     "constraints": [
                       {
                         "id": "1ed3-40f2-c4f0-aa73",
@@ -6625,6 +6677,7 @@
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "f977-1992-da36-58eb", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                     "constraints": [
                       {
                         "id": "5aad-bea9-2f49-ea0c",
@@ -8972,6 +9025,7 @@
                         "hidden": false,
                         "sortIndex": 1,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "0ed6-782a-19f0-afef", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                         "constraints": [
                           {
                             "id": "d15d-ac13-2df8-6136",
@@ -10159,6 +10213,7 @@
                         "hidden": false,
                         "sortIndex": 1,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "9906-d190-a0ad-cf9a", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                         "constraints": [
                           {
                             "id": "4459-b0c8-6bf0-00aa",
@@ -11269,6 +11324,7 @@
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "2258-f9ff-0828-5c51", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                     "constraints": [
                       {
                         "id": "c976-021f-73ca-5c47",
@@ -13184,6 +13240,7 @@
                         "hidden": false,
                         "sortIndex": 1,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "3d6d-5dc9-c946-28f2", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                         "constraints": [
                           {
                             "id": "7174-0639-21d6-1fd6",
@@ -14366,6 +14423,7 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "da54-bea9-64a6-cd2e", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                 "constraints": [
                   {
                     "id": "058a-9f90-6678-a3c2",
@@ -15258,6 +15316,7 @@
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "fcc9-e5bd-d7e6-9e07", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                     "constraints": [
                       {
                         "id": "da4e-6717-6e08-90f7",
@@ -16269,7 +16328,10 @@
                         "hidden": false,
                         "sortIndex": 1,
                         "type": "upgrade",
-                        "categoryLinks": [{"name": "Lose Ambush", "id": "9aa4-2c67-e4da-5562", "hidden": true, "primary": false, "targetId": "cda4-c284-e51f-735c"}],
+                        "categoryLinks": [
+                          {"name": "Lose Ambush", "id": "9aa4-2c67-e4da-5562", "hidden": true, "primary": false, "targetId": "cda4-c284-e51f-735c"},
+                          {"name": "⟨loses:dusttodust⟩", "id": "2f95-965f-5c4e-d024", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}
+                        ],
                         "constraints": [
                           {
                             "id": "63f5-5e68-5682-18f3",
@@ -16708,6 +16770,7 @@
                         "import": true,
                         "sortIndex": 1,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "bc6b-8c34-777f-b46c", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                         "constraints": [
                           {
                             "id": "f596-0ad9-a6a2-402b",
@@ -18561,6 +18624,7 @@
                         "import": true,
                         "sortIndex": 1,
                         "type": "upgrade",
+                        "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "e33e-cc90-0983-9f11", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                         "constraints": [
                           {
                             "id": "b984-3931-fe25-c648",
@@ -19005,7 +19069,10 @@
                         "hidden": false,
                         "sortIndex": 1,
                         "type": "upgrade",
-                        "categoryLinks": [{"name": "Lose Ambush", "id": "c9ed-6e1e-d7c8-b738", "hidden": true, "primary": false, "targetId": "cda4-c284-e51f-735c"}],
+                        "categoryLinks": [
+                          {"name": "Lose Ambush", "id": "c9ed-6e1e-d7c8-b738", "hidden": true, "primary": false, "targetId": "cda4-c284-e51f-735c"},
+                          {"name": "⟨loses:dusttodust⟩", "id": "2bcb-8e8b-2c24-956f", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}
+                        ],
                         "constraints": [
                           {
                             "id": "bced-e595-c5b8-7406",
@@ -19909,6 +19976,7 @@
                     "hidden": false,
                     "sortIndex": 1,
                     "type": "upgrade",
+                    "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "c108-af61-500a-b2bd", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                     "constraints": [
                       {
                         "id": "4fc0-2e2c-afec-f91b",
@@ -20684,6 +20752,7 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "551f-1b39-2d11-731b", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                 "constraints": [
                   {
                     "id": "671c-02c3-4eaa-054d",
@@ -20954,6 +21023,7 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "a3e7-3061-f43c-04da", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                 "constraints": [
                   {
                     "id": "dc52-1ac8-5a79-3b33",
@@ -22400,6 +22470,7 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
+                "categoryLinks": [{"name": "⟨loses:dusttodust⟩", "id": "9a49-e203-64d9-5975", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"}],
                 "constraints": [
                   {
                     "id": "4e1f-5691-24b4-617f",
@@ -22946,7 +23017,7 @@
               {"name": "Rsr", "$text": "2", "typeId": "01ba-a347-5794-7730"},
               {
                 "name": "Rules",
-                "$text": "Light Troops, Ensouled Statue, Fearless, Ambushopen Terrain, Undead, Unstable, Solitary, Swiftstride",
+                "$text": "Light Troops, Ensouled Statue, Fearless, Ambush (Open Terrain), Undead, Unstable, Solitary, Swiftstride",
                 "typeId": "e392-8a7b-7124-ec0d"
               }
             ]
@@ -23045,7 +23116,11 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "upgrade",
-                "categoryLinks": [{"name": "Lose Ambush", "id": "d650-f8f9-e403-1326", "hidden": true, "primary": false, "targetId": "cda4-c284-e51f-735c"}],
+                "categoryLinks": [
+                  {"name": "Lose Ambush", "id": "d650-f8f9-e403-1326", "hidden": true, "primary": false, "targetId": "cda4-c284-e51f-735c"},
+                  {"name": "⟨loses:dusttodust⟩", "id": "a395-474c-19c8-3054", "hidden": true, "primary": false, "targetId": "393f-7dbe-d919-38a4"},
+                  {"name": "⟨loses:ambush⟩", "id": "b222-d47c-7ff5-fd9b", "hidden": true, "primary": false, "targetId": "70fe-4989-c3bf-280a"}
+                ],
                 "constraints": [
                   {
                     "id": "0e32-e2c6-8e04-9cc9",
@@ -23091,6 +23166,57 @@
                         "value": 0
                       }
                     ]
+                  },
+                  {
+                    "affects": "self.profiles.Global",
+                    "arg": ", Ambush (Open Terrain)",
+                    "field": "e392-8a7b-7124-ec0d",
+                    "scope": "non-upgrade-entry-self",
+                    "type": "replace",
+                    "value": ""
+                  },
+                  {
+                    "affects": "entries.recursive.profiles.Global",
+                    "arg": ", Ambush (Open Terrain)",
+                    "field": "e392-8a7b-7124-ec0d",
+                    "scope": "non-upgrade-entry-self",
+                    "type": "replace",
+                    "value": "",
+                    "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                  },
+                  {
+                    "affects": "self.profiles.Global",
+                    "arg": "Ambush (Open Terrain), ",
+                    "field": "e392-8a7b-7124-ec0d",
+                    "scope": "non-upgrade-entry-self",
+                    "type": "replace",
+                    "value": ""
+                  },
+                  {
+                    "affects": "entries.recursive.profiles.Global",
+                    "arg": "Ambush (Open Terrain), ",
+                    "field": "e392-8a7b-7124-ec0d",
+                    "scope": "non-upgrade-entry-self",
+                    "type": "replace",
+                    "value": "",
+                    "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+                  },
+                  {
+                    "affects": "self.profiles.Global",
+                    "arg": "Ambush (Open Terrain)",
+                    "field": "e392-8a7b-7124-ec0d",
+                    "scope": "non-upgrade-entry-self",
+                    "type": "replace",
+                    "value": ""
+                  },
+                  {
+                    "affects": "entries.recursive.profiles.Global",
+                    "arg": "Ambush (Open Terrain)",
+                    "field": "e392-8a7b-7124-ec0d",
+                    "scope": "non-upgrade-entry-self",
+                    "type": "replace",
+                    "value": "",
+                    "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
                   }
                 ]
               }
