@@ -4,7 +4,7 @@
     "id": "3552-6259-4b66-3788",
     "authorName": "NR t9a->bs converter",
     "battleScribeVersion": "2.03",
-    "revision": 21,
+    "revision": 22,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -225,6 +225,7 @@
             "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
           },
           {
+            "comment": "No Gods, No Kings: no General required in a Saurian Ancients army (counted by its force entry)",
             "field": "ddef-e0e0-47d7-8268",
             "type": "set",
             "value": 1,
@@ -246,7 +247,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "conditions": [{"childId": "cf18-fe84-5808-8029", "field": "forces", "includeChildForces": true, "scope": "roster", "shared": true, "type": "equalTo", "value": 0}]
           },
           {
             "field": "ddef-e0e0-47d7-8268",
