@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 392,
+    "revision": 393,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -437,7 +437,7 @@
           }
         ]
       },
-      {"name": "⟨statue⟩", "id": "43d3-dcfa-9787-f64e", "comment": "Statue (at least one model part) — Terracotta Army", "hidden": true}
+      {"name": "⟨Res 6+⟩", "id": "43d3-dcfa-9787-f64e", "comment": "Res 6 or more — Terracotta Army: +1 Res up to a maximum of Res 6", "hidden": true}
     ],
     "costTypes": [{"name": "Aspis Arrows", "id": "2800-dfe9-c34e-4324", "comment": "costIndicator", "defaultCostLimit": -1, "hidden": true}],
     "entryLinks": [
@@ -1402,27 +1402,7 @@
               }
             ]
           },
-          {
-            "affects": "self.profiles.Global",
-            "field": "01ba-a347-5794-7730",
-            "position": "1",
-            "scope": "non-upgrade-entry-self",
-            "type": "set",
-            "value": 1,
-            "conditions": [
-              {
-                "childId": "43d3-dcfa-9787-f64e",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atMost",
-                "value": 0
-              }
-            ]
-          },
+          {"affects": "self.profiles.Global", "field": "01ba-a347-5794-7730", "position": "1", "scope": "non-upgrade-entry-self", "type": "set", "value": 1},
           {
             "affects": "entries.recursive.profiles.Global",
             "field": "01ba-a347-5794-7730",
@@ -1430,20 +1410,7 @@
             "scope": "non-upgrade-entry-self",
             "type": "set",
             "value": 1,
-            "conditions": [
-              {"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1},
-              {
-                "childId": "43d3-dcfa-9787-f64e",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "root-entry-self",
-                "shared": true,
-                "type": "atMost",
-                "value": 0
-              }
-            ]
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
       },
@@ -1854,8 +1821,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                 "infoLinks": [
                   {"name": "General", "id": "1eef-4330-1609-a166", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"},
-                  {"name": "Commander of the Terracotta Army", "id": "b595-a50c-8e23-c203", "hidden": false, "targetId": "e94f-0715-147f-6595", "type": "profile"},
-                  {"name": "Terracotta Army", "id": "bc1a-c604-03ee-3136", "hidden": false, "targetId": "d725-cd72-85fb-ac4d", "type": "profile"}
+                  {"name": "Commander of the Terracotta Army", "id": "b595-a50c-8e23-c203", "hidden": false, "targetId": "e94f-0715-147f-6595", "type": "profile"}
                 ]
               },
               {
@@ -16120,7 +16086,6 @@
                 "hidden": false,
                 "sortIndex": 1,
                 "type": "mount",
-                "categoryLinks": [{"name": "⟨statue⟩", "id": "0881-7531-302b-7760", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}],
                 "constraints": [
                   {
                     "id": "fa25-2aa9-b554-96ee",
@@ -16526,7 +16491,6 @@
             "hidden": false,
             "sortIndex": 1,
             "type": "model",
-            "categoryLinks": [{"name": "⟨statue⟩", "id": "245d-02cb-ef1e-cb73", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}],
             "constraints": [
               {
                 "id": "9680-00c2-4a3c-c8d6",
@@ -18440,7 +18404,6 @@
             "hidden": false,
             "sortIndex": 1,
             "type": "model",
-            "categoryLinks": [{"name": "⟨statue⟩", "id": "c27f-3a3b-4f9e-b45a", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}],
             "constraints": [
               {
                 "id": "e07f-25ef-31c2-8594",
@@ -18822,7 +18785,6 @@
             "hidden": false,
             "sortIndex": 1,
             "type": "model",
-            "categoryLinks": [{"name": "⟨statue⟩", "id": "09f8-0bbc-f29f-074e", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}],
             "constraints": [
               {
                 "id": "2cf2-995c-113d-f022",
@@ -20610,7 +20572,7 @@
             "hidden": false,
             "sortIndex": 1,
             "type": "mount",
-            "categoryLinks": [{"name": "⟨statue⟩", "id": "a38d-6331-d6ae-0f34", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}],
+            "categoryLinks": [{"name": "⟨Res 6+⟩", "id": "a38d-6331-d6ae-0f34", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}],
             "constraints": [
               {
                 "id": "0a58-6c57-28b7-ca78",
@@ -20783,7 +20745,7 @@
         "categoryLinks": [
           {"name": "Masons' Menagerie", "id": "a5ed-9b8d-f741-ca11", "hidden": true, "primary": false, "targetId": "8de1-f1c1-60c8-30ee"},
           {"name": "⟨Hgt:5⟩", "id": "94a6-3c02-acf5-8529", "hidden": true, "primary": false, "targetId": "b7a6-2b4b-dee8-7f1a"},
-          {"name": "⟨statue⟩", "id": "c83c-cc1f-1ba6-506c", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}
+          {"name": "⟨Res 6+⟩", "id": "c83c-cc1f-1ba6-506c", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}
         ],
         "constraints": [
           {
@@ -21130,7 +21092,6 @@
             "hidden": false,
             "sortIndex": 1,
             "type": "model",
-            "categoryLinks": [{"name": "⟨statue⟩", "id": "5b81-017c-e45a-870c", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}],
             "constraints": [
               {
                 "id": "ab71-c9d1-7551-abad",
@@ -21964,7 +21925,7 @@
         "categoryLinks": [
           {"name": "Masons' Menagerie", "id": "41c7-5e08-e6d2-f9d9", "hidden": true, "primary": false, "targetId": "8de1-f1c1-60c8-30ee"},
           {"name": "⟨Hgt:5⟩", "id": "8af0-be75-1a98-3205", "hidden": true, "primary": false, "targetId": "b7a6-2b4b-dee8-7f1a"},
-          {"name": "⟨statue⟩", "id": "5307-b1b5-3300-0248", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}
+          {"name": "⟨Res 6+⟩", "id": "5307-b1b5-3300-0248", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}
         ],
         "constraints": [
           {
@@ -22901,10 +22862,7 @@
         "collective": true,
         "hidden": false,
         "type": "model",
-        "categoryLinks": [
-          {"name": "⟨Hgt:3⟩", "id": "1521-38fa-0e1a-b5dc", "hidden": true, "primary": false, "targetId": "8425-1339-fedd-7297"},
-          {"name": "⟨statue⟩", "id": "f661-f656-59c6-c61b", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}
-        ],
+        "categoryLinks": [{"name": "⟨Hgt:3⟩", "id": "1521-38fa-0e1a-b5dc", "hidden": true, "primary": false, "targetId": "8425-1339-fedd-7297"}],
         "constraints": [
           {
             "id": "16d0-880e-29ba-7e8c",
@@ -23597,8 +23555,7 @@
           {"name": "Mount", "id": "02d4-def9-0641-4dd6", "hidden": true, "primary": false, "targetId": "db21-6ca1-547b-551a"},
           {"name": "Large Cavalry", "id": "790a-2e16-b1c4-191f", "hidden": true, "primary": false, "targetId": "0844-57b9-7c37-aab3"},
           {"name": "⟨Hgt:4⟩", "id": "248f-52d1-4b10-16d3", "hidden": true, "primary": false, "targetId": "b2ef-7b34-2347-daab"},
-          {"name": "⟨mount⟩", "id": "f970-4024-6da7-ffb7", "hidden": true, "primary": false, "targetId": "8f29-751f-db8c-5da5"},
-          {"name": "⟨statue⟩", "id": "70df-f368-5633-1d3e", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}
+          {"name": "⟨mount⟩", "id": "f970-4024-6da7-ffb7", "hidden": true, "primary": false, "targetId": "8f29-751f-db8c-5da5"}
         ],
         "constraints": [
           {
@@ -23958,8 +23915,7 @@
           {"name": "Masons' Menagerie", "id": "28b8-1de9-06ad-1bb6", "hidden": true, "primary": false, "targetId": "8de1-f1c1-60c8-30ee"},
           {"name": "Special", "id": "a98b-f037-9926-0cb5", "hidden": false, "primary": false, "targetId": "9031-c510-55c9-d238"},
           {"name": "⟨Hgt:5⟩", "id": "f67a-22a1-b082-4cec", "hidden": true, "primary": false, "targetId": "b7a6-2b4b-dee8-7f1a"},
-          {"name": "⟨mount⟩", "id": "79a5-c062-8121-1a60", "hidden": true, "primary": false, "targetId": "8f29-751f-db8c-5da5"},
-          {"name": "⟨statue⟩", "id": "d4b8-ea54-7fa3-800c", "hidden": true, "primary": false, "targetId": "43d3-dcfa-9787-f64e"}
+          {"name": "⟨mount⟩", "id": "79a5-c062-8121-1a60", "hidden": true, "primary": false, "targetId": "8f29-751f-db8c-5da5"}
         ],
         "constraints": [
           {
