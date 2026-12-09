@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 388,
+    "revision": 389,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -4494,7 +4494,8 @@
           {"name": "Weapon Master", "id": "d5d3-ea1a-7c71-a7a1", "hidden": false, "targetId": "6405-e868-d2f6-1c09", "type": "profile"},
           {"name": "Zeal", "id": "053e-bafd-b571-92b3", "hidden": false, "targetId": "52da-dfae-d897-2b2f", "type": "profile"},
           {"name": "Great Weapon", "id": "07d3-1f34-b9ff-ff8f", "hidden": false, "targetId": "404b-7330-b333-3778", "type": "profile"},
-          {"name": "Hand Weapon", "id": "ed7c-d0cc-5c52-5ef0", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}
+          {"name": "Hand Weapon", "id": "ed7c-d0cc-5c52-5ef0", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"},
+          {"name": "Paired Weapons", "id": "7870-f2fe-da33-3e16", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"}
         ],
         "modifiers": [
           {
@@ -4648,69 +4649,20 @@
                     "shared": true,
                     "type": "min",
                     "value": 1
+                  },
+                  {
+                    "id": "82a7-9709-f2c0-88e4",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
                   }
                 ],
                 "selectionEntries": [
-                  {
-                    "name": "Hand Weapon",
-                    "id": "778a-1c72-a987-ece1",
-                    "collective": true,
-                    "hidden": false,
-                    "sortIndex": 1,
-                    "type": "upgrade",
-                    "constraints": [
-                      {
-                        "id": "e19a-7ff6-9e8d-cf54",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "max",
-                        "value": 1
-                      },
-                      {
-                        "id": "56bd-42f8-ff3a-71dd",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
-                        "value": 1
-                      }
-                    ],
-                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "entryLinks": [
-                      {
-                        "name": "Hand Weapon Runes",
-                        "id": "245f-3877-4cd4-01ba",
-                        "collapsible": true,
-                        "collective": true,
-                        "comment": "uniqueChildrenCombo:weaponRune",
-                        "hidden": false,
-                        "sortIndex": 1,
-                        "targetId": "0bc4-aee7-6af2-0ca0",
-                        "type": "selectionEntryGroup",
-                        "constraints": [
-                          {
-                            "id": "1ba8-a5c2-aa8d-93b8",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "percentValue": false,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 3
-                          }
-                        ]
-                      }
-                    ],
-                    "infoLinks": [{"name": "Hand Weapon", "id": "6d88-771d-77c5-341a", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
-                  },
                   {
                     "name": "Paired Weapons",
                     "id": "ae0b-7b29-3764-1ceb",
@@ -4728,17 +4680,6 @@
                         "scope": "parent",
                         "shared": true,
                         "type": "max",
-                        "value": 1
-                      },
-                      {
-                        "id": "a193-4305-bf31-e926",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
                         "value": 1
                       }
                     ],
@@ -4769,8 +4710,7 @@
                         ],
                         "modifiers": [{"field": "name", "type": "set", "value": "Paired Weapons Runes"}]
                       }
-                    ],
-                    "infoLinks": [{"name": "Paired Weapons", "id": "749e-7ae1-1a39-15eb", "hidden": false, "targetId": "2431-3187-a071-99c8", "type": "profile"}]
+                    ]
                   },
                   {
                     "name": "Great Weapon",
@@ -4790,17 +4730,6 @@
                         "scope": "parent",
                         "shared": true,
                         "type": "max",
-                        "value": 1
-                      },
-                      {
-                        "id": "603b-6488-307e-86fc",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "percentValue": false,
-                        "scope": "parent",
-                        "shared": true,
-                        "type": "min",
                         "value": 1
                       }
                     ],
@@ -4829,9 +4758,61 @@
                             "type": "max",
                             "value": 3
                           }
-                        ]
+                        ],
+                        "modifiers": [{"field": "name", "type": "set", "value": "Great Weapon Runes"}]
                       }
                     ]
+                  },
+                  {
+                    "name": "Hand Weapon",
+                    "id": "778a-1c72-a987-ece1",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "e19a-7ff6-9e8d-cf54",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                    "entryLinks": [
+                      {
+                        "name": "Hand Weapon Runes",
+                        "id": "245f-3877-4cd4-01ba",
+                        "collapsible": true,
+                        "collective": true,
+                        "comment": "uniqueChildrenCombo:weaponRune",
+                        "hidden": false,
+                        "import": true,
+                        "sortIndex": 1,
+                        "targetId": "0bc4-aee7-6af2-0ca0",
+                        "type": "selectionEntryGroup",
+                        "constraints": [
+                          {
+                            "id": "1ba8-a5c2-aa8d-93b8",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 3
+                          }
+                        ]
+                      }
+                    ],
+                    "infoLinks": [{"name": "Hand Weapon", "id": "6d88-771d-77c5-341a", "hidden": false, "targetId": "cc6a-85fb-a07e-e781", "type": "profile"}]
                   }
                 ]
               }
