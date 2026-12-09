@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 394,
+    "revision": 395,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -25597,6 +25597,19 @@
             "shared": true,
             "type": "max",
             "value": 1
+          },
+          {
+            "id": "b237-7fe6-eecc-2811",
+            "comment": "Uncommon",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Uncommon**)",
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": -1
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 40}],
@@ -25617,6 +25630,77 @@
                 "shared": true,
                 "type": "atMost",
                 "value": 0
+              }
+            ]
+          },
+          {
+            "comment": "Barrow Legion: not Legendary",
+            "field": "f50d-b0ce-901e-7458",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "55fa-a36d-9e56-1ea5",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "comment": "Barrow Legion: Uncommon",
+            "field": "b237-7fe6-eecc-2811",
+            "type": "set",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "55fa-a36d-9e56-1ea5",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "comment": "Uncommon",
+            "field": "b237-7fe6-eecc-2811",
+            "type": "increment",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "55fa-a36d-9e56-1ea5",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ],
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 1500
               }
             ]
           }
