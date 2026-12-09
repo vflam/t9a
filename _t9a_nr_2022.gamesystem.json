@@ -4,7 +4,7 @@
     "id": "3552-6259-4b66-3788",
     "authorName": "NR t9a->bs converter",
     "battleScribeVersion": "2.03",
-    "revision": 23,
+    "revision": 24,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -266,7 +266,8 @@
       {"name": "Flyer", "id": "dc6d-f21e-be27-7f76", "comment": "flyer", "hidden": true},
       {"name": "Vanguard", "id": "ad1c-4d45-a6a3-a974", "comment": "vanguard", "hidden": true},
       {"name": "Wings", "id": "fe16-2b37-5363-4501", "comment": "wings", "hidden": true},
-      {"name": "⟨loses:dusttodust⟩", "id": "393f-7dbe-d919-38a4", "hidden": true}
+      {"name": "⟨loses:dusttodust⟩", "id": "393f-7dbe-d919-38a4", "hidden": true},
+      {"name": "⟨has:elvenfinesse⟩", "id": "226c-642e-a21c-e44c", "hidden": true}
     ],
     "costTypes": [{"name": "pts", "id": "ea90-6996-33df-993c", "defaultCostLimit": 4000, "hidden": false}],
     "forceEntries": [{"name": "~ Default ~", "id": "c001-d81b-97a2-0f1f", "hidden": true}],
@@ -2337,7 +2338,28 @@
             "value": 2,
             "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           },
-          {"affects": "self.profiles.Offensive", "field": "7a92-d09f-2671-cf10", "position": "1", "scope": "non-upgrade-entry-self", "type": "ceil", "value": 0},
+          {
+            "affects": "self.profiles.Offensive",
+            "field": "7a92-d09f-2671-cf10",
+            "position": "1",
+            "scope": "non-upgrade-entry-self",
+            "type": "ceil",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "226c-642e-a21c-e44c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "non-upgrade-entry-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
+              },
+              {"childId": "226c-642e-a21c-e44c", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "notInstanceOf", "value": 1}
+            ]
+          },
           {
             "affects": "entries.recursive.profiles.Offensive",
             "field": "7a92-d09f-2671-cf10",
@@ -2345,9 +2367,44 @@
             "scope": "non-upgrade-entry-self",
             "type": "ceil",
             "value": 0,
-            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+            "conditions": [
+              {"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1},
+              {
+                "childId": "226c-642e-a21c-e44c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "non-upgrade-entry-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
+              },
+              {"childId": "226c-642e-a21c-e44c", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "notInstanceOf", "value": 1}
+            ]
           },
-          {"affects": "self.profiles.Offensive", "field": "7a92-d09f-2671-cf10", "position": "1", "scope": "non-upgrade-entry-self", "type": "floor", "value": 0},
+          {
+            "affects": "self.profiles.Offensive",
+            "field": "7a92-d09f-2671-cf10",
+            "position": "1",
+            "scope": "non-upgrade-entry-self",
+            "type": "floor",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "226c-642e-a21c-e44c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "non-upgrade-entry-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
+              },
+              {"childId": "226c-642e-a21c-e44c", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "notInstanceOf", "value": 1}
+            ]
+          },
           {
             "affects": "entries.recursive.profiles.Offensive",
             "field": "7a92-d09f-2671-cf10",
@@ -2355,6 +2412,75 @@
             "scope": "non-upgrade-entry-self",
             "type": "floor",
             "value": 0,
+            "conditions": [
+              {"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1},
+              {
+                "childId": "226c-642e-a21c-e44c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "non-upgrade-entry-self",
+                "shared": true,
+                "type": "atMost",
+                "value": 0
+              },
+              {"childId": "226c-642e-a21c-e44c", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "notInstanceOf", "value": 1}
+            ]
+          },
+          {
+            "affects": "self.profiles.Offensive",
+            "field": "7a92-d09f-2671-cf10",
+            "position": "1",
+            "scope": "non-upgrade-entry-self",
+            "type": "decrement",
+            "value": 1,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "226c-642e-a21c-e44c",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "non-upgrade-entry-self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {"childId": "226c-642e-a21c-e44c", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}
+                ]
+              }
+            ]
+          },
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "field": "7a92-d09f-2671-cf10",
+            "position": "1",
+            "scope": "non-upgrade-entry-self",
+            "type": "decrement",
+            "value": 1,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "226c-642e-a21c-e44c",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "percentValue": false,
+                    "scope": "non-upgrade-entry-self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {"childId": "226c-642e-a21c-e44c", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}
+                ]
+              }
+            ],
             "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
