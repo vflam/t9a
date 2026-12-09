@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 420,
+    "revision": 421,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -505,6 +505,52 @@
         "modifiers": [
           {
             "field": "033f-dd23-009d-3a8e",
+            "type": "ceil",
+            "value": -1,
+            "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Horrifying Appendage",
+        "id": "9c47-c533-b1c1-5ff7",
+        "comment": "horrifying_appendage_manif",
+        "hidden": true,
+        "constraints": [
+          {
+            "id": "3a0b-7233-750c-19cb",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "3a0b-7233-750c-19cb",
+            "type": "increment",
+            "value": 1,
+            "repeats": [
+              {
+                "childId": "any",
+                "field": "limit::ea90-6996-33df-993c",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "percentValue": false,
+                "repeats": 1,
+                "roundUp": true,
+                "scope": "roster",
+                "shared": true,
+                "value": 2500
+              }
+            ]
+          },
+          {
+            "field": "3a0b-7233-750c-19cb",
             "type": "ceil",
             "value": -1,
             "conditions": [{"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1}]
@@ -9924,7 +9970,7 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}]
+                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 2}, {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"}]
                   }
                 ]
               }
@@ -13983,6 +14029,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9c47-c533-b1c1-5ff7",
+            "conditions": [
+              {
+                "childId": "0779-1124-3bef-1456",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -14294,6 +14358,7 @@
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
+                        "message": "{self}: A model can only have a single Daemonic Manifestation with Dominant (Mesmerising Plumage is Dominant)",
                         "percentValue": false,
                         "scope": "parent",
                         "shared": true,
@@ -14301,7 +14366,30 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 5}]
+                    "modifiers": [
+                      {"field": "ea90-6996-33df-993c", "type": "set", "value": 5},
+                      {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"},
+                      {"field": "category", "type": "remove", "value": "9c47-c533-b1c1-5ff7"},
+                      {
+                        "comment": "restriction: A model can only have a single Daemonic Manifestation with Dominant",
+                        "field": "2dc6-4756-f8f7-f592",
+                        "type": "set",
+                        "value": 0,
+                        "conditions": [
+                          {
+                            "childId": "999c-9626-84b7-4038",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": true,
+                            "percentValue": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "modifiers": [
@@ -16465,6 +16553,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9c47-c533-b1c1-5ff7",
+            "conditions": [
+              {
+                "childId": "8880-e0fc-d9d3-3225",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "percentValue": false,
+                "scope": "self",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -16754,7 +16860,11 @@
                         "value": 1
                       }
                     ],
-                    "modifiers": [{"field": "ea90-6996-33df-993c", "type": "set", "value": 6}]
+                    "modifiers": [
+                      {"field": "ea90-6996-33df-993c", "type": "set", "value": 6},
+                      {"field": "category", "type": "remove", "value": "0e1f-21ce-ce46-e3b8"},
+                      {"field": "category", "type": "remove", "value": "9c47-c533-b1c1-5ff7"}
+                    ]
                   }
                 ]
               }
@@ -18770,7 +18880,10 @@
         "comment": "alias: Horrifying Visage",
         "hidden": false,
         "type": "upgrade",
-        "categoryLinks": [{"name": "⟨Dominant⟩", "id": "5e01-a16a-3d2f-6123", "hidden": true, "primary": false, "targetId": "0e1f-21ce-ce46-e3b8"}],
+        "categoryLinks": [
+          {"name": "⟨Dominant⟩", "id": "5e01-a16a-3d2f-6123", "hidden": true, "primary": false, "targetId": "0e1f-21ce-ce46-e3b8"},
+          {"name": "Horrifying Appendage", "id": "70bd-d3d7-b24f-bedf", "hidden": true, "primary": false, "targetId": "9c47-c533-b1c1-5ff7"}
+        ],
         "constraints": [
           {
             "id": "3549-9358-18e3-ece3",
@@ -18782,45 +18895,10 @@
             "shared": true,
             "type": "max",
             "value": 1
-          },
-          {
-            "id": "c64b-da3b-672f-6e73",
-            "comment": "Rare",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "message": "{roster} has {difference} too many selections of {self} (max {value}, **Rare**)",
-            "percentValue": false,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 0
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}, {"name": "Small Arms Fire", "typeId": "6f3b-f6d9-5407-317e", "value": 1}],
-        "infoLinks": [{"name": "Horrifying Appendage", "id": "7eee-dd3d-1226-0017", "hidden": false, "targetId": "2240-68c6-46ab-dac9", "type": "profile"}],
-        "modifiers": [
-          {
-            "comment": "Rare",
-            "field": "c64b-da3b-672f-6e73",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
-              {
-                "childId": "any",
-                "field": "limit::ea90-6996-33df-993c",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 2500
-              }
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Horrifying Appendage", "id": "7eee-dd3d-1226-0017", "hidden": false, "targetId": "2240-68c6-46ab-dac9", "type": "profile"}]
       },
       {
         "name": "Mirror Scales",
