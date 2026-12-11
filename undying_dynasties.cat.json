@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 395,
+    "revision": 396,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -871,6 +871,103 @@
             "name": "Rule",
             "$text": "An army containing a Pharaoh with <b>Lord of the Barrow Legion</b> becomes a Barrow Legion. <br> All models <b>must</b> be upgraded with Barrow Legion. Models without the option to be upgraded to Barrow Legion cannot be included in the army. <br> A model with <b>Barrow Legion</b>: gains +1 Arm, <b>Ghost Step</b>, Metal Armour, and loses Light Armour. <br> <i>This means a Barrow Legion cannot include: Amuuts, Battle Sphinxes, Dread Sphinxes, Shabti Archers, Shabtis, or Tomb Cataphracts.</i>",
             "typeId": "5e36-ea13-a37c-73d0"
+          }
+        ],
+        "modifiers": [
+          {"affects": "self.profiles.Defensive", "field": "00fe-697b-eb17-c206", "position": 1, "scope": "non-upgrade-entry-self", "type": "increment", "value": 1},
+          {
+            "affects": "entries.recursive.profiles.Defensive",
+            "field": "00fe-697b-eb17-c206",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "increment",
+            "value": 1,
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "entries.recursive.profiles.728e-2c36-11ec-6552",
+            "comment": "Sha Guardian: own Arm value",
+            "field": "00fe-697b-eb17-c206",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "increment",
+            "value": 1
+          },
+          {
+            "affects": "self.profiles.Offensive",
+            "arg": ", Light Armour",
+            "field": "6079-9ce5-90ed-8c32",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": ""
+          },
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "arg": ", Light Armour",
+            "field": "6079-9ce5-90ed-8c32",
+            "position": 1,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "self.profiles.Offensive",
+            "arg": "Light Armour, ",
+            "field": "6079-9ce5-90ed-8c32",
+            "position": 2,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": ""
+          },
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "arg": "Light Armour, ",
+            "field": "6079-9ce5-90ed-8c32",
+            "position": 2,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "self.profiles.Offensive",
+            "arg": "Light Armour",
+            "field": "6079-9ce5-90ed-8c32",
+            "position": 3,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": ""
+          },
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "arg": "Light Armour",
+            "field": "6079-9ce5-90ed-8c32",
+            "position": 3,
+            "scope": "non-upgrade-entry-self",
+            "type": "replace",
+            "value": "",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
+          },
+          {
+            "affects": "self.profiles.Offensive",
+            "field": "6079-9ce5-90ed-8c32",
+            "join": ", ",
+            "position": 4,
+            "scope": "non-upgrade-entry-self",
+            "type": "append",
+            "value": "Metal Armour"
+          },
+          {
+            "affects": "entries.recursive.profiles.Offensive",
+            "field": "6079-9ce5-90ed-8c32",
+            "join": ", ",
+            "position": 4,
+            "scope": "non-upgrade-entry-self",
+            "type": "append",
+            "value": "Metal Armour",
+            "conditions": [{"childId": "unit", "field": "selections", "scope": "non-upgrade-entry-self", "shared": true, "type": "instanceOf", "value": 1}]
           }
         ]
       },
@@ -1824,8 +1921,7 @@
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 20}],
                 "infoLinks": [
                   {"name": "General", "id": "59ce-6728-cbed-297d", "hidden": false, "targetId": "1afe-86a1-0e4a-a285", "type": "profile"},
-                  {"name": "Lord of the Barrow Legion", "id": "f698-4d23-de4a-67e6", "hidden": false, "targetId": "3bea-e6db-77e8-952f", "type": "profile"},
-                  {"name": "Barrow Legion", "id": "14f3-9fd2-a47d-92a0", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}
+                  {"name": "Lord of the Barrow Legion", "id": "f698-4d23-de4a-67e6", "hidden": false, "targetId": "3bea-e6db-77e8-952f", "type": "profile"}
                 ]
               },
               {
@@ -2776,7 +2872,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "c376-3266-93a3-a134", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "c376-3266-93a3-a134", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "092c-e141-1748-f0d7", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -3199,7 +3298,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 45}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "b7e0-508d-eb9a-429a", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "b7e0-508d-eb9a-429a", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "98e0-a035-ff24-dd05", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -5010,7 +5112,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 15}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "7aa6-bc31-11ee-4eb6", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "7aa6-bc31-11ee-4eb6", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "5072-1b0a-ac9a-8a32", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -5433,7 +5538,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 55}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "c99a-0afa-9023-b26b", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "c99a-0afa-9023-b26b", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "efe1-c392-b61b-446e", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -6808,7 +6916,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "56d2-f6fe-ec56-aa15", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "56d2-f6fe-ec56-aa15", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "2a4b-03e1-3ad9-187c", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -9157,7 +9268,10 @@
                           }
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
-                        "infoLinks": [{"name": "Barrow Legion", "id": "bf60-f330-c31c-e8cb", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                        "infoLinks": [
+                          {"name": "Barrow Legion", "id": "bf60-f330-c31c-e8cb", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                          {"name": "Ghost Step", "id": "e43c-ccfc-8efb-26f0", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                        ],
                         "modifiers": [
                           {
                             "affects": "self.profiles.Global",
@@ -10345,7 +10459,10 @@
                           }
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 3}],
-                        "infoLinks": [{"name": "Barrow Legion", "id": "7eb9-476c-8e1d-ff4a", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                        "infoLinks": [
+                          {"name": "Barrow Legion", "id": "7eb9-476c-8e1d-ff4a", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                          {"name": "Ghost Step", "id": "e511-d0e7-c4ce-788f", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                        ],
                         "modifiers": [
                           {
                             "affects": "self.profiles.Global",
@@ -11455,7 +11572,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "77b8-7fe1-1801-a110", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "77b8-7fe1-1801-a110", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "518c-38b4-c6f8-94ab", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -12285,7 +12405,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "4ae2-7267-cefe-1ad5", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "4ae2-7267-cefe-1ad5", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "8f92-156e-1be3-1b85", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -13372,7 +13495,10 @@
                           }
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 8}],
-                        "infoLinks": [{"name": "Barrow Legion", "id": "4efc-0224-61be-11d8", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                        "infoLinks": [
+                          {"name": "Barrow Legion", "id": "4efc-0224-61be-11d8", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                          {"name": "Ghost Step", "id": "fc9c-ab93-0573-6f65", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                        ],
                         "modifiers": [
                           {
                             "affects": "self.profiles.Global",
@@ -14554,7 +14680,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                "infoLinks": [{"name": "Barrow Legion", "id": "f893-59f6-f822-6785", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                "infoLinks": [
+                  {"name": "Barrow Legion", "id": "f893-59f6-f822-6785", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                  {"name": "Ghost Step", "id": "712a-054d-ee6a-9cf8", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                ],
                 "modifiers": [
                   {
                     "affects": "self.profiles.Global",
@@ -15447,7 +15576,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 1}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "56cd-45af-dd7f-1d15", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "56cd-45af-dd7f-1d15", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "49a7-e77b-4937-965f", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -17195,7 +17327,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 2}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "4e66-f164-b662-7ba4", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "4e66-f164-b662-7ba4", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "f62c-c91d-fca1-ecbe", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -18007,7 +18142,8 @@
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 30}],
                     "infoLinks": [
                       {"name": "Barrow Legion", "id": "3244-2c2e-e489-5769", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
-                      {"name": "Ghastly Swarm", "id": "9192-59ba-12e8-3457", "hidden": false, "targetId": "6dd6-e13b-b962-d4de", "type": "profile"}
+                      {"name": "Ghastly Swarm", "id": "9192-59ba-12e8-3457", "hidden": false, "targetId": "6dd6-e13b-b962-d4de", "type": "profile"},
+                      {"name": "Ghost Step", "id": "84d1-9875-bedd-adb7", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
                     ],
                     "modifiers": [
                       {
@@ -19205,7 +19341,10 @@
                           }
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 5}],
-                        "infoLinks": [{"name": "Barrow Legion", "id": "4150-c182-524d-7fca", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                        "infoLinks": [
+                          {"name": "Barrow Legion", "id": "4150-c182-524d-7fca", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                          {"name": "Ghost Step", "id": "e44f-bbe7-0380-6ca1", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                        ],
                         "modifiers": [
                           {
                             "affects": "self.profiles.Global",
@@ -20107,7 +20246,10 @@
                       }
                     ],
                     "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                    "infoLinks": [{"name": "Barrow Legion", "id": "11e6-dc4a-fe47-c0f9", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                    "infoLinks": [
+                      {"name": "Barrow Legion", "id": "11e6-dc4a-fe47-c0f9", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                      {"name": "Ghost Step", "id": "7d0e-807f-b71e-9c8b", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                    ],
                     "modifiers": [
                       {
                         "affects": "self.profiles.Global",
@@ -21443,7 +21585,10 @@
                           }
                         ],
                         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-                        "infoLinks": [{"name": "Barrow Legion", "id": "2ee3-3b52-b776-c78c", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                        "infoLinks": [
+                          {"name": "Barrow Legion", "id": "2ee3-3b52-b776-c78c", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                          {"name": "Ghost Step", "id": "4daa-81a6-87b8-2d24", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                        ],
                         "modifiers": [
                           {
                             "affects": "self.profiles.Global",
@@ -22559,7 +22704,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 25}],
-                "infoLinks": [{"name": "Barrow Legion", "id": "f3dc-97a7-ff1f-89c8", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                "infoLinks": [
+                  {"name": "Barrow Legion", "id": "f3dc-97a7-ff1f-89c8", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                  {"name": "Ghost Step", "id": "3998-f920-cb47-3f7a", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                ],
                 "modifiers": [
                   {
                     "affects": "self.profiles.Global",
@@ -23302,7 +23450,10 @@
                   }
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 10}],
-                "infoLinks": [{"name": "Barrow Legion", "id": "66ec-8c26-0aef-9318", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"}],
+                "infoLinks": [
+                  {"name": "Barrow Legion", "id": "66ec-8c26-0aef-9318", "hidden": false, "targetId": "7118-0940-6fb2-f020", "type": "profile"},
+                  {"name": "Ghost Step", "id": "4d04-9bb8-6580-9643", "hidden": false, "targetId": "6be3-2900-77b3-79c2", "type": "profile"}
+                ],
                 "modifiers": [
                   {
                     "affects": "self.profiles.Global",
