@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 398,
+    "revision": 399,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1681,6 +1681,25 @@
         "typeName": "Rule",
         "attributes": [{"name": "Classification", "$text": "offensive", "typeId": "0198-7eff-d424-0bf6"}],
         "characteristics": [{"name": "Rule", "$text": "If this weapon causes any HP loss, the target must immediately take a Panic Test.", "typeId": "5e36-ea13-a37c-73d0"}]
+      },
+      {
+        "name": "Surge of Mad Spirits",
+        "id": "23d6-ca82-4f7d-d2ff",
+        "hidden": false,
+        "typeId": "f4d6-35c2-496b-c7e9",
+        "typeName": "Spell",
+        "characteristics": [
+          {"name": "Casting Value", "$text": "6", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Range", "$text": "24\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Type", "$text": "Hex, Damage", "typeId": "74cf-1caa-f204-a191"},
+          {"name": "Duration", "$text": "0", "typeId": "6eb0-063f-d744-e018"},
+          {
+            "name": "Description",
+            "$text": "The target must take a Courage Test rolling an additional D6. If failed, it suffers a number of hits equal to the amount by which the test was failed. Those hits wound automatically and have Armour Penetration 10.",
+            "typeId": "6668-d1b5-e27e-213f"
+          },
+          {"name": "Bound", "$text": "true", "typeId": "f652-4361-2e55-57e2"}
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -8446,6 +8465,59 @@
                 ],
                 "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
                 "infoLinks": [{"name": "Scouring Sands", "id": "ecfd-2d5e-034a-2ab6", "hidden": false, "targetId": "9d7f-148b-c1b0-d59a", "type": "profile"}]
+              }
+            ]
+          },
+          {
+            "name": "The Pyramidion",
+            "id": "a0a0-a0b5-9471-9488",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "selectionEntries": [
+              {
+                "name": "Surge of Mad Spirits (Bound)",
+                "id": "c58b-a149-3c15-60bc",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "65bd-a6cf-e21e-4034",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "2364-893e-3753-7a54",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [
+                  {
+                    "name": "Surge of Mad Spirits",
+                    "id": "d3e1-61e0-26ca-a2ef",
+                    "hidden": false,
+                    "targetId": "23d6-ca82-4f7d-d2ff",
+                    "type": "profile",
+                    "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
+                  }
+                ]
               }
             ]
           }

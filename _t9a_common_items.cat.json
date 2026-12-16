@@ -7,7 +7,7 @@
     "gameSystemId": "3552-6259-4b66-3788",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [{"name": "T9A Spells", "id": "5d27-fb56-12ef-b301", "importRootEntries": false, "targetId": "a537-9001-2890-1713", "type": "catalogue"}],
@@ -901,6 +901,21 @@
             "$text": "One use only. Duration: One Turn. <br> <b>May</b> be activated at the start of any phase, or during Combat Choices (step 2.C of the Round of Combat sequence): <b>set</b> the bearer's Att to 4, Str to 5, and AP to 3; the bearer gains <b>Regeneration (4+)</b> and Innate Weapons. <br> While this effect is active, the model part can only use Innate Weapons.",
             "typeId": "787f-4507-5a22-ddb0"
           }
+        ]
+      },
+      {
+        "name": "Rod of Battle",
+        "id": "a0bc-833d-ef2a-647b",
+        "hidden": false,
+        "typeId": "f4d6-35c2-496b-c7e9",
+        "typeName": "Spell",
+        "characteristics": [
+          {"name": "Casting Value", "$text": "4", "typeId": "f86d-a5a6-1411-30e5"},
+          {"name": "Range", "$text": "18\"", "typeId": "ba93-6e90-4696-c2b4"},
+          {"name": "Type", "$text": "Augment", "typeId": "74cf-1caa-f204-a191"},
+          {"name": "Duration", "$text": "1", "typeId": "6eb0-063f-d744-e018"},
+          {"name": "Description", "$text": "The target's Standard Melee Attacks gain +1 to hit and <b>Magical Attacks</b>.", "typeId": "6668-d1b5-e27e-213f"},
+          {"name": "Bound", "$text": "true", "typeId": "f652-4361-2e55-57e2"}
         ]
       }
     ],
@@ -4116,7 +4131,62 @@
           }
         ],
         "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
-        "infoLinks": [{"name": "Rod of Battle", "id": "6d9d-e45e-69cc-e52f", "hidden": false, "targetId": "71f2-437b-ba9f-2b98", "type": "profile"}]
+        "infoLinks": [{"name": "Rod of Battle", "id": "6d9d-e45e-69cc-e52f", "hidden": false, "targetId": "71f2-437b-ba9f-2b98", "type": "profile"}],
+        "selectionEntryGroups": [
+          {
+            "name": "Bound Spells",
+            "id": "0e2c-a4fb-8aae-3669",
+            "collective": true,
+            "hidden": false,
+            "sortIndex": 1,
+            "selectionEntries": [
+              {
+                "name": "Rod of Battle (Bound)",
+                "id": "3a3c-de2f-3dfc-b397",
+                "collective": true,
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "107a-ec70-a52f-b845",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "d9c0-e591-ebec-c311",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "ea90-6996-33df-993c", "value": 0}],
+                "infoLinks": [
+                  {
+                    "name": "Rod of Battle",
+                    "id": "b285-01d2-8723-1528",
+                    "hidden": false,
+                    "targetId": "a0bc-833d-ef2a-647b",
+                    "type": "profile",
+                    "modifiers": [{"field": "f652-4361-2e55-57e2", "type": "set", "value": "true"}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Binding Scroll",
